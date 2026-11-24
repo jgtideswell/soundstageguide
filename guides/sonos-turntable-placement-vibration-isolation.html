@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-63LZ6DCD7R"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+
+    gtag('config', 'G-63LZ6DCD7R');
+  </script>
+
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sonos Turntable Setup: Preventing Bass Feedback & Needle Skip | SoundstageGuide</title>
+  <meta name="description" content="Stop record needle skips and low-frequency rumble when connecting a vinyl turntable to Sonos Five, Port, or Era line-in adapters.">
+  <link rel="canonical" href="https://soundstageguide.com/guides/sonos-turntable-placement-vibration-isolation.html">
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://soundstageguide.com/guides/sonos-turntable-placement-vibration-isolation.html">
+  <meta property="og:title" content="Sonos Turntable Setup: Preventing Bass Feedback & Needle Skip">
+  <meta property="og:description" content="Stop record needle skips and low-frequency rumble when connecting a vinyl turntable to Sonos Five, Port, or Era line-in adapters.">
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:url" content="https://soundstageguide.com/guides/sonos-turntable-placement-vibration-isolation.html">
+  <meta name="twitter:title" content="Sonos Turntable Setup: Preventing Bass Feedback & Needle Skip">
+  <meta name="twitter:description" content="Stop record needle skips and low-frequency rumble when connecting a vinyl turntable to Sonos Five, Port, or Era line-in adapters.">
+
+  <!-- Favicon (Inline Acoustic Wave SVG) -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='6' fill='%230f172a'/><path d='M7 16h2m3-5v10m5-13v16m5-11v6m5-4h2' stroke='%23f59e0b' stroke-width='2.5' stroke-linecap='round'/></svg>">
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            brand: {
+              50: '#f8fafc',
+              100: '#f1f5f9',
+              800: '#1e293b',
+              900: '#0f172a',
+              amber: '#f59e0b',
+            }
+          }
+        }
+      }
+    }
+  </script>
+
+  <!-- Structured Data: Article & FAQPage -->
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "headline": "Sonos Turntable Setup: Preventing Bass Feedback & Needle Skip",
+      "description": "Stop record needle skips and low-frequency rumble when connecting a vinyl turntable to Sonos Five, Port, or Era line-in adapters.",
+      "author": {
+        "@type": "Organization",
+        "name": "SoundstageGuide"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "SoundstageGuide",
+        "url": "https://soundstageguide.com/"
+      },
+      "mainEntityOfPage": "https://soundstageguide.com/guides/sonos-turntable-placement-vibration-isolation.html",
+      "datePublished": "2026-10-15",
+      "dateModified": "2026-10-15"
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Can I put a Sonos Five on the same media console as my turntable?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "It is strongly discouraged. The Sonos Five produces massive bass energy down to 35 Hz. Sharing a surface with a turntable will cause mechanical vibrations to transmit into the needle, resulting in severe bass feedback distortion or needle skipping."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What is the best Line-In Source Level setting for a vinyl turntable in the Sonos app?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "For turntables with a built-in phono preamp, Level 2 (A/V Component) or Level 3 (Turntable) is optimal. Level 1 is too quiet, while Level 4 or 5 can cause harsh digital audio clipping."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+</head>
+<body class="bg-slate-50 text-slate-900 antialiased font-sans flex flex-col min-h-screen">
+
+  <!-- Compliance Banner -->
+  <div class="bg-slate-100 border-b border-slate-200 text-slate-600 text-[11px] py-1.5 px-4 text-center">
+    <span>SoundstageGuide is an independent acoustic resource. As an Amazon Associate I earn from qualifying purchases at no extra cost to you.</span>
+  </div>
+
+  <!-- Header / Navigation -->
+  <header class="border-b border-slate-200 bg-white sticky top-0 z-30 shadow-sm">
+    <div class="max-w-4xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between">
+      <a href="https://soundstageguide.com/" class="flex items-center gap-2">
+        <span class="bg-slate-900 text-white font-black text-sm sm:text-base px-2.5 py-1 rounded tracking-tight">SOUNDSTAGE</span>
+        <span class="font-semibold text-slate-700 tracking-tight text-sm sm:text-base">Guide</span>
+      </a>
+      <nav class="flex items-center gap-4 sm:gap-6 text-xs sm:text-sm font-medium text-slate-600">
+        <a href="https://soundstageguide.com/#calculator" class="hover:text-slate-900 transition-colors">Acoustic Calculator</a>
+        <a href="https://soundstageguide.com/#matrix" class="hover:text-slate-900 transition-colors">Clearance Matrix</a>
+        <a href="https://soundstageguide.com/guides/" class="hover:text-slate-900 transition-colors">All Guides</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Main Content Wrapper -->
+  <main class="flex-grow py-8 max-w-4xl mx-auto px-4 sm:px-6 w-full">
+    
+    <!-- Breadcrumbs -->
+    <nav class="flex items-center gap-2 text-xs text-slate-500 mb-6 font-medium">
+      <a href="https://soundstageguide.com/" class="hover:text-slate-900 transition-colors">Home</a>
+      <span>/</span>
+      <a href="https://soundstageguide.com/guides/" class="hover:text-slate-900 transition-colors">Guides</a>
+      <span>/</span>
+      <span class="text-slate-800 font-semibold truncate">Sonos Turntable Vibration Isolation</span>
+    </nav>
+
+    <!-- Article Header -->
+    <header class="mb-10 space-y-4">
+      <div class="flex items-center gap-2.5">
+        <span class="px-2.5 py-0.5 rounded text-xs font-bold bg-orange-100 text-orange-900 border-orange-200">
+          Vinyl & Hi-Fi
+        </span>
+        <span class="text-xs text-slate-400">6 min read • Analog-to-Digital Acoustic Isolation</span>
+      </div>
+
+      <h1 class="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-slate-900 tracking-tight leading-tight">
+        Sonos Turntable Setup: Preventing Bass Feedback & Needle Skip
+      </h1>
+
+      <p class="text-base sm:text-lg text-slate-600 leading-relaxed">
+        Spinning vinyl through a Sonos ecosystem offers the warmth of analog records with the convenience of multi-room audio. But when a powerful Sonos Five or Sub sits on the same credenza as your turntable, mechanical vibrations create catastrophic acoustic feedback loops.
+      </p>
+    </header>
+
+    <!-- Article Content -->
+    <article class="space-y-8 text-slate-700 text-sm sm:text-base leading-relaxed">
+      
+      <!-- Interactive Tool Teaser Box -->
+      <div class="p-5 bg-slate-900 text-white rounded-2xl flex flex-col sm:flex-row sm:items-center justify-between gap-4 shadow-md">
+        <div class="space-y-1">
+          <p class="text-xs uppercase font-bold text-amber-400 tracking-wider">Interactive Room Calculator</p>
+          <p class="text-sm font-semibold text-slate-200">Have a non-standard TV size or ceiling height?</p>
+          <p class="text-xs text-slate-400">Calculate your exact TV drop gap and ceiling reflection angle in seconds.</p>
+        </div>
+        <a href="https://soundstageguide.com/#calculator" class="whitespace-nowrap px-4 py-2.5 rounded-lg bg-amber-500 hover:bg-amber-400 text-slate-950 font-bold text-xs tracking-tight text-center transition-all shadow">
+          Launch Room Tool →
+        </a>
+      </div>
+
+      
+      <section class="space-y-3">
+        <h2 class="text-xl sm:text-2xl font-bold text-slate-900 tracking-tight">
+          1. The Acoustic Feedback Loop: How Bass Vibrates Needles
+        </h2>
+        
+          <p>A phono cartridge is an extremely delicate, microscopic seismic sensor. It converts vibrations measuring a fraction of a millimeter into electrical audio signals. When a Sonos speaker—particularly a bass-heavy <strong>Sonos Five</strong> or <strong>Sub Gen 3</strong>—plays loud music, its woofers transmit mechanical energy directly into the supporting furniture.</p>
+          <p>This kinetic energy travels through the wood into the turntable platter, up through the vinyl record, into the tonearm stylus, and back into the Sonos line-in port. The result is a deafening, low-frequency acoustic drone (feedback howl) or violent needle jumping during bass drops.</p>
+        
+        
+      </section>
+    
+      <section class="space-y-3">
+        <h2 class="text-xl sm:text-2xl font-bold text-slate-900 tracking-tight">
+          2. Physical Separation & Furniture Isolation Strategies
+        </h2>
+        
+          <p>Eliminating vinyl feedback begins with physical distance and mechanical decoupling:</p>
+          <ul class="list-disc list-inside space-y-2 my-3 text-slate-700">
+            <li><strong>The 3-Foot Separation Rule:</strong> Never place a Sonos Five, Era 300, or Sub on the exact same continuous shelf as your turntable. Maintain at least <strong>3 to 5 feet (1 to 1.5 m)</strong> of separation.</li>
+            <li><strong>Dedicated Turntable Shelf:</strong> Mount your turntable on a heavy, dedicated wall shelf anchored into masonry or wall studs. Wall shelves completely isolate the record player from floor joist footsteps and speaker vibration.</li>
+            <li><strong>Sorbothane Decoupling Feet:</strong> Place high-durometer Sorbothane isolation pucks beneath your turntable feet to absorb residual surface vibrations.</li>
+          </ul>
+        
+        
+      </section>
+    
+      <section class="space-y-3">
+        <h2 class="text-xl sm:text-2xl font-bold text-slate-900 tracking-tight">
+          3. Sonos App Line-In Settings & Audio Delay Buffer
+        </h2>
+        
+          <p>When connecting via the Sonos Line-In adapter (on Era 100/300) or 3.5mm input (on Sonos Five/Port), configuring the internal software buffer is essential for stability:</p>
+          <ul class="list-disc list-inside space-y-2 my-3 text-slate-700">
+            <li><strong>Audio Compression:</strong> In the Sonos app, set Line-In Compression to <em>Uncompressed</em> for bit-perfect analog clarity.</li>
+            <li><strong>Audio Delay:</strong> Set the Line-In Audio Delay to <strong>75 ms (Low)</strong> if playing in a single room, or <strong>150 ms (Medium)</strong> if streaming vinyl across multiple rooms to prevent Wi-Fi buffer dropouts.</li>
+            <li><strong>Source Level:</strong> Match your phono preamp gain by setting Source Level to <strong>Level 2 (A/V Component)</strong> or <strong>Level 3 (Turntable with Preamp)</strong> to prevent digital clipping distortion.</li>
+          </ul>
+        
+        
+        <div class="mt-6 space-y-4">
+          <p class="text-xs font-bold uppercase tracking-wider text-slate-500">Recommended Hardware Fixes</p>
+          
+            <div class="p-5 bg-white rounded-xl border border-slate-200 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+              <div class="space-y-1">
+                <div class="flex items-center gap-2">
+                  <h3 class="font-bold text-slate-900">Hudson Hi-Fi Silicone Turntable Isolation Feet (4-Pack)</h3>
+                  <span class="px-2 py-0.5 rounded text-[11px] font-bold bg-amber-100 text-amber-800">Vibration Dampening</span>
+                </div>
+                <p class="text-xs sm:text-sm text-slate-600">High-density platinum silicone absorbs mechanical furniture rumble, stopping stylus skipping and acoustic feedback hum.</p>
+              </div>
+              <a href="https://www.amazon.co.uk/s?k=Hudson+Hi-Fi+Turntable+Isolation+Pucks&tag=soundstageguide-21" target="_blank" rel="sponsored nofollow noopener" class="whitespace-nowrap px-4 py-2 rounded-lg bg-slate-900 hover:bg-slate-800 text-white font-bold text-xs tracking-tight text-center transition-all shadow">
+                Check Price
+              </a>
+            </div>
+          
+            <div class="p-5 bg-white rounded-xl border border-slate-200 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+              <div class="space-y-1">
+                <div class="flex items-center gap-2">
+                  <h3 class="font-bold text-slate-900">Pro-Ject Debut Carbon EVO Turntable (Sonos Edition)</h3>
+                  <span class="px-2 py-0.5 rounded text-[11px] font-bold bg-amber-100 text-amber-800">Audiophile Deck</span>
+                </div>
+                <p class="text-xs sm:text-sm text-slate-600">Features built-in TPE-damped motor suspension and heavy resonance-free steel platter engineered specifically for streaming multi-room audio.</p>
+              </div>
+              <a href="https://www.amazon.co.uk/s?k=Pro-Ject+Debut+Carbon+EVO&tag=soundstageguide-21" target="_blank" rel="sponsored nofollow noopener" class="whitespace-nowrap px-4 py-2 rounded-lg bg-slate-900 hover:bg-slate-800 text-white font-bold text-xs tracking-tight text-center transition-all shadow">
+                Check Price
+              </a>
+            </div>
+          
+        </div>
+      
+      </section>
+    
+
+      <!-- FAQ Section -->
+      <section class="space-y-4 pt-6 border-t border-slate-200">
+        <h2 class="text-xl sm:text-2xl font-bold text-slate-900 tracking-tight">
+          Frequently Asked Questions
+        </h2>
+        
+        <div class="space-y-3">
+          
+    <div class="bg-white p-4 rounded-xl border border-slate-200">
+      <h3 class="font-bold text-slate-900 text-sm">Can I put a Sonos Five on the same media console as my turntable?</h3>
+      <p class="mt-1 text-xs sm:text-sm text-slate-600">It is strongly discouraged. The Sonos Five produces massive bass energy down to 35 Hz. Sharing a surface with a turntable will cause mechanical vibrations to transmit into the needle, resulting in severe bass feedback distortion or needle skipping.</p>
+    </div>
+  
+    <div class="bg-white p-4 rounded-xl border border-slate-200">
+      <h3 class="font-bold text-slate-900 text-sm">What is the best Line-In Source Level setting for a vinyl turntable in the Sonos app?</h3>
+      <p class="mt-1 text-xs sm:text-sm text-slate-600">For turntables with a built-in phono preamp, Level 2 (A/V Component) or Level 3 (Turntable) is optimal. Level 1 is too quiet, while Level 4 or 5 can cause harsh digital audio clipping.</p>
+    </div>
+  
+        </div>
+      </section>
+
+    </article>
+
+    <!-- Return to Hub Links -->
+    <div class="mt-12 pt-8 border-t border-slate-200 flex flex-col sm:flex-row items-center justify-between gap-4">
+      <a href="https://soundstageguide.com/guides/" class="text-xs font-bold text-slate-900 hover:text-amber-600 flex items-center gap-1 transition-colors">
+        <span>←</span> Back to All Placement Guides
+      </a>
+      <a href="https://soundstageguide.com/#calculator" class="text-xs font-bold text-amber-700 hover:text-amber-800 transition-colors">
+        Calculate Your Exact Room Clearance →
+      </a>
+    </div>
+
+  </main>
+
+  <!-- Legal & Transparency Footer -->
+  <footer class="border-t border-slate-200 bg-white py-10 text-xs text-slate-500 mt-12">
+    <div class="max-w-4xl mx-auto px-4 sm:px-6 space-y-4">
+      
+      <div class="p-4 bg-slate-50 rounded-lg border border-slate-200 text-center max-w-2xl mx-auto">
+        <p class="font-semibold text-slate-700 mb-1">Affiliate Disclosure</p>
+        <p class="text-slate-600 leading-relaxed">
+          As an Amazon Associate I earn from qualifying purchases. SoundstageGuide participates in the Amazon EU Associates Programme, an affiliate advertising programme designed to provide a means for sites to earn advertising fees by linking to Amazon.co.uk.
+        </p>
+      </div>
+
+      <div class="flex flex-wrap justify-center gap-6 pt-2 text-xs font-semibold text-slate-600">
+        <a href="https://soundstageguide.com/" class="hover:text-slate-900 transition-colors">Home</a>
+        <a href="https://soundstageguide.com/#calculator" class="hover:text-slate-900 transition-colors">Acoustic Calculator</a>
+        <a href="https://soundstageguide.com/#matrix" class="hover:text-slate-900 transition-colors">Clearance Matrix</a>
+        <a href="https://soundstageguide.com/guides/" class="hover:text-slate-900 transition-colors">Acoustic Guides Directory</a>
+        <a href="https://soundstageguide.com/#privacy" class="hover:text-slate-900 transition-colors">Privacy Policy</a>
+      </div>
+
+      <div class="text-center space-y-2 pt-2">
+        <p class="text-slate-500">
+          SoundstageGuide is an independent acoustic guide and audio resource. We are not affiliated with, authorized, maintained, sponsored, or endorsed by Sonos, Inc. Sonos and all associated product names are registered trademarks of Sonos, Inc.
+        </p>
+        <p class="text-slate-400">© <span id="year"></span> SoundstageGuide. All rights reserved.</p>
+      </div>
+
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+
+</body>
+</html>

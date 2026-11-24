@@ -3,7 +3,7 @@
   <!-- Homepage: Interactive Clearance Calculator, Ray-Tracer, & Comparison Matrix -->
   <url>
     <loc>https://soundstageguide.com/</loc>
-    <lastmod>2026-09-25</lastmod>
+    <lastmod>2026-10-20</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
@@ -11,47 +11,287 @@
   <!-- Guides & Troubleshooting Directory Index -->
   <url>
     <loc>https://soundstageguide.com/guides/</loc>
-    <lastmod>2026-09-25</lastmod>
+    <lastmod>2026-10-20</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
 
-  <!-- Guide: Sonos Arc & Arc Ultra TV Clearance -->
   <url>
     <loc>https://soundstageguide.com/guides/sonos-arc-tv-clearance.html</loc>
-    <lastmod>2026-09-25</lastmod>
+    <lastmod>2026-10-20</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
 
-  <!-- Guide: Era 300 Surround Alignment & Toe-In -->
   <url>
     <loc>https://soundstageguide.com/guides/era-300-surround-placement.html</loc>
-    <lastmod>2026-09-25</lastmod>
+    <lastmod>2026-10-20</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
 
-  <!-- Guide: Sonos Sub Mini in Small Apartments -->
   <url>
     <loc>https://soundstageguide.com/guides/sonos-sub-crawling-guide.html</loc>
-    <lastmod>2026-09-25</lastmod>
+    <lastmod>2026-10-20</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
 
-  <!-- Guide: Sonos Speakers Inside Cabinets & Media Consoles -->
   <url>
     <loc>https://soundstageguide.com/guides/sonos-inside-cabinets-guide.html</loc>
-    <lastmod>2026-09-25</lastmod>
+    <lastmod>2026-10-20</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
 
-  <!-- Guide: Sonos Five Boomy Bass Fix Without Trueplay -->
   <url>
     <loc>https://soundstageguide.com/guides/sonos-five-boomy-bass-fix.html</loc>
-    <lastmod>2026-09-25</lastmod>
+    <lastmod>2026-10-20</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <url>
+    <loc>https://soundstageguide.com/guides/sonos-beam-gen-2-placement-guide.html</loc>
+    <lastmod>2026-10-20</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <url>
+    <loc>https://soundstageguide.com/guides/sonos-era-100-stereo-pair-spacing.html</loc>
+    <lastmod>2026-10-20</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <url>
+    <loc>https://soundstageguide.com/guides/sonos-sub-dual-subwoofer-placement.html</loc>
+    <lastmod>2026-10-20</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <url>
+    <loc>https://soundstageguide.com/guides/sonos-arc-vaulted-sloped-ceiling-fix.html</loc>
+    <lastmod>2026-10-20</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <url>
+    <loc>https://soundstageguide.com/guides/sonos-surround-speaker-height-guide.html</loc>
+    <lastmod>2026-10-20</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <url>
+    <loc>https://soundstageguide.com/guides/sonos-turntable-placement-vibration-isolation.html</loc>
+    <lastmod>2026-10-20</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <url>
+    <loc>https://soundstageguide.com/guides/sonos-move-2-outdoor-patio-placement.html</loc>
+    <lastmod>2026-10-20</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <url>
+    <loc>https://soundstageguide.com/guides/sonos-ray-desktop-pc-gaming-setup.html</loc>
+    <lastmod>2026-10-20</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <url>
+    <loc>https://soundstageguide.com/guides/sonos-in-ceiling-architectural-speaker-placement.html</loc>
+    <lastmod>2026-10-20</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <url>
+    <loc>https://soundstageguide.com/guides/sonos-soundbar-fireplace-mantel-mounting.html</loc>
+    <lastmod>2026-10-20</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <url>
+    <loc>https://soundstageguide.com/guides/sonos-trueplay-tuning-common-mistakes.html</loc>
+    <lastmod>2026-10-20</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <url>
+    <loc>https://soundstageguide.com/guides/sonos-glass-hardwood-echo-acoustic-treatment.html</loc>
+    <lastmod>2026-10-20</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <url>
+    <loc>https://soundstageguide.com/guides/sonos-sub-mini-vs-sub-gen-3-room-size.html</loc>
+    <lastmod>2026-10-20</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <url>
+    <loc>https://soundstageguide.com/guides/sonos-era-300-wall-mount-upside-down.html</loc>
+    <lastmod>2026-10-20</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <url>
+    <loc>https://soundstageguide.com/guides/sonos-amp-passive-speaker-placement-guide.html</loc>
+    <lastmod>2026-10-20</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <url>
+    <loc>https://soundstageguide.com/guides/sonos-arc-ultra-sound-motion-placement.html</loc>
+    <lastmod>2026-10-20</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <url>
+    <loc>https://soundstageguide.com/guides/sonos-roam-2-bathroom-shower-acoustics.html</loc>
+    <lastmod>2026-10-20</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <url>
+    <loc>https://soundstageguide.com/guides/sonos-era-300-spatial-music-sweet-spot.html</loc>
+    <lastmod>2026-10-20</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <url>
+    <loc>https://soundstageguide.com/guides/sonos-sub-orientation-horizontal-under-couch.html</loc>
+    <lastmod>2026-10-20</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <url>
+    <loc>https://soundstageguide.com/guides/sonos-l-shaped-room-acoustic-placement.html</loc>
+    <lastmod>2026-10-20</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <url>
+    <loc>https://soundstageguide.com/guides/sonos-five-vertical-vs-horizontal-orientation.html</loc>
+    <lastmod>2026-10-20</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <url>
+    <loc>https://soundstageguide.com/guides/sonos-speech-enhancement-dialogue-placement-fix.html</loc>
+    <lastmod>2026-10-20</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <url>
+    <loc>https://soundstageguide.com/guides/sonos-corner-placement-boundary-gain-fix.html</loc>
+    <lastmod>2026-10-20</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <url>
+    <loc>https://soundstageguide.com/guides/sonos-ceiling-fans-atmos-interference.html</loc>
+    <lastmod>2026-10-20</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <url>
+    <loc>https://soundstageguide.com/guides/sonos-projector-screen-acoustically-transparent-setup.html</loc>
+    <lastmod>2026-10-20</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <url>
+    <loc>https://soundstageguide.com/guides/sonos-sub-mini-carpet-vs-hardwood-placement.html</loc>
+    <lastmod>2026-10-20</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <url>
+    <loc>https://soundstageguide.com/guides/sonos-outdoor-pergola-gazebo-speaker-setup.html</loc>
+    <lastmod>2026-10-20</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <url>
+    <loc>https://soundstageguide.com/guides/sonos-bedroom-bedside-nightstand-placement.html</loc>
+    <lastmod>2026-10-20</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <url>
+    <loc>https://soundstageguide.com/guides/sonos-surrounds-unequal-distance-fix.html</loc>
+    <lastmod>2026-10-20</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <url>
+    <loc>https://soundstageguide.com/guides/sonos-port-vintage-stereo-receiver-integration.html</loc>
+    <lastmod>2026-10-20</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <url>
+    <loc>https://soundstageguide.com/guides/sonos-symfonisk-bookshelf-picture-frame-placement.html</loc>
+    <lastmod>2026-10-20</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <url>
+    <loc>https://soundstageguide.com/guides/sonos-soundbar-curved-tv-acoustic-clearance.html</loc>
+    <lastmod>2026-10-20</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <url>
+    <loc>https://soundstageguide.com/guides/sonos-bass-traps-acoustic-panels-living-room.html</loc>
+    <lastmod>2026-10-20</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <url>
+    <loc>https://soundstageguide.com/guides/sonos-multi-subwoofer-gain-matching-calibration.html</loc>
+    <lastmod>2026-10-20</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <url>
+    <loc>https://soundstageguide.com/guides/sonos-wireless-interference-soundbar-dropouts.html</loc>
+    <lastmod>2026-10-20</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>

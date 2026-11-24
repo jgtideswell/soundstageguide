@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-63LZ6DCD7R"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+
+    gtag('config', 'G-63LZ6DCD7R');
+  </script>
+
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Muffled TV Dialogue on Sonos? Physical Placement vs Speech EQ | SoundstageGuide</title>
+  <meta name="description" content="Fix hard-to-hear dialogue and muffled voices on Sonos Arc, Beam, and Ray. Learn how shelf edge reflections destroy voice frequencies.">
+  <link rel="canonical" href="https://soundstageguide.com/guides/sonos-speech-enhancement-dialogue-placement-fix.html">
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://soundstageguide.com/guides/sonos-speech-enhancement-dialogue-placement-fix.html">
+  <meta property="og:title" content="Muffled TV Dialogue on Sonos? Physical Placement vs Speech EQ">
+  <meta property="og:description" content="Fix hard-to-hear dialogue and muffled voices on Sonos Arc, Beam, and Ray. Learn how shelf edge reflections destroy voice frequencies.">
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:url" content="https://soundstageguide.com/guides/sonos-speech-enhancement-dialogue-placement-fix.html">
+  <meta name="twitter:title" content="Muffled TV Dialogue on Sonos? Physical Placement vs Speech EQ">
+  <meta name="twitter:description" content="Fix hard-to-hear dialogue and muffled voices on Sonos Arc, Beam, and Ray. Learn how shelf edge reflections destroy voice frequencies.">
+
+  <!-- Favicon (Inline Acoustic Wave SVG) -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='6' fill='%230f172a'/><path d='M7 16h2m3-5v10m5-13v16m5-11v6m5-4h2' stroke='%23f59e0b' stroke-width='2.5' stroke-linecap='round'/></svg>">
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            brand: {
+              50: '#f8fafc',
+              100: '#f1f5f9',
+              800: '#1e293b',
+              900: '#0f172a',
+              amber: '#f59e0b',
+            }
+          }
+        }
+      }
+    }
+  </script>
+
+  <!-- Structured Data: Article & FAQPage -->
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "headline": "Muffled TV Dialogue on Sonos? Physical Placement vs Speech EQ",
+      "description": "Fix hard-to-hear dialogue and muffled voices on Sonos Arc, Beam, and Ray. Learn how shelf edge reflections destroy voice frequencies.",
+      "author": {
+        "@type": "Organization",
+        "name": "SoundstageGuide"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "SoundstageGuide",
+        "url": "https://soundstageguide.com/"
+      },
+      "mainEntityOfPage": "https://soundstageguide.com/guides/sonos-speech-enhancement-dialogue-placement-fix.html",
+      "datePublished": "2026-10-20",
+      "dateModified": "2026-10-20"
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Why is dialogue so hard to understand on my Sonos soundbar?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The most common cause is tabletop bounce: pushing the soundbar deep onto a media console causes sound to reflect off the furniture surface, creating comb filtering that cancels out speech frequencies. Pulling the soundbar flush with the front edge fixes this immediately."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What does the Speech Enhancement button do in the Sonos app?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Speech Enhancement boosts the 1 kHz to 3 kHz vocal frequency range where human consonants reside, making dialogue sharper and easier to understand without raising overall movie volume."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+</head>
+<body class="bg-slate-50 text-slate-900 antialiased font-sans flex flex-col min-h-screen">
+
+  <!-- Compliance Banner -->
+  <div class="bg-slate-100 border-b border-slate-200 text-slate-600 text-[11px] py-1.5 px-4 text-center">
+    <span>SoundstageGuide is an independent acoustic resource. As an Amazon Associate I earn from qualifying purchases at no extra cost to you.</span>
+  </div>
+
+  <!-- Header / Navigation -->
+  <header class="border-b border-slate-200 bg-white sticky top-0 z-30 shadow-sm">
+    <div class="max-w-4xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between">
+      <a href="https://soundstageguide.com/" class="flex items-center gap-2">
+        <span class="bg-slate-900 text-white font-black text-sm sm:text-base px-2.5 py-1 rounded tracking-tight">SOUNDSTAGE</span>
+        <span class="font-semibold text-slate-700 tracking-tight text-sm sm:text-base">Guide</span>
+      </a>
+      <nav class="flex items-center gap-4 sm:gap-6 text-xs sm:text-sm font-medium text-slate-600">
+        <a href="https://soundstageguide.com/#calculator" class="hover:text-slate-900 transition-colors">Acoustic Calculator</a>
+        <a href="https://soundstageguide.com/#matrix" class="hover:text-slate-900 transition-colors">Clearance Matrix</a>
+        <a href="https://soundstageguide.com/guides/" class="hover:text-slate-900 transition-colors">All Guides</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Main Content Wrapper -->
+  <main class="flex-grow py-8 max-w-4xl mx-auto px-4 sm:px-6 w-full">
+    
+    <!-- Breadcrumbs -->
+    <nav class="flex items-center gap-2 text-xs text-slate-500 mb-6 font-medium">
+      <a href="https://soundstageguide.com/" class="hover:text-slate-900 transition-colors">Home</a>
+      <span>/</span>
+      <a href="https://soundstageguide.com/guides/" class="hover:text-slate-900 transition-colors">Guides</a>
+      <span>/</span>
+      <span class="text-slate-800 font-semibold truncate">Fix Muffled Sonos TV Dialogue</span>
+    </nav>
+
+    <!-- Article Header -->
+    <header class="mb-10 space-y-4">
+      <div class="flex items-center gap-2.5">
+        <span class="px-2.5 py-0.5 rounded text-xs font-bold bg-emerald-100 text-emerald-900 border-emerald-200">
+          Dialogue Clarity
+        </span>
+        <span class="text-xs text-slate-400">6 min read • Vocal Intelligibility Engineering</span>
+      </div>
+
+      <h1 class="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-slate-900 tracking-tight leading-tight">
+        Muffled TV Dialogue on Sonos? Physical Placement vs Speech EQ
+      </h1>
+
+      <p class="text-base sm:text-lg text-slate-600 leading-relaxed">
+        If you constantly turn the volume up to hear movie dialogue and then scramble to turn it down during explosions, you aren't alone. While the Sonos app offers a Speech Enhancement toggle, physical acoustic placement is almost always the true root cause.
+      </p>
+    </header>
+
+    <!-- Article Content -->
+    <article class="space-y-8 text-slate-700 text-sm sm:text-base leading-relaxed">
+      
+      <!-- Interactive Tool Teaser Box -->
+      <div class="p-5 bg-slate-900 text-white rounded-2xl flex flex-col sm:flex-row sm:items-center justify-between gap-4 shadow-md">
+        <div class="space-y-1">
+          <p class="text-xs uppercase font-bold text-amber-400 tracking-wider">Interactive Room Calculator</p>
+          <p class="text-sm font-semibold text-slate-200">Have a non-standard TV size or ceiling height?</p>
+          <p class="text-xs text-slate-400">Calculate your exact TV drop gap and ceiling reflection angle in seconds.</p>
+        </div>
+        <a href="https://soundstageguide.com/#calculator" class="whitespace-nowrap px-4 py-2.5 rounded-lg bg-amber-500 hover:bg-amber-400 text-slate-950 font-bold text-xs tracking-tight text-center transition-all shadow">
+          Launch Room Tool →
+        </a>
+      </div>
+
+      
+      <section class="space-y-3">
+        <h2 class="text-xl sm:text-2xl font-bold text-slate-900 tracking-tight">
+          1. The 1 kHz to 4 kHz Vocal Band & Tabletop Comb Filtering
+        </h2>
+        
+          <p>Human speech intelligibility lives in the critical frequency band between <strong>1,000 Hz and 4,000 Hz</strong> (consonants such as "s", "f", "t", and "k"). These high-frequency soundwaves have wavelengths measuring just 3 to 13 inches.</p>
+          <p>When a soundbar is pushed back 6 inches onto a wide credenza, soundwaves fire forward, bounce off the polished furniture surface in front of the bar, and arrive at your ears a few milliseconds after the direct sound. This creates <strong>comb filtering</strong>: phase cancellation that hollows out vocal frequencies and makes actors sound like they are speaking inside a cardboard box.</p>
+        
+        
+      </section>
+    
+      <section class="space-y-3">
+        <h2 class="text-xl sm:text-2xl font-bold text-slate-900 tracking-tight">
+          2. The 3 Physical Fixes for Crystal-Clear Dialogue
+        </h2>
+        
+          <ul class="list-disc list-inside space-y-3 my-3 text-slate-700">
+            <li><strong>The Zero-Overhang Front-Lip Rule:</strong> Slide the soundbar forward until its front grille is completely flush with (or slightly overhanging) the front edge of the TV stand. Eliminating the reflective table surface instantly recovers 3 to 5 dB of lost vocal energy.</li>
+            <li><strong>Verify Vertical TV Gap:</strong> Ensure your television screen is elevated at least <strong>4 inches above the Arc</strong> or <strong>2.5 inches above the Beam</strong>. An overhanging TV bezel reflects dialogue waves backward.</li>
+            <li><strong>Tilt Soundbar Upward Toward Seated Ears:</strong> If your TV console is very low (under 18 inches off the ground), use acoustic foam wedges to tilt the soundbar upward by 5° to 10° directly toward seated head level.</li>
+          </ul>
+        
+        
+      </section>
+    
+      <section class="space-y-3">
+        <h2 class="text-xl sm:text-2xl font-bold text-slate-900 tracking-tight">
+          3. When to Toggle Speech Enhancement & Night Sound
+        </h2>
+        
+          <p>Once physical placement is corrected, engage Sonos software DSP tools:</p>
+          <ul class="list-disc list-inside space-y-2 my-3 text-slate-700">
+            <li><strong>Speech Enhancement (Speech Icon in App):</strong> Dynamically boosts frequencies in the 1–3 kHz human vocal register while slightly attenuating loud background music tracks.</li>
+            <li><strong>Night Sound (Moon Icon):</strong> Compresses dynamic range by reducing high-intensity bass explosions while lifting quiet whispered dialogue, eliminating volume-hopping late at night.</li>
+          </ul>
+        
+        
+        <div class="mt-6 space-y-4">
+          <p class="text-xs font-bold uppercase tracking-wider text-slate-500">Recommended Hardware Fixes</p>
+          
+            <div class="p-5 bg-white rounded-xl border border-slate-200 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+              <div class="space-y-1">
+                <div class="flex items-center gap-2">
+                  <h3 class="font-bold text-slate-900">Kanto Soundbar Isolation Foam Wedges</h3>
+                  <span class="px-2 py-0.5 rounded text-[11px] font-bold bg-amber-100 text-amber-800">Acoustic Aiming</span>
+                </div>
+                <p class="text-xs sm:text-sm text-slate-600">Dense high-durometer acoustic foam wedges that tilt low soundbars up toward seated ear level while absorbing table resonance.</p>
+              </div>
+              <a href="https://www.amazon.co.uk/s?k=Kanto+Soundbar+Foam+Wedges&tag=soundstageguide-21" target="_blank" rel="sponsored nofollow noopener" class="whitespace-nowrap px-4 py-2 rounded-lg bg-slate-900 hover:bg-slate-800 text-white font-bold text-xs tracking-tight text-center transition-all shadow">
+                Check Price
+              </a>
+            </div>
+          
+            <div class="p-5 bg-white rounded-xl border border-slate-200 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+              <div class="space-y-1">
+                <div class="flex items-center gap-2">
+                  <h3 class="font-bold text-slate-900">Sanus Universal TV Riser Stand for Soundbars</h3>
+                  <span class="px-2 py-0.5 rounded text-[11px] font-bold bg-amber-100 text-amber-800">Screen Elevation</span>
+                </div>
+                <p class="text-xs sm:text-sm text-slate-600">Elevates your TV 4 to 8 inches above media furniture, creating ample unobstructed clearance for soundbars beneath the screen.</p>
+              </div>
+              <a href="https://www.amazon.co.uk/s?k=Sanus+TV+Riser+Stand+Soundbar&tag=soundstageguide-21" target="_blank" rel="sponsored nofollow noopener" class="whitespace-nowrap px-4 py-2 rounded-lg bg-slate-900 hover:bg-slate-800 text-white font-bold text-xs tracking-tight text-center transition-all shadow">
+                Check Price
+              </a>
+            </div>
+          
+        </div>
+      
+      </section>
+    
+
+      <!-- FAQ Section -->
+      <section class="space-y-4 pt-6 border-t border-slate-200">
+        <h2 class="text-xl sm:text-2xl font-bold text-slate-900 tracking-tight">
+          Frequently Asked Questions
+        </h2>
+        
+        <div class="space-y-3">
+          
+    <div class="bg-white p-4 rounded-xl border border-slate-200">
+      <h3 class="font-bold text-slate-900 text-sm">Why is dialogue so hard to understand on my Sonos soundbar?</h3>
+      <p class="mt-1 text-xs sm:text-sm text-slate-600">The most common cause is tabletop bounce: pushing the soundbar deep onto a media console causes sound to reflect off the furniture surface, creating comb filtering that cancels out speech frequencies. Pulling the soundbar flush with the front edge fixes this immediately.</p>
+    </div>
+  
+    <div class="bg-white p-4 rounded-xl border border-slate-200">
+      <h3 class="font-bold text-slate-900 text-sm">What does the Speech Enhancement button do in the Sonos app?</h3>
+      <p class="mt-1 text-xs sm:text-sm text-slate-600">Speech Enhancement boosts the 1 kHz to 3 kHz vocal frequency range where human consonants reside, making dialogue sharper and easier to understand without raising overall movie volume.</p>
+    </div>
+  
+        </div>
+      </section>
+
+    </article>
+
+    <!-- Return to Hub Links -->
+    <div class="mt-12 pt-8 border-t border-slate-200 flex flex-col sm:flex-row items-center justify-between gap-4">
+      <a href="https://soundstageguide.com/guides/" class="text-xs font-bold text-slate-900 hover:text-amber-600 flex items-center gap-1 transition-colors">
+        <span>←</span> Back to All Placement Guides
+      </a>
+      <a href="https://soundstageguide.com/#calculator" class="text-xs font-bold text-amber-700 hover:text-amber-800 transition-colors">
+        Calculate Your Exact Room Clearance →
+      </a>
+    </div>
+
+  </main>
+
+  <!-- Legal & Transparency Footer -->
+  <footer class="border-t border-slate-200 bg-white py-10 text-xs text-slate-500 mt-12">
+    <div class="max-w-4xl mx-auto px-4 sm:px-6 space-y-4">
+      
+      <div class="p-4 bg-slate-50 rounded-lg border border-slate-200 text-center max-w-2xl mx-auto">
+        <p class="font-semibold text-slate-700 mb-1">Affiliate Disclosure</p>
+        <p class="text-slate-600 leading-relaxed">
+          As an Amazon Associate I earn from qualifying purchases. SoundstageGuide participates in the Amazon EU Associates Programme, an affiliate advertising programme designed to provide a means for sites to earn advertising fees by linking to Amazon.co.uk.
+        </p>
+      </div>
+
+      <div class="flex flex-wrap justify-center gap-6 pt-2 text-xs font-semibold text-slate-600">
+        <a href="https://soundstageguide.com/" class="hover:text-slate-900 transition-colors">Home</a>
+        <a href="https://soundstageguide.com/#calculator" class="hover:text-slate-900 transition-colors">Acoustic Calculator</a>
+        <a href="https://soundstageguide.com/#matrix" class="hover:text-slate-900 transition-colors">Clearance Matrix</a>
+        <a href="https://soundstageguide.com/guides/" class="hover:text-slate-900 transition-colors">Acoustic Guides Directory</a>
+        <a href="https://soundstageguide.com/#privacy" class="hover:text-slate-900 transition-colors">Privacy Policy</a>
+      </div>
+
+      <div class="text-center space-y-2 pt-2">
+        <p class="text-slate-500">
+          SoundstageGuide is an independent acoustic guide and audio resource. We are not affiliated with, authorized, maintained, sponsored, or endorsed by Sonos, Inc. Sonos and all associated product names are registered trademarks of Sonos, Inc.
+        </p>
+        <p class="text-slate-400">© <span id="year"></span> SoundstageGuide. All rights reserved.</p>
+      </div>
+
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+
+</body>
+</html>

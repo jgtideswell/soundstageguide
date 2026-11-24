@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-63LZ6DCD7R"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+
+    gtag('config', 'G-63LZ6DCD7R');
+  </script>
+
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sonos Speakers in Room Corners: How to Tame +9dB Bass Boom | SoundstageGuide</title>
+  <meta name="description" content="Learn the acoustic physics of corner speaker placement. Tame overwhelming boomy bass and standing waves on Sonos Five, Era 100, and Era 300.">
+  <link rel="canonical" href="https://soundstageguide.com/guides/sonos-corner-placement-boundary-gain-fix.html">
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://soundstageguide.com/guides/sonos-corner-placement-boundary-gain-fix.html">
+  <meta property="og:title" content="Sonos Speakers in Room Corners: How to Tame +9dB Bass Boom">
+  <meta property="og:description" content="Learn the acoustic physics of corner speaker placement. Tame overwhelming boomy bass and standing waves on Sonos Five, Era 100, and Era 300.">
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:url" content="https://soundstageguide.com/guides/sonos-corner-placement-boundary-gain-fix.html">
+  <meta name="twitter:title" content="Sonos Speakers in Room Corners: How to Tame +9dB Bass Boom">
+  <meta name="twitter:description" content="Learn the acoustic physics of corner speaker placement. Tame overwhelming boomy bass and standing waves on Sonos Five, Era 100, and Era 300.">
+
+  <!-- Favicon (Inline Acoustic Wave SVG) -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='6' fill='%230f172a'/><path d='M7 16h2m3-5v10m5-13v16m5-11v6m5-4h2' stroke='%23f59e0b' stroke-width='2.5' stroke-linecap='round'/></svg>">
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            brand: {
+              50: '#f8fafc',
+              100: '#f1f5f9',
+              800: '#1e293b',
+              900: '#0f172a',
+              amber: '#f59e0b',
+            }
+          }
+        }
+      }
+    }
+  </script>
+
+  <!-- Structured Data: Article & FAQPage -->
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "headline": "Sonos Speakers in Room Corners: How to Tame +9dB Bass Boom",
+      "description": "Learn the acoustic physics of corner speaker placement. Tame overwhelming boomy bass and standing waves on Sonos Five, Era 100, and Era 300.",
+      "author": {
+        "@type": "Organization",
+        "name": "SoundstageGuide"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "SoundstageGuide",
+        "url": "https://soundstageguide.com/"
+      },
+      "mainEntityOfPage": "https://soundstageguide.com/guides/sonos-corner-placement-boundary-gain-fix.html",
+      "datePublished": "2026-10-20",
+      "dateModified": "2026-10-20"
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Why do my Sonos speakers sound so boomy when placed in a corner?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Corners create eighth-space acoustic loading, reflecting bass off two adjoining walls and the floor/table simultaneously. This artificially boosts frequencies below 120 Hz by up to +9 dB, creating boomy, muddy resonance."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How far should a Sonos speaker be from a corner?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Maintain at least 12 to 18 inches (30 to 45 cm) of distance from the corner walls. If corner placement is unavoidable, lower the Bass slider in the Sonos app by -3 dB and turn off Loudness."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+</head>
+<body class="bg-slate-50 text-slate-900 antialiased font-sans flex flex-col min-h-screen">
+
+  <!-- Compliance Banner -->
+  <div class="bg-slate-100 border-b border-slate-200 text-slate-600 text-[11px] py-1.5 px-4 text-center">
+    <span>SoundstageGuide is an independent acoustic resource. As an Amazon Associate I earn from qualifying purchases at no extra cost to you.</span>
+  </div>
+
+  <!-- Header / Navigation -->
+  <header class="border-b border-slate-200 bg-white sticky top-0 z-30 shadow-sm">
+    <div class="max-w-4xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between">
+      <a href="https://soundstageguide.com/" class="flex items-center gap-2">
+        <span class="bg-slate-900 text-white font-black text-sm sm:text-base px-2.5 py-1 rounded tracking-tight">SOUNDSTAGE</span>
+        <span class="font-semibold text-slate-700 tracking-tight text-sm sm:text-base">Guide</span>
+      </a>
+      <nav class="flex items-center gap-4 sm:gap-6 text-xs sm:text-sm font-medium text-slate-600">
+        <a href="https://soundstageguide.com/#calculator" class="hover:text-slate-900 transition-colors">Acoustic Calculator</a>
+        <a href="https://soundstageguide.com/#matrix" class="hover:text-slate-900 transition-colors">Clearance Matrix</a>
+        <a href="https://soundstageguide.com/guides/" class="hover:text-slate-900 transition-colors">All Guides</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Main Content Wrapper -->
+  <main class="flex-grow py-8 max-w-4xl mx-auto px-4 sm:px-6 w-full">
+    
+    <!-- Breadcrumbs -->
+    <nav class="flex items-center gap-2 text-xs text-slate-500 mb-6 font-medium">
+      <a href="https://soundstageguide.com/" class="hover:text-slate-900 transition-colors">Home</a>
+      <span>/</span>
+      <a href="https://soundstageguide.com/guides/" class="hover:text-slate-900 transition-colors">Guides</a>
+      <span>/</span>
+      <span class="text-slate-800 font-semibold truncate">Taming Sonos Corner Bass Boom</span>
+    </nav>
+
+    <!-- Article Header -->
+    <header class="mb-10 space-y-4">
+      <div class="flex items-center gap-2.5">
+        <span class="px-2.5 py-0.5 rounded text-xs font-bold bg-rose-100 text-rose-900 border-rose-200">
+          Boundary Acoustics
+        </span>
+        <span class="text-xs text-slate-400">6 min read • Eighth-Space Boundary Loading Physics</span>
+      </div>
+
+      <h1 class="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-slate-900 tracking-tight leading-tight">
+        Sonos Speakers in Room Corners: How to Tame +9dB Bass Boom
+      </h1>
+
+      <p class="text-base sm:text-lg text-slate-600 leading-relaxed">
+        Pushing a speaker into a room corner might save floor space, but acoustically it is the most extreme placement mistake you can make. Corner loading acts like a giant megaphone, boosting low-end bass by up to +9 dB and turning crisp music into muddy, boomy drone.
+      </p>
+    </header>
+
+    <!-- Article Content -->
+    <article class="space-y-8 text-slate-700 text-sm sm:text-base leading-relaxed">
+      
+      <!-- Interactive Tool Teaser Box -->
+      <div class="p-5 bg-slate-900 text-white rounded-2xl flex flex-col sm:flex-row sm:items-center justify-between gap-4 shadow-md">
+        <div class="space-y-1">
+          <p class="text-xs uppercase font-bold text-amber-400 tracking-wider">Interactive Room Calculator</p>
+          <p class="text-sm font-semibold text-slate-200">Have a non-standard TV size or ceiling height?</p>
+          <p class="text-xs text-slate-400">Calculate your exact TV drop gap and ceiling reflection angle in seconds.</p>
+        </div>
+        <a href="https://soundstageguide.com/#calculator" class="whitespace-nowrap px-4 py-2.5 rounded-lg bg-amber-500 hover:bg-amber-400 text-slate-950 font-bold text-xs tracking-tight text-center transition-all shadow">
+          Launch Room Tool →
+        </a>
+      </div>
+
+      
+      <section class="space-y-3">
+        <h2 class="text-xl sm:text-2xl font-bold text-slate-900 tracking-tight">
+          1. The Math of Boundary Loading: Free Space to Corner Loading
+        </h2>
+        
+          <p>In acoustic physics, sound radiation space determines how much energy radiates spherically versus concentrated into a focused beam:</p>
+          <ul class="list-disc list-inside space-y-2 my-3 text-slate-700">
+            <li><strong>Free Space (4π radiation):</strong> Out in the open air, sound radiates in all directions with 0 dB boundary gain.</li>
+            <li><strong>Half-Space (2π radiation - Wall Placement):</strong> Placing a speaker against a flat wall cuts radiation space in half, adding <strong>+3 dB of natural bass gain</strong>.</li>
+            <li><strong>Quarter-Space (π radiation - Wall + Floor):</strong> Placing a speaker against a wall on a floor or table adds <strong>+6 dB of bass gain</strong>.</li>
+            <li><strong>Eighth-Space (π/2 radiation - Corner Placement):</strong> Tucking a speaker into a corner where two walls and the floor/table meet adds a massive <strong>+9 dB of bass boost</strong> below 120 Hz.</li>
+          </ul>
+        
+        
+      </section>
+    
+      <section class="space-y-3">
+        <h2 class="text-xl sm:text-2xl font-bold text-slate-900 tracking-tight">
+          2. Why Trueplay Cannot Always Solve Severe Corner Boom
+        </h2>
+        
+          <p>Sonos Trueplay will attempt to attenuate corner resonance by applying digital notch filters. However, digital EQ cannot eliminate acoustic <strong>time decay ringing</strong>. In a corner, bass soundwaves bounce between the two corner walls repeatedly before escaping, creating boomy mud that smears fast percussion and drum kicks.</p>
+        
+        
+      </section>
+    
+      <section class="space-y-3">
+        <h2 class="text-xl sm:text-2xl font-bold text-slate-900 tracking-tight">
+          3. The Step-by-Step Corner Taming Guide
+        </h2>
+        
+          <ul class="list-disc list-inside space-y-2 my-3 text-slate-700">
+            <li><strong>The 12-Inch Air Gap Rule:</strong> Pull the speaker forward out of the apex of the corner by at least <strong>12 to 18 inches (30 to 45 cm)</strong>.</li>
+            <li><strong>Angle 45° Inward:</strong> Rotate the speaker so it aims directly out into the center of the room at a 45° angle, preventing soundwaves from shooting parallel along either drywall.</li>
+            <li><strong>Manual Bass Slider Trim:</strong> Open the Sonos app EQ and reduce the <strong>Bass slider by -3 to -5 dB</strong> and toggle <strong>Loudness OFF</strong>.</li>
+          </ul>
+        
+        
+        <div class="mt-6 space-y-4">
+          <p class="text-xs font-bold uppercase tracking-wider text-slate-500">Recommended Hardware Fixes</p>
+          
+            <div class="p-5 bg-white rounded-xl border border-slate-200 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+              <div class="space-y-1">
+                <div class="flex items-center gap-2">
+                  <h3 class="font-bold text-slate-900">Auralex Acoustics Corner Foam Bass Traps (Pair)</h3>
+                  <span class="px-2 py-0.5 rounded text-[11px] font-bold bg-amber-100 text-amber-800">Room Acoustic Treatment</span>
+                </div>
+                <p class="text-xs sm:text-sm text-slate-600">High-density acoustic foam wedge designed to install into 90-degree room corners to absorb low-frequency resonance and eliminate boom.</p>
+              </div>
+              <a href="https://www.amazon.co.uk/s?k=Auralex+Corner+Bass+Traps&tag=soundstageguide-21" target="_blank" rel="sponsored nofollow noopener" class="whitespace-nowrap px-4 py-2 rounded-lg bg-slate-900 hover:bg-slate-800 text-white font-bold text-xs tracking-tight text-center transition-all shadow">
+                Check Price
+              </a>
+            </div>
+          
+            <div class="p-5 bg-white rounded-xl border border-slate-200 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+              <div class="space-y-1">
+                <div class="flex items-center gap-2">
+                  <h3 class="font-bold text-slate-900">Sanus Wireless Speaker Stands</h3>
+                  <span class="px-2 py-0.5 rounded text-[11px] font-bold bg-amber-100 text-amber-800">Stand Decoupling</span>
+                </div>
+                <p class="text-xs sm:text-sm text-slate-600">Pulls speakers out of table corners onto dedicated floor stands, eliminating corner boundary amplification.</p>
+              </div>
+              <a href="https://www.amazon.co.uk/s?k=Sanus+Floor+Stands+Era+100&tag=soundstageguide-21" target="_blank" rel="sponsored nofollow noopener" class="whitespace-nowrap px-4 py-2 rounded-lg bg-slate-900 hover:bg-slate-800 text-white font-bold text-xs tracking-tight text-center transition-all shadow">
+                Check Price
+              </a>
+            </div>
+          
+        </div>
+      
+      </section>
+    
+
+      <!-- FAQ Section -->
+      <section class="space-y-4 pt-6 border-t border-slate-200">
+        <h2 class="text-xl sm:text-2xl font-bold text-slate-900 tracking-tight">
+          Frequently Asked Questions
+        </h2>
+        
+        <div class="space-y-3">
+          
+    <div class="bg-white p-4 rounded-xl border border-slate-200">
+      <h3 class="font-bold text-slate-900 text-sm">Why do my Sonos speakers sound so boomy when placed in a corner?</h3>
+      <p class="mt-1 text-xs sm:text-sm text-slate-600">Corners create eighth-space acoustic loading, reflecting bass off two adjoining walls and the floor/table simultaneously. This artificially boosts frequencies below 120 Hz by up to +9 dB, creating boomy, muddy resonance.</p>
+    </div>
+  
+    <div class="bg-white p-4 rounded-xl border border-slate-200">
+      <h3 class="font-bold text-slate-900 text-sm">How far should a Sonos speaker be from a corner?</h3>
+      <p class="mt-1 text-xs sm:text-sm text-slate-600">Maintain at least 12 to 18 inches (30 to 45 cm) of distance from the corner walls. If corner placement is unavoidable, lower the Bass slider in the Sonos app by -3 dB and turn off Loudness.</p>
+    </div>
+  
+        </div>
+      </section>
+
+    </article>
+
+    <!-- Return to Hub Links -->
+    <div class="mt-12 pt-8 border-t border-slate-200 flex flex-col sm:flex-row items-center justify-between gap-4">
+      <a href="https://soundstageguide.com/guides/" class="text-xs font-bold text-slate-900 hover:text-amber-600 flex items-center gap-1 transition-colors">
+        <span>←</span> Back to All Placement Guides
+      </a>
+      <a href="https://soundstageguide.com/#calculator" class="text-xs font-bold text-amber-700 hover:text-amber-800 transition-colors">
+        Calculate Your Exact Room Clearance →
+      </a>
+    </div>
+
+  </main>
+
+  <!-- Legal & Transparency Footer -->
+  <footer class="border-t border-slate-200 bg-white py-10 text-xs text-slate-500 mt-12">
+    <div class="max-w-4xl mx-auto px-4 sm:px-6 space-y-4">
+      
+      <div class="p-4 bg-slate-50 rounded-lg border border-slate-200 text-center max-w-2xl mx-auto">
+        <p class="font-semibold text-slate-700 mb-1">Affiliate Disclosure</p>
+        <p class="text-slate-600 leading-relaxed">
+          As an Amazon Associate I earn from qualifying purchases. SoundstageGuide participates in the Amazon EU Associates Programme, an affiliate advertising programme designed to provide a means for sites to earn advertising fees by linking to Amazon.co.uk.
+        </p>
+      </div>
+
+      <div class="flex flex-wrap justify-center gap-6 pt-2 text-xs font-semibold text-slate-600">
+        <a href="https://soundstageguide.com/" class="hover:text-slate-900 transition-colors">Home</a>
+        <a href="https://soundstageguide.com/#calculator" class="hover:text-slate-900 transition-colors">Acoustic Calculator</a>
+        <a href="https://soundstageguide.com/#matrix" class="hover:text-slate-900 transition-colors">Clearance Matrix</a>
+        <a href="https://soundstageguide.com/guides/" class="hover:text-slate-900 transition-colors">Acoustic Guides Directory</a>
+        <a href="https://soundstageguide.com/#privacy" class="hover:text-slate-900 transition-colors">Privacy Policy</a>
+      </div>
+
+      <div class="text-center space-y-2 pt-2">
+        <p class="text-slate-500">
+          SoundstageGuide is an independent acoustic guide and audio resource. We are not affiliated with, authorized, maintained, sponsored, or endorsed by Sonos, Inc. Sonos and all associated product names are registered trademarks of Sonos, Inc.
+        </p>
+        <p class="text-slate-400">© <span id="year"></span> SoundstageGuide. All rights reserved.</p>
+      </div>
+
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+
+</body>
+</html>
