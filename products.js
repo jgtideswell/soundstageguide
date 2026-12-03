@@ -53,23 +53,23 @@
       tagline: 'Flagship 9.1.4 Dolby Atmos soundbar with Sound Motion™ woofer',
       hasColorVariants: true,
       variants: {
-        black: { label: 'Black', asin: { uk: 'B0DDZC1KP7', us: 'B0DFK28LBB' } },
-        white: { label: 'White', asin: { uk: 'B0DDZC1KP7', us: 'B0DFK28LBB' } }
+        black: { label: 'Black', asin: { uk: 'B0DDZC1KP7' } },
+        white: { label: 'White', asin: { uk: 'B0DDZC1KP7' } }
       },
       fallbackQuery: 'Sonos Arc Ultra'
     },
     'sonos-arc': {
-      name: 'Sonos Arc Soundbar',
-      shortName: 'Arc',
+      name: 'Sonos Arc Ultra (Arc Successor)',
+      shortName: 'Arc Ultra',
       brand: 'Sonos',
       category: 'soundbar',
-      tagline: 'Premium Dolby Atmos home cinema soundbar for 55"+ displays',
+      tagline: 'Flagship Dolby Atmos soundbar replacing original Sonos Arc',
       hasColorVariants: true,
       variants: {
-        black: { label: 'Black', asin: { uk: 'B087CD7H2G', us: 'B087CD7H2G' } },
-        white: { label: 'White', asin: { uk: 'B087CD7H2G', us: 'B087CD7H2G' } }
+        black: { label: 'Black', asin: { uk: 'B0DDZC1KP7' } },
+        white: { label: 'White', asin: { uk: 'B0DDZC1KP7' } }
       },
-      fallbackQuery: 'Sonos Arc Soundbar'
+      fallbackQuery: 'Sonos Arc Ultra'
     },
     'sonos-beam-gen2': {
       name: 'Sonos Beam (Gen 2)',
@@ -79,8 +79,8 @@
       tagline: 'Compact Dolby Atmos smart soundbar for small-to-medium rooms',
       hasColorVariants: true,
       variants: {
-        black: { label: 'Black', asin: { uk: 'B09B12MGXM', us: 'B09GPYL7BJ' } },
-        white: { label: 'White', asin: { uk: 'B09B138KV2', us: 'B09GPX3764' } }
+        black: { label: 'Black', asin: { uk: 'B09B12MGXM' } },
+        white: { label: 'White', asin: { uk: 'B09B12MGXM' } }
       },
       fallbackQuery: 'Sonos Beam Gen 2'
     },
@@ -92,8 +92,8 @@
       tagline: 'All-forward-firing compact soundbar built for desks & enclosed consoles',
       hasColorVariants: true,
       variants: {
-        black: { label: 'Black', asin: { uk: 'B09ZYCBWYF', us: 'B09ZYY7N3M' } },
-        white: { label: 'White', asin: { uk: 'B09ZYBQZ32', us: 'B09ZYBQZ32' } }
+        black: { label: 'Black', asin: { uk: 'B0DDVFH7ZR' } },
+        white: { label: 'White', asin: { uk: 'B0DDVFH7ZR' } }
       },
       fallbackQuery: 'Sonos Ray Soundbar'
     },
@@ -105,8 +105,8 @@
       tagline: 'Next-gen compact stereo smart speaker with Quick Trueplay',
       hasColorVariants: true,
       variants: {
-        black: { label: 'Black', asin: { uk: 'B0BXPFL4Y2', us: 'B0BW34LCB8' } },
-        white: { label: 'White', asin: { uk: 'B0BXPJFFMX', us: 'B0BW34B8D5' } }
+        black: { label: 'Black', asin: { uk: 'B0BXPFL4Y2' } },
+        white: { label: 'White', asin: { uk: 'B0BXPFL4Y2' } }
       },
       fallbackQuery: 'Sonos Era 100'
     },
@@ -118,8 +118,8 @@
       tagline: 'Flagship spatial audio & Dolby Atmos rear surround speaker',
       hasColorVariants: true,
       variants: {
-        black: { label: 'Black', asin: { uk: 'B0BXPPPZS9', us: 'B0BW28H3Z3' } },
-        white: { label: 'White', asin: { uk: 'B0BXPPPZS9', us: 'B0BW28GFZ2' } }
+        black: { label: 'Black', asin: { uk: 'B0BXPPPZS9' } },
+        white: { label: 'White', asin: { uk: 'B0BXPPPZS9' } }
       },
       fallbackQuery: 'Sonos Era 300'
     },
@@ -131,8 +131,8 @@
       tagline: 'High-fidelity stereo speaker with 3.5mm analog turntable line-in',
       hasColorVariants: true,
       variants: {
-        black: { label: 'Black', asin: { uk: 'B087CC4QH4', us: 'B087CC4QH4' } },
-        white: { label: 'White', asin: { uk: 'B087CC4QH4', us: 'B087CC4QH4' } }
+        black: { label: 'Black', asin: { uk: 'B0876TVDYG' } },
+        white: { label: 'White', asin: { uk: 'B0876TVDYG' } }
       },
       fallbackQuery: 'Sonos Five'
     },
@@ -144,8 +144,8 @@
       tagline: 'Flagship force-canceling wireless subwoofer with matte finish',
       hasColorVariants: true,
       variants: {
-        black: { label: 'Black', asin: { uk: 'B0DFK42525', us: 'B0DFK42525' } },
-        white: { label: 'White', asin: { uk: 'B0DFK42525', us: 'B0DFK42525' } }
+        black: { label: 'Black', asin: { uk: 'B0DDXNSD1C' } },
+        white: { label: 'White', asin: { uk: 'B0DDXNSD1C' } }
       },
       fallbackQuery: 'Sonos Sub 4'
     },
@@ -157,8 +157,8 @@
       tagline: 'Sealed cylindrical force-canceling subwoofer ideal for flats & small rooms',
       hasColorVariants: true,
       variants: {
-        black: { label: 'Black', asin: { uk: 'B0BGJV72YM', us: 'B0BGJV72YM' } },
-        white: { label: 'White', asin: { uk: 'B0BKNZRW52', us: 'B0BKNZRW52' } }
+        black: { label: 'Black', asin: { uk: 'B0BF61ZLC9' } },
+        white: { label: 'White', asin: { uk: 'B0BF61ZLC9' } }
       },
       fallbackQuery: 'Sonos Sub Mini'
     },
@@ -170,8 +170,8 @@
       tagline: 'IP56 weather-resistant portable stereo speaker with Auto Trueplay',
       hasColorVariants: true,
       variants: {
-        black: { label: 'Black', asin: { uk: 'B0CGJ9N4L6', us: 'B0CGJ9N4L6' } },
-        white: { label: 'White', asin: { uk: 'B0CGJ9N4L6', us: 'B0CGJ9N4L6' } }
+        black: { label: 'Black', asin: { uk: 'B0CHFG17Q3' } },
+        white: { label: 'White', asin: { uk: 'B0CHFG17Q3' } }
       },
       fallbackQuery: 'Sonos Move 2'
     },
@@ -183,8 +183,8 @@
       tagline: 'IP67 waterproof ultra-portable Wi-Fi & Bluetooth speaker',
       hasColorVariants: true,
       variants: {
-        black: { label: 'Black', asin: { uk: 'B0D5B7XW9Q', us: 'B0D5B7XW9Q' } },
-        white: { label: 'White', asin: { uk: 'B0D5B7XW9Q', us: 'B0D5B7XW9Q' } }
+        black: { label: 'Black', asin: { uk: 'B0D37BY6ZR' } },
+        white: { label: 'White', asin: { uk: 'B0D37BY6ZR' } }
       },
       fallbackQuery: 'Sonos Roam 2'
     },
@@ -194,7 +194,7 @@
       brand: 'Sonos',
       category: 'component',
       tagline: '125W/channel wireless streaming amplifier for passive & architectural speakers',
-      asin: { uk: 'B07L5PZKTM', us: 'B07L5PZKTM' },
+      asin: { uk: 'B082W8322S' },
       fallbackQuery: 'Sonos Amp'
     },
     'sonos-port': {
@@ -203,7 +203,7 @@
       brand: 'Sonos',
       category: 'component',
       tagline: 'Versatile streaming component for vintage stereo receivers & amplifiers',
-      asin: { uk: 'B07WZX7J6J', us: 'B07WZX7J6J' },
+      asin: { uk: '' }, // Drop verified SiteStripe UK ASIN here to switch to /dp/
       fallbackQuery: 'Sonos Port'
     },
     'sonos-in-ceiling': {
