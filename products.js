@@ -43,7 +43,7 @@
    */
   const PRODUCTS = {
     // =========================================================================
-    // TIER 1: CORE SONOS SPEAKERS (Direct /dp/<ASIN> Product Pages)
+    // TIER 1: CORE SONOS SPEAKERS (Official Amazon SiteStripe Direct Links)
     // =========================================================================
     'sonos-arc-ultra': {
       name: 'Sonos Arc Ultra',
@@ -52,6 +52,7 @@
       category: 'soundbar',
       tagline: 'Flagship 9.1.4 Dolby Atmos soundbar with Sound Motion™ woofer',
       hasColorVariants: true,
+      directUrl: 'https://link.amazon/B05MaH7L2',
       variants: {
         black: { label: 'Black', asin: { uk: 'B0DDZC1KP7' } },
         white: { label: 'White', asin: { uk: 'B0DDZC1KP7' } }
@@ -65,6 +66,7 @@
       category: 'soundbar',
       tagline: 'Flagship Dolby Atmos soundbar replacing original Sonos Arc',
       hasColorVariants: true,
+      directUrl: 'https://link.amazon/B05MaH7L2',
       variants: {
         black: { label: 'Black', asin: { uk: 'B0DDZC1KP7' } },
         white: { label: 'White', asin: { uk: 'B0DDZC1KP7' } }
@@ -78,6 +80,7 @@
       category: 'soundbar',
       tagline: 'Compact Dolby Atmos smart soundbar for small-to-medium rooms',
       hasColorVariants: true,
+      directUrl: 'https://link.amazon/B0jh3zs0n',
       variants: {
         black: { label: 'Black', asin: { uk: 'B09B12MGXM' } },
         white: { label: 'White', asin: { uk: 'B09B12MGXM' } }
@@ -91,6 +94,7 @@
       category: 'soundbar',
       tagline: 'All-forward-firing compact soundbar built for desks & enclosed consoles',
       hasColorVariants: true,
+      directUrl: 'https://link.amazon/B0eWoXzw6',
       variants: {
         black: { label: 'Black', asin: { uk: 'B0DDVFH7ZR' } },
         white: { label: 'White', asin: { uk: 'B0DDVFH7ZR' } }
@@ -104,9 +108,10 @@
       category: 'speaker',
       tagline: 'Next-gen compact stereo smart speaker with Quick Trueplay',
       hasColorVariants: true,
+      directUrl: 'https://link.amazon/B0jcztmHv',
       variants: {
-        black: { label: 'Black', asin: { uk: 'B0BXPFL4Y2' } },
-        white: { label: 'White', asin: { uk: 'B0BXPFL4Y2' } }
+        black: { label: 'Black', asin: { uk: '' } },
+        white: { label: 'White', asin: { uk: '' } }
       },
       fallbackQuery: 'Sonos Era 100'
     },
@@ -117,9 +122,10 @@
       category: 'speaker',
       tagline: 'Flagship spatial audio & Dolby Atmos rear surround speaker',
       hasColorVariants: true,
+      directUrl: 'https://link.amazon/B01BWnezq',
       variants: {
-        black: { label: 'Black', asin: { uk: 'B0BXPPPZS9' } },
-        white: { label: 'White', asin: { uk: 'B0BXPPPZS9' } }
+        black: { label: 'Black', asin: { uk: '' } },
+        white: { label: 'White', asin: { uk: '' } }
       },
       fallbackQuery: 'Sonos Era 300'
     },
@@ -130,6 +136,7 @@
       category: 'speaker',
       tagline: 'High-fidelity stereo speaker with 3.5mm analog turntable line-in',
       hasColorVariants: true,
+      directUrl: 'https://link.amazon/B0dVVOeNz',
       variants: {
         black: { label: 'Black', asin: { uk: 'B0876TVDYG' } },
         white: { label: 'White', asin: { uk: 'B0876TVDYG' } }
@@ -143,6 +150,7 @@
       category: 'subwoofer',
       tagline: 'Flagship force-canceling wireless subwoofer with matte finish',
       hasColorVariants: true,
+      directUrl: 'https://link.amazon/B056Dd1LJ',
       variants: {
         black: { label: 'Black', asin: { uk: 'B0DDXNSD1C' } },
         white: { label: 'White', asin: { uk: 'B0DDXNSD1C' } }
@@ -156,6 +164,7 @@
       category: 'subwoofer',
       tagline: 'Sealed cylindrical force-canceling subwoofer ideal for flats & small rooms',
       hasColorVariants: true,
+      directUrl: 'https://link.amazon/B0aVFecl7',
       variants: {
         black: { label: 'Black', asin: { uk: 'B0BF61ZLC9' } },
         white: { label: 'White', asin: { uk: 'B0BF61ZLC9' } }
@@ -169,6 +178,7 @@
       category: 'portable',
       tagline: 'IP56 weather-resistant portable stereo speaker with Auto Trueplay',
       hasColorVariants: true,
+      directUrl: 'https://link.amazon/B0eSsAKHa',
       variants: {
         black: { label: 'Black', asin: { uk: 'B0CHFG17Q3' } },
         white: { label: 'White', asin: { uk: 'B0CHFG17Q3' } }
@@ -182,6 +192,7 @@
       category: 'portable',
       tagline: 'IP67 waterproof ultra-portable Wi-Fi & Bluetooth speaker',
       hasColorVariants: true,
+      directUrl: 'https://link.amazon/B04EVRjX5',
       variants: {
         black: { label: 'Black', asin: { uk: 'B0D37BY6ZR' } },
         white: { label: 'White', asin: { uk: 'B0D37BY6ZR' } }
@@ -194,6 +205,7 @@
       brand: 'Sonos',
       category: 'component',
       tagline: '125W/channel wireless streaming amplifier for passive & architectural speakers',
+      directUrl: 'https://link.amazon/B0gLwqSvQ',
       asin: { uk: 'B082W8322S' },
       fallbackQuery: 'Sonos Amp'
     },
@@ -806,6 +818,11 @@
       return `https://${store.domain}/?tag=${encodeURIComponent(effectiveTag)}`;
     }
 
+    // Prefer official Amazon SiteStripe directUrl (handles OneLink cross-border routing natively)
+    if (product.directUrl && (storeKey === 'uk' || !store.tag)) {
+      return product.directUrl;
+    }
+
     const asin = resolveAsin(product, variant, storeKey);
     if (asin && /^[A-Z0-9]{10}$/.test(asin)) {
       return `https://${store.domain}/dp/${asin}?tag=${encodeURIComponent(effectiveTag)}`;
@@ -881,7 +898,7 @@
   // GA4 OUTBOUND AFFILIATE CLICK TRACKING
   // ===========================================================================
   document.addEventListener('click', function (e) {
-    const link = e.target && e.target.closest ? e.target.closest('a[data-product], a[href*="amazon."]') : null;
+    const link = e.target && e.target.closest ? e.target.closest('a[data-product], a[href*="amazon."], a[href*="link.amazon"]') : null;
     if (!link) return;
 
     const productId = link.getAttribute('data-product') || 'untagged';
@@ -890,6 +907,10 @@
     const placement = link.getAttribute('data-placement') || 'inline';
     const href = link.getAttribute('href') || '';
     const store = getActiveStore();
+
+    const linkType = href.indexOf('link.amazon/') !== -1
+      ? 'sitestripe_direct'
+      : (href.indexOf('/dp/') !== -1 ? 'direct_asin' : 'search_fallback');
 
     if (typeof window.gtag === 'function') {
       window.gtag('event', 'affiliate_click', {
@@ -900,7 +921,7 @@
         product_variant: variant,
         placement: placement,
         amazon_store: store.key,
-        link_type: href.indexOf('/dp/') !== -1 ? 'direct_asin' : 'search_fallback',
+        link_type: linkType,
         page_path: window.location.pathname,
         link_url: href
       });
