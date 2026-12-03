@@ -907,6 +907,84 @@
     }
   });
 
+  // ===========================================================================
+  // UK GDPR / PECR COOKIE CONSENT MANAGER (Google Consent Mode v2)
+  // ===========================================================================
+  const CONSENT_KEY = 'ssg_cookie_consent';
+
+  function getSavedConsent() {
+    try {
+      return window.localStorage.getItem(CONSENT_KEY);
+    } catch (_) {
+      return null;
+    }
+  }
+
+  function applyGtagConsent(state) {
+    if (typeof window.gtag === 'function') {
+      window.gtag('consent', 'update', {
+        analytics_storage: state === 'granted' ? 'granted' : 'denied',
+        ad_storage: 'denied',
+        ad_user_data: 'denied',
+        ad_personalization: 'denied'
+      });
+    }
+  }
+
+  function saveConsent(state) {
+    try {
+      window.localStorage.setItem(CONSENT_KEY, state);
+    } catch (_) {}
+    applyGtagConsent(state);
+    const banner = document.getElementById('ssg-cookie-banner');
+    if (banner) banner.remove();
+  }
+
+  function showCookieBanner() {
+    if (document.getElementById('ssg-cookie-banner')) return;
+    const banner = document.createElement('div');
+    banner.id = 'ssg-cookie-banner';
+    banner.setAttribute('role', 'dialog');
+    banner.setAttribute('aria-label', 'Cookie and privacy preferences');
+    banner.className = 'fixed bottom-4 left-4 right-4 sm:left-auto sm:right-6 sm:max-w-md z-50 bg-slate-900 text-white border border-slate-700 rounded-2xl p-4 sm:p-5 shadow-2xl space-y-3';
+    banner.innerHTML = `
+      <div class="space-y-1">
+        <p class="text-xs font-bold uppercase tracking-wider text-amber-400">Privacy &amp; Cookie Settings</p>
+        <p class="text-xs text-slate-300 leading-relaxed">
+          We keep analytics cookies <strong>off by default</strong>. Opt in to help us measure which acoustic guides and calculators are most helpful. Affiliate links never set tracking cookies on this site.
+          <a href="/privacy.html" class="underline text-amber-400 hover:text-amber-300">Privacy Policy</a>
+        </p>
+      </div>
+      <div class="flex items-center justify-end gap-2 pt-1">
+        <button type="button" id="ssg-consent-deny" class="px-3 py-1.5 rounded-lg bg-slate-800 hover:bg-slate-700 text-slate-200 border border-slate-700 font-semibold text-xs transition-colors cursor-pointer">
+          Essential Only
+        </button>
+        <button type="button" id="ssg-consent-accept" class="px-3.5 py-1.5 rounded-lg bg-amber-500 hover:bg-amber-400 text-slate-950 font-bold text-xs transition-colors cursor-pointer shadow-sm">
+          Accept Analytics
+        </button>
+      </div>
+    `;
+    document.body.appendChild(banner);
+    document.getElementById('ssg-consent-accept').addEventListener('click', function () { saveConsent('granted'); });
+    document.getElementById('ssg-consent-deny').addEventListener('click', function () { saveConsent('denied'); });
+  }
+
+  function initConsent() {
+    const saved = getSavedConsent();
+    if (saved === 'granted' || saved === 'denied') {
+      applyGtagConsent(saved);
+    } else {
+      showCookieBanner();
+    }
+  }
+
+  window.SoundstageConsent = {
+    open: showCookieBanner,
+    getStatus: getSavedConsent,
+    accept: function () { saveConsent('granted'); },
+    deny: function () { saveConsent('denied'); }
+  };
+
   // Expose public API for homepage Calculator / interactive widgets
   window.SoundstageCatalog = {
     CONFIG: AFFILIATE_CONFIG,
@@ -923,9 +1001,11 @@
     document.addEventListener('DOMContentLoaded', function () {
       injectRegionSwitcher();
       hydrateAffiliateLinks(document);
+      initConsent();
     });
   } else {
     injectRegionSwitcher();
     hydrateAffiliateLinks(document);
+    initConsent();
   }
 })(window, document);

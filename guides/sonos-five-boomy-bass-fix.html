@@ -1,14 +1,21 @@
 <!DOCTYPE html>
 <html lang="en" class="scroll-smooth">
 <head>
-  <!-- Google tag (gtag.js) -->
-  <script async src="https://www.googletagmanager.com/gtag/js?id=G-63LZ6DCD7R"></script>
+  <!-- Google tag (gtag.js) with GDPR Consent Mode v2 (Default Denied) -->
   <script>
     window.dataLayer = window.dataLayer || [];
     function gtag(){dataLayer.push(arguments);}
+    gtag('consent', 'default', {
+      'analytics_storage': 'denied',
+      'ad_storage': 'denied',
+      'ad_user_data': 'denied',
+      'ad_personalization': 'denied'
+    });
+  </script>
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-63LZ6DCD7R"></script>
+  <script>
     gtag('js', new Date());
-
-    gtag('config', 'G-63LZ6DCD7R');
+    gtag('config', 'G-63LZ6DCD7R', { 'anonymize_ip': true });
   </script>
 
   <meta charset="UTF-8">
@@ -22,35 +29,20 @@
   <meta property="og:url" content="https://soundstageguide.com/guides/sonos-five-boomy-bass-fix.html">
   <meta property="og:title" content="How to Fix Boomy Bass on the Sonos Five Without Trueplay">
   <meta property="og:description" content="Using Android or turntable line-in without iOS Trueplay? Master physical placement, acoustic decoupling, and manual Sonos app EQ trims to fix muddy bass on the Sonos Five.">
+  <meta property="og:image" content="https://soundstageguide.com/og-image.png">
 
   <!-- Twitter Card -->
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:url" content="https://soundstageguide.com/guides/sonos-five-boomy-bass-fix.html">
   <meta name="twitter:title" content="How to Fix Boomy Bass on the Sonos Five Without Trueplay">
   <meta name="twitter:description" content="Physical and EQ fixes for Sonos Five low-end resonance, boundary gain, and turntable feedback without Apple Trueplay.">
+  <meta name="twitter:image" content="https://soundstageguide.com/og-image.png">
 
   <!-- Favicon (Inline Acoustic Wave SVG) -->
   <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='6' fill='%230f172a'/><path d='M7 16h2m3-5v10m5-13v16m5-11v6m5-4h2' stroke='%23f59e0b' stroke-width='2.5' stroke-linecap='round'/></svg>">
 
-  <!-- Tailwind CSS CDN -->
-  <script src="https://cdn.tailwindcss.com"></script>
-  <script>
-    tailwind.config = {
-      theme: {
-        extend: {
-          colors: {
-            brand: {
-              50: '#f8fafc',
-              100: '#f1f5f9',
-              800: '#1e293b',
-              900: '#0f172a',
-              amber: '#f59e0b',
-            }
-          }
-        }
-      }
-    }
-  </script>
+  <!-- Compiled Production Stylesheet -->
+  <link rel="stylesheet" href="/styles.css">
 
   <!-- Structured Data: Article & FAQPage -->
   <script type="application/ld+json">
@@ -79,26 +71,18 @@
         "mainEntity": [
           {
             "@type": "Question",
-            "name": "Why does the Sonos Five sound boomy compared to smaller Sonos speakers?",
+            "name": "Can I borrow a friend's iPhone just to run Trueplay once?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "The Sonos Five houses three high-excursion woofers in a sealed acoustic enclosure capable of producing low frequencies down to ~35 Hz. When placed within 6 to 12 inches of a solid wall or room corner, boundary gain reinforces this low-end energy by +6 dB to +12 dB, creating overwhelming room mode resonance."
+              "text": "Yes, and it is highly recommended. Trueplay calibration data is written directly to the speaker's internal firmware memory. Once tuned using an iOS device, the calibration profile stays active even when controlled exclusively from Android phones or analog line-in inputs."
             }
           },
           {
             "@type": "Question",
-            "name": "What are the best manual EQ settings for a Sonos Five placed near a wall?",
+            "name": "Will cutting the Bass slider ruin hip-hop or electronic music?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Set the Bass slider in the Sonos app to -2 or -3, leave Treble at 0 (or +1 if the room has heavy carpets/curtains), and turn the Loudness toggle OFF if listening at moderate to high volumes. This cuts artificial boundary gain without flattening mid-range vocals."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Does orienting the Sonos Five vertically reduce bass boom?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Yes. Rotating the Sonos Five vertically triggers internal accelerometers that switch the speaker from wide stereo DSP to a focused mono dispersion. This narrows lateral bass interaction with adjacent side walls, reducing room mode buildup when placed in tighter spaces."
+              "text": "No. Cutting the Bass slider by -2 to -3 simply negates the artificial boundary boost created by your room's walls. The actual sub-bass content recorded in the music track will sound punchier, tighter, and far more articulate."
             }
           }
         ]
@@ -117,14 +101,14 @@
   <!-- Header / Navigation -->
   <header class="border-b border-slate-200 bg-white sticky top-0 z-30 shadow-sm">
     <div class="max-w-4xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between">
-      <a href="https://soundstageguide.com/" class="flex items-center gap-2">
+      <a href="/" class="flex items-center gap-2">
         <span class="bg-slate-900 text-white font-black text-sm sm:text-base px-2.5 py-1 rounded tracking-tight">SOUNDSTAGE</span>
         <span class="font-semibold text-slate-700 tracking-tight text-sm sm:text-base">Guide</span>
       </a>
       <nav class="flex items-center gap-4 sm:gap-6 text-xs sm:text-sm font-medium text-slate-600">
-        <a href="https://soundstageguide.com/#calculator" class="hover:text-slate-900 transition-colors">Acoustic Calculator</a>
-        <a href="https://soundstageguide.com/#matrix" class="hover:text-slate-900 transition-colors">Clearance Matrix</a>
-        <a href="https://soundstageguide.com/guides/" class="hover:text-slate-900 transition-colors">All Guides</a>
+        <a href="/#calculator" class="hover:text-slate-900 transition-colors">Acoustic Calculator</a>
+        <a href="/#matrix" class="hover:text-slate-900 transition-colors">Clearance Matrix</a>
+        <a href="/guides/" class="hover:text-slate-900 transition-colors">All Guides</a>
       </nav>
     </div>
   </header>
@@ -134,9 +118,9 @@
     
     <!-- Breadcrumbs -->
     <nav class="flex items-center gap-2 text-xs text-slate-500 mb-6 font-medium">
-      <a href="https://soundstageguide.com/" class="hover:text-slate-900 transition-colors">Home</a>
+      <a href="/" class="hover:text-slate-900 transition-colors">Home</a>
       <span>/</span>
-      <a href="https://soundstageguide.com/guides/" class="hover:text-slate-900 transition-colors">Guides</a>
+      <a href="/guides/" class="hover:text-slate-900 transition-colors">Guides</a>
       <span>/</span>
       <span class="text-slate-800 font-semibold truncate">Sonos Five Boomy Bass Fix</span>
     </nav>
@@ -169,7 +153,7 @@
           <p class="text-sm font-semibold text-slate-200">Want custom EQ sliders calculated for your exact room?</p>
           <p class="text-xs text-slate-400">Select your boundary surface, flooring, and placement to calculate instant baseline slider values.</p>
         </div>
-        <a href="https://soundstageguide.com/#eq-tuner" class="whitespace-nowrap px-4 py-2.5 rounded-lg bg-amber-500 hover:bg-amber-400 text-slate-950 font-bold text-xs tracking-tight text-center transition-all shadow">
+        <a href="/#eq-tuner" class="whitespace-nowrap px-4 py-2.5 rounded-lg bg-amber-500 hover:bg-amber-400 text-slate-950 font-bold text-xs tracking-tight text-center transition-all shadow">
           Open EQ Tuner →
         </a>
       </div>
@@ -205,6 +189,39 @@
       </div>
 
       <!-- Section 1 -->
+            <!-- Inline Acoustic Diagram: Half-Space vs Corner Boundary Loading -->
+      <figure class="bg-slate-950 border border-slate-800 rounded-2xl p-5 sm:p-6 text-white space-y-3 shadow-md" data-diagram="boundary-gain">
+        <div class="flex items-center justify-between">
+          <span class="text-[11px] font-bold uppercase tracking-wider text-amber-400">Acoustic Blueprint • Low-Frequency Boundary Gain</span>
+          <span class="text-[11px] text-slate-400">Free Space (0 dB) vs. Wall (+3–6 dB) vs. Corner (+9–12 dB)</span>
+        </div>
+        <svg viewBox="0 0 760 210" class="w-full h-auto font-sans select-none" role="img" aria-label="Acoustic diagram illustrating 0 dB free space, +3 to +6 dB wall loading, and +9 to +12 dB corner boundary bass boost">
+          <!-- Free space -->
+          <rect x="20" y="18" width="224" height="174" rx="10" fill="#0f172a" stroke="#334155"/>
+          <circle cx="132" cy="96" r="44" fill="#10b981" fill-opacity="0.16" stroke="#10b981" stroke-dasharray="4 3"/>
+          <rect x="120" y="84" width="24" height="24" rx="4" fill="#10b981"/>
+          <text x="132" y="160" fill="#34d399" font-size="11" font-weight="700" text-anchor="middle">Open Stand (0 dB)</text>
+          <text x="132" y="176" fill="#94a3b8" font-size="9.5" text-anchor="middle">&gt;18" clearance • Flat Bass EQ</text>
+
+          <!-- Flat Wall -->
+          <rect x="268" y="18" width="224" height="174" rx="10" fill="#0f172a" stroke="#334155"/>
+          <line x1="296" y1="48" x2="464" y2="48" stroke="#64748b" stroke-width="5"/>
+          <path d="M 332 48 A 48 48 0 0 0 428 48 Z" fill="#f59e0b" fill-opacity="0.22" stroke="#f59e0b" stroke-dasharray="4 3"/>
+          <rect x="368" y="54" width="24" height="20" rx="4" fill="#f59e0b"/>
+          <text x="380" y="160" fill="#fbbf24" font-size="11" font-weight="700" text-anchor="middle">Flat Wall (+3 to +6 dB)</text>
+          <text x="380" y="176" fill="#94a3b8" font-size="9.5" text-anchor="middle">Leave 6"+ gap • Bass EQ -1 to -2</text>
+
+          <!-- 90-deg Corner -->
+          <rect x="516" y="18" width="224" height="174" rx="10" fill="#0f172a" stroke="#334155"/>
+          <path d="M 552 132 L 552 46 L 690 46" fill="none" stroke="#64748b" stroke-width="5"/>
+          <path d="M 552 46 L 622 46 A 70 70 0 0 1 552 116 Z" fill="#f43f5e" fill-opacity="0.26" stroke="#f43f5e" stroke-dasharray="4 3"/>
+          <rect x="562" y="56" width="24" height="20" rx="4" fill="#f43f5e"/>
+          <text x="628" y="160" fill="#fb7185" font-size="11" font-weight="700" text-anchor="middle">90° Corner (+9 to +12 dB)</text>
+          <text x="628" y="176" fill="#94a3b8" font-size="9.5" text-anchor="middle">Heavy boom • Bass EQ -3 to -4</text>
+        </svg>
+        <figcaption class="text-xs text-slate-400">Each nearby boundary concentrates spherical bass radiation into a smaller zone. Pulling a Sonos Five or Era 100 just 6–12 inches out of a corner dramatically restores vocal clarity.</figcaption>
+      </figure>
+
       <section class="space-y-3">
         <h2 class="text-xl sm:text-2xl font-bold text-slate-900 tracking-tight">
           1. Why the Sonos Five Suffers From Bloated Low-End
@@ -369,6 +386,39 @@
       </section>
 
       <!-- Section 5: Summary Checklist -->
+            <!-- Inline Acoustic Diagram: Half-Space vs Corner Boundary Loading -->
+      <figure class="bg-slate-950 border border-slate-800 rounded-2xl p-5 sm:p-6 text-white space-y-3 shadow-md" data-diagram="boundary-gain">
+        <div class="flex items-center justify-between">
+          <span class="text-[11px] font-bold uppercase tracking-wider text-amber-400">Acoustic Blueprint • Low-Frequency Boundary Gain</span>
+          <span class="text-[11px] text-slate-400">Free Space (0 dB) vs. Wall (+3–6 dB) vs. Corner (+9–12 dB)</span>
+        </div>
+        <svg viewBox="0 0 760 210" class="w-full h-auto font-sans select-none" role="img" aria-label="Acoustic diagram illustrating 0 dB free space, +3 to +6 dB wall loading, and +9 to +12 dB corner boundary bass boost">
+          <!-- Free space -->
+          <rect x="20" y="18" width="224" height="174" rx="10" fill="#0f172a" stroke="#334155"/>
+          <circle cx="132" cy="96" r="44" fill="#10b981" fill-opacity="0.16" stroke="#10b981" stroke-dasharray="4 3"/>
+          <rect x="120" y="84" width="24" height="24" rx="4" fill="#10b981"/>
+          <text x="132" y="160" fill="#34d399" font-size="11" font-weight="700" text-anchor="middle">Open Stand (0 dB)</text>
+          <text x="132" y="176" fill="#94a3b8" font-size="9.5" text-anchor="middle">&gt;18" clearance • Flat Bass EQ</text>
+
+          <!-- Flat Wall -->
+          <rect x="268" y="18" width="224" height="174" rx="10" fill="#0f172a" stroke="#334155"/>
+          <line x1="296" y1="48" x2="464" y2="48" stroke="#64748b" stroke-width="5"/>
+          <path d="M 332 48 A 48 48 0 0 0 428 48 Z" fill="#f59e0b" fill-opacity="0.22" stroke="#f59e0b" stroke-dasharray="4 3"/>
+          <rect x="368" y="54" width="24" height="20" rx="4" fill="#f59e0b"/>
+          <text x="380" y="160" fill="#fbbf24" font-size="11" font-weight="700" text-anchor="middle">Flat Wall (+3 to +6 dB)</text>
+          <text x="380" y="176" fill="#94a3b8" font-size="9.5" text-anchor="middle">Leave 6"+ gap • Bass EQ -1 to -2</text>
+
+          <!-- 90-deg Corner -->
+          <rect x="516" y="18" width="224" height="174" rx="10" fill="#0f172a" stroke="#334155"/>
+          <path d="M 552 132 L 552 46 L 690 46" fill="none" stroke="#64748b" stroke-width="5"/>
+          <path d="M 552 46 L 622 46 A 70 70 0 0 1 552 116 Z" fill="#f43f5e" fill-opacity="0.26" stroke="#f43f5e" stroke-dasharray="4 3"/>
+          <rect x="562" y="56" width="24" height="20" rx="4" fill="#f43f5e"/>
+          <text x="628" y="160" fill="#fb7185" font-size="11" font-weight="700" text-anchor="middle">90° Corner (+9 to +12 dB)</text>
+          <text x="628" y="176" fill="#94a3b8" font-size="9.5" text-anchor="middle">Heavy boom • Bass EQ -3 to -4</text>
+        </svg>
+        <figcaption class="text-xs text-slate-400">Each nearby boundary concentrates spherical bass radiation into a smaller zone. Pulling a Sonos Five or Era 100 just 6–12 inches out of a corner dramatically restores vocal clarity.</figcaption>
+      </figure>
+
       <section class="space-y-3">
         <h2 class="text-xl sm:text-2xl font-bold text-slate-900 tracking-tight">
           5. The 4-Step Anti-Boom Checklist
@@ -406,12 +456,43 @@
 
     </article>
 
+    <!-- Related Guides Cross-Linking -->
+    <section class="mt-12 pt-8 border-t border-slate-200 space-y-4" data-section="related-guides">
+      <div class="flex items-center justify-between">
+        <h2 class="text-lg sm:text-xl font-bold text-slate-900 tracking-tight">Related Acoustic Placement Guides</h2>
+        <a href="/guides/" class="text-xs font-bold text-amber-700 hover:text-amber-800">View all 40 guides →</a>
+      </div>
+      <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+          <a href="/guides/sonos-five-vertical-vs-horizontal-orientation.html" class="group block p-4 bg-white rounded-xl border border-slate-200 hover:border-amber-400 hover:shadow-md transition-all">
+            <span class="inline-block text-[10px] font-bold uppercase tracking-wider text-amber-800 bg-amber-50 border border-amber-200 px-2 py-0.5 rounded mb-2">Hi-Fi Acoustics</span>
+            <h3 class="text-sm font-bold text-slate-900 group-hover:text-amber-700 leading-snug transition-colors">Sonos Five: Vertical vs Horizontal Placement Acoustics</h3>
+            <span class="inline-block mt-2 text-xs font-semibold text-slate-500 group-hover:text-slate-900">Read Guide →</span>
+          </a>
+          <a href="/guides/sonos-corner-placement-boundary-gain-fix.html" class="group block p-4 bg-white rounded-xl border border-slate-200 hover:border-amber-400 hover:shadow-md transition-all">
+            <span class="inline-block text-[10px] font-bold uppercase tracking-wider text-amber-800 bg-amber-50 border border-amber-200 px-2 py-0.5 rounded mb-2">Boundary Acoustics</span>
+            <h3 class="text-sm font-bold text-slate-900 group-hover:text-amber-700 leading-snug transition-colors">Sonos Speakers in Room Corners: How to Tame +9dB Bass Boom</h3>
+            <span class="inline-block mt-2 text-xs font-semibold text-slate-500 group-hover:text-slate-900">Read Guide →</span>
+          </a>
+          <a href="/guides/sonos-trueplay-tuning-common-mistakes.html" class="group block p-4 bg-white rounded-xl border border-slate-200 hover:border-amber-400 hover:shadow-md transition-all">
+            <span class="inline-block text-[10px] font-bold uppercase tracking-wider text-amber-800 bg-amber-50 border border-amber-200 px-2 py-0.5 rounded mb-2">Calibration & Trueplay</span>
+            <h3 class="text-sm font-bold text-slate-900 group-hover:text-amber-700 leading-snug transition-colors">7 Sonos Trueplay Tuning Mistakes Ruining Your Room EQ</h3>
+            <span class="inline-block mt-2 text-xs font-semibold text-slate-500 group-hover:text-slate-900">Read Guide →</span>
+          </a>
+          <a href="/guides/sonos-arc-ultra-sound-motion-placement.html" class="group block p-4 bg-white rounded-xl border border-slate-200 hover:border-amber-400 hover:shadow-md transition-all">
+            <span class="inline-block text-[10px] font-bold uppercase tracking-wider text-amber-800 bg-amber-50 border border-amber-200 px-2 py-0.5 rounded mb-2">Flagship Cinema</span>
+            <h3 class="text-sm font-bold text-slate-900 group-hover:text-amber-700 leading-snug transition-colors">Sonos Arc Ultra Placement: Sound Motion Woofer Acoustic Clearances</h3>
+            <span class="inline-block mt-2 text-xs font-semibold text-slate-500 group-hover:text-slate-900">Read Guide →</span>
+          </a>
+      </div>
+    </section>
+
+
     <!-- Return to Hub Links -->
     <div class="mt-12 pt-8 border-t border-slate-200 flex flex-col sm:flex-row items-center justify-between gap-4">
-      <a href="https://soundstageguide.com/guides/" class="text-xs font-bold text-slate-900 hover:text-amber-600 flex items-center gap-1 transition-colors">
+      <a href="/guides/" class="text-xs font-bold text-slate-900 hover:text-amber-600 flex items-center gap-1 transition-colors">
         <span>←</span> Back to All Placement Guides
       </a>
-      <a href="https://soundstageguide.com/#eq-tuner" class="text-xs font-bold text-amber-700 hover:text-amber-800 transition-colors">
+      <a href="/#eq-tuner" class="text-xs font-bold text-amber-700 hover:text-amber-800 transition-colors">
         Open Interactive EQ Tuner →
       </a>
     </div>
@@ -430,11 +511,13 @@
       </div>
 
       <div class="flex flex-wrap justify-center gap-6 pt-2 text-xs font-semibold text-slate-600">
-        <a href="https://soundstageguide.com/" class="hover:text-slate-900 transition-colors">Home</a>
-        <a href="https://soundstageguide.com/#calculator" class="hover:text-slate-900 transition-colors">Acoustic Calculator</a>
-        <a href="https://soundstageguide.com/#matrix" class="hover:text-slate-900 transition-colors">Clearance Matrix</a>
-        <a href="https://soundstageguide.com/guides/" class="hover:text-slate-900 transition-colors">Acoustic Guides Directory</a>
-        <a href="https://soundstageguide.com/#privacy" class="hover:text-slate-900 transition-colors">Privacy Policy</a>
+        <a href="/" class="hover:text-slate-900 transition-colors">Home</a>
+        <a href="/#calculator" class="hover:text-slate-900 transition-colors">Acoustic Calculator</a>
+        <a href="/#matrix" class="hover:text-slate-900 transition-colors">Clearance Matrix</a>
+        <a href="/guides/" class="hover:text-slate-900 transition-colors">Acoustic Guides Directory</a>
+        <a href="/about.html" class="hover:text-slate-900 transition-colors">About &amp; Methodology</a>
+        <a href="/privacy.html" class="hover:text-slate-900 transition-colors">Privacy Policy</a>
+        <button type="button" onclick="window.SoundstageConsent && window.SoundstageConsent.open()" class="hover:text-slate-900 transition-colors cursor-pointer">Cookie Settings</button>
       </div>
 
       <div class="text-center space-y-2 pt-2">

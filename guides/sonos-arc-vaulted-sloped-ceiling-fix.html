@@ -1,14 +1,21 @@
 <!DOCTYPE html>
 <html lang="en" class="scroll-smooth">
 <head>
-  <!-- Google tag (gtag.js) -->
-  <script async src="https://www.googletagmanager.com/gtag/js?id=G-63LZ6DCD7R"></script>
+  <!-- Google tag (gtag.js) with GDPR Consent Mode v2 (Default Denied) -->
   <script>
     window.dataLayer = window.dataLayer || [];
     function gtag(){dataLayer.push(arguments);}
+    gtag('consent', 'default', {
+      'analytics_storage': 'denied',
+      'ad_storage': 'denied',
+      'ad_user_data': 'denied',
+      'ad_personalization': 'denied'
+    });
+  </script>
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-63LZ6DCD7R"></script>
+  <script>
     gtag('js', new Date());
-
-    gtag('config', 'G-63LZ6DCD7R');
+    gtag('config', 'G-63LZ6DCD7R', { 'anonymize_ip': true });
   </script>
 
   <meta charset="UTF-8">
@@ -22,35 +29,20 @@
   <meta property="og:url" content="https://soundstageguide.com/guides/sonos-arc-vaulted-sloped-ceiling-fix.html">
   <meta property="og:title" content="Sonos Arc on Vaulted or Sloped Ceilings: How to Fix Lost Atmos Height">
   <meta property="og:description" content="Solve weak or missing Dolby Atmos height effects from your Sonos Arc or Arc Ultra in living rooms with vaulted, cathedral, or pitched ceilings.">
+  <meta property="og:image" content="https://soundstageguide.com/og-image.png">
 
   <!-- Twitter Card -->
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:url" content="https://soundstageguide.com/guides/sonos-arc-vaulted-sloped-ceiling-fix.html">
   <meta name="twitter:title" content="Sonos Arc on Vaulted or Sloped Ceilings: How to Fix Lost Atmos Height">
   <meta name="twitter:description" content="Solve weak or missing Dolby Atmos height effects from your Sonos Arc or Arc Ultra in living rooms with vaulted, cathedral, or pitched ceilings.">
+  <meta name="twitter:image" content="https://soundstageguide.com/og-image.png">
 
   <!-- Favicon (Inline Acoustic Wave SVG) -->
   <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='6' fill='%230f172a'/><path d='M7 16h2m3-5v10m5-13v16m5-11v6m5-4h2' stroke='%23f59e0b' stroke-width='2.5' stroke-linecap='round'/></svg>">
 
-  <!-- Tailwind CSS CDN -->
-  <script src="https://cdn.tailwindcss.com"></script>
-  <script>
-    tailwind.config = {
-      theme: {
-        extend: {
-          colors: {
-            brand: {
-              50: '#f8fafc',
-              100: '#f1f5f9',
-              800: '#1e293b',
-              900: '#0f172a',
-              amber: '#f59e0b',
-            }
-          }
-        }
-      }
-    }
-  </script>
+  <!-- Compiled Production Stylesheet -->
+  <link rel="stylesheet" href="/styles.css">
 
   <!-- Structured Data: Article & FAQPage -->
   <script type="application/ld+json">
@@ -109,14 +101,14 @@
   <!-- Header / Navigation -->
   <header class="border-b border-slate-200 bg-white sticky top-0 z-30 shadow-sm">
     <div class="max-w-4xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between">
-      <a href="https://soundstageguide.com/" class="flex items-center gap-2">
+      <a href="/" class="flex items-center gap-2">
         <span class="bg-slate-900 text-white font-black text-sm sm:text-base px-2.5 py-1 rounded tracking-tight">SOUNDSTAGE</span>
         <span class="font-semibold text-slate-700 tracking-tight text-sm sm:text-base">Guide</span>
       </a>
       <nav class="flex items-center gap-4 sm:gap-6 text-xs sm:text-sm font-medium text-slate-600">
-        <a href="https://soundstageguide.com/#calculator" class="hover:text-slate-900 transition-colors">Acoustic Calculator</a>
-        <a href="https://soundstageguide.com/#matrix" class="hover:text-slate-900 transition-colors">Clearance Matrix</a>
-        <a href="https://soundstageguide.com/guides/" class="hover:text-slate-900 transition-colors">All Guides</a>
+        <a href="/#calculator" class="hover:text-slate-900 transition-colors">Acoustic Calculator</a>
+        <a href="/#matrix" class="hover:text-slate-900 transition-colors">Clearance Matrix</a>
+        <a href="/guides/" class="hover:text-slate-900 transition-colors">All Guides</a>
       </nav>
     </div>
   </header>
@@ -126,9 +118,9 @@
     
     <!-- Breadcrumbs -->
     <nav class="flex items-center gap-2 text-xs text-slate-500 mb-6 font-medium">
-      <a href="https://soundstageguide.com/" class="hover:text-slate-900 transition-colors">Home</a>
+      <a href="/" class="hover:text-slate-900 transition-colors">Home</a>
       <span>/</span>
-      <a href="https://soundstageguide.com/guides/" class="hover:text-slate-900 transition-colors">Guides</a>
+      <a href="/guides/" class="hover:text-slate-900 transition-colors">Guides</a>
       <span>/</span>
       <span class="text-slate-800 font-semibold truncate">Sonos Arc Vaulted Ceiling Fix</span>
     </nav>
@@ -136,7 +128,7 @@
     <!-- Article Header -->
     <header class="mb-10 space-y-4">
       <div class="flex items-center gap-2.5">
-        <span class="px-2.5 py-0.5 rounded text-xs font-bold bg-amber-100 text-amber-900 border-amber-200">
+        <span class="px-2.5 py-0.5 rounded text-xs font-bold bg-amber-100 text-amber-900 border border-amber-200">
           Architectural Acoustics
         </span>
         <span class="text-xs text-slate-400">6 min read • Cathedral Ceiling Atmos Solutions</span>
@@ -161,7 +153,7 @@
           <p class="text-sm font-semibold text-slate-200">Have a non-standard TV size or ceiling height?</p>
           <p class="text-xs text-slate-400">Calculate your exact TV drop gap and ceiling reflection angle in seconds.</p>
         </div>
-        <a href="https://soundstageguide.com/#calculator" class="whitespace-nowrap px-4 py-2.5 rounded-lg bg-amber-500 hover:bg-amber-400 text-slate-950 font-bold text-xs tracking-tight text-center transition-all shadow">
+        <a href="/#calculator" class="whitespace-nowrap px-4 py-2.5 rounded-lg bg-amber-500 hover:bg-amber-400 text-slate-950 font-bold text-xs tracking-tight text-center transition-all shadow">
           Launch Room Tool →
         </a>
       </div>
@@ -217,6 +209,33 @@
       </div>
 
       
+            <!-- Inline Acoustic Diagram: Vaulted Ceiling Reflection Scatter -->
+      <figure class="bg-slate-950 border border-slate-800 rounded-2xl p-5 sm:p-6 text-white space-y-3 shadow-md" data-diagram="vaulted-ceiling">
+        <div class="flex items-center justify-between">
+          <span class="text-[11px] font-bold uppercase tracking-wider text-amber-400">Acoustic Blueprint • Snell's Law on Pitched Ceilings</span>
+          <span class="text-[11px] text-slate-400">Why Sloped Ceilings Miss the Sofa</span>
+        </div>
+        <svg viewBox="0 0 760 235" class="w-full h-auto font-sans select-none" role="img" aria-label="Side profile showing sloped ceiling deflecting upward Dolby Atmos soundwaves past the seated listener">
+          <!-- Sloped ceiling -->
+          <line x1="60" y1="108" x2="700" y2="26" stroke="#64748b" stroke-width="3"/>
+          <text x="390" y="48" fill="#94a3b8" font-size="10" font-weight="700" text-anchor="middle" transform="rotate(-7 390 48)">VAULTED / SLOPED CEILING (&gt;15° PITCH)</text>
+          <!-- Floor & wall -->
+          <line x1="80" y1="105" x2="80" y2="210" stroke="#334155" stroke-width="2"/>
+          <line x1="60" y1="210" x2="700" y2="210" stroke="#475569" stroke-width="2"/>
+          <!-- Soundbar -->
+          <rect x="96" y="168" width="52" height="12" rx="3" fill="#1e293b" stroke="#f59e0b" stroke-width="2"/>
+          <text x="122" y="196" fill="#fbbf24" font-size="10" font-weight="700" text-anchor="middle">Arc / Ultra</text>
+          <!-- Deflected Atmos ray missing listener -->
+          <path d="M 122 168 L 285 78 L 690 132" fill="none" stroke="#f43f5e" stroke-width="3" stroke-dasharray="6 4"/>
+          <circle cx="285" cy="78" r="5" fill="#f43f5e"/>
+          <text x="485" y="96" fill="#fb7185" font-size="10.5" font-weight="700" text-anchor="middle">✕ Deflected Over Listener's Head</text>
+          <!-- Listener -->
+          <circle cx="520" cy="172" r="14" fill="#cbd5e1"/>
+          <text x="520" y="200" fill="#e2e8f0" font-size="10" font-weight="700" text-anchor="middle">Listener</text>
+        </svg>
+        <figcaption class="text-xs text-slate-400">Sloped ceilings reflect upward soundwaves behind the couch. Compensate by boosting Height Audio (+4 to +6 dB) and adding Era 300 surrounds.</figcaption>
+      </figure>
+
       <section class="space-y-3">
         <h2 class="text-xl sm:text-2xl font-bold text-slate-900 tracking-tight">
           1. The Law of Reflection: Why Sloped Ceilings Scatter Atmos
@@ -228,6 +247,33 @@
         
       </section>
     
+            <!-- Inline Acoustic Diagram: Vaulted Ceiling Reflection Scatter -->
+      <figure class="bg-slate-950 border border-slate-800 rounded-2xl p-5 sm:p-6 text-white space-y-3 shadow-md" data-diagram="vaulted-ceiling">
+        <div class="flex items-center justify-between">
+          <span class="text-[11px] font-bold uppercase tracking-wider text-amber-400">Acoustic Blueprint • Snell's Law on Pitched Ceilings</span>
+          <span class="text-[11px] text-slate-400">Why Sloped Ceilings Miss the Sofa</span>
+        </div>
+        <svg viewBox="0 0 760 235" class="w-full h-auto font-sans select-none" role="img" aria-label="Side profile showing sloped ceiling deflecting upward Dolby Atmos soundwaves past the seated listener">
+          <!-- Sloped ceiling -->
+          <line x1="60" y1="108" x2="700" y2="26" stroke="#64748b" stroke-width="3"/>
+          <text x="390" y="48" fill="#94a3b8" font-size="10" font-weight="700" text-anchor="middle" transform="rotate(-7 390 48)">VAULTED / SLOPED CEILING (&gt;15° PITCH)</text>
+          <!-- Floor & wall -->
+          <line x1="80" y1="105" x2="80" y2="210" stroke="#334155" stroke-width="2"/>
+          <line x1="60" y1="210" x2="700" y2="210" stroke="#475569" stroke-width="2"/>
+          <!-- Soundbar -->
+          <rect x="96" y="168" width="52" height="12" rx="3" fill="#1e293b" stroke="#f59e0b" stroke-width="2"/>
+          <text x="122" y="196" fill="#fbbf24" font-size="10" font-weight="700" text-anchor="middle">Arc / Ultra</text>
+          <!-- Deflected Atmos ray missing listener -->
+          <path d="M 122 168 L 285 78 L 690 132" fill="none" stroke="#f43f5e" stroke-width="3" stroke-dasharray="6 4"/>
+          <circle cx="285" cy="78" r="5" fill="#f43f5e"/>
+          <text x="485" y="96" fill="#fb7185" font-size="10.5" font-weight="700" text-anchor="middle">✕ Deflected Over Listener's Head</text>
+          <!-- Listener -->
+          <circle cx="520" cy="172" r="14" fill="#cbd5e1"/>
+          <text x="520" y="200" fill="#e2e8f0" font-size="10" font-weight="700" text-anchor="middle">Listener</text>
+        </svg>
+        <figcaption class="text-xs text-slate-400">Sloped ceilings reflect upward soundwaves behind the couch. Compensate by boosting Height Audio (+4 to +6 dB) and adding Era 300 surrounds.</figcaption>
+      </figure>
+
       <section class="space-y-3">
         <h2 class="text-xl sm:text-2xl font-bold text-slate-900 tracking-tight">
           2. The Height Audio Boost in the Sonos App
@@ -244,6 +290,33 @@
         
       </section>
     
+            <!-- Inline Acoustic Diagram: Vaulted Ceiling Reflection Scatter -->
+      <figure class="bg-slate-950 border border-slate-800 rounded-2xl p-5 sm:p-6 text-white space-y-3 shadow-md" data-diagram="vaulted-ceiling">
+        <div class="flex items-center justify-between">
+          <span class="text-[11px] font-bold uppercase tracking-wider text-amber-400">Acoustic Blueprint • Snell's Law on Pitched Ceilings</span>
+          <span class="text-[11px] text-slate-400">Why Sloped Ceilings Miss the Sofa</span>
+        </div>
+        <svg viewBox="0 0 760 235" class="w-full h-auto font-sans select-none" role="img" aria-label="Side profile showing sloped ceiling deflecting upward Dolby Atmos soundwaves past the seated listener">
+          <!-- Sloped ceiling -->
+          <line x1="60" y1="108" x2="700" y2="26" stroke="#64748b" stroke-width="3"/>
+          <text x="390" y="48" fill="#94a3b8" font-size="10" font-weight="700" text-anchor="middle" transform="rotate(-7 390 48)">VAULTED / SLOPED CEILING (&gt;15° PITCH)</text>
+          <!-- Floor & wall -->
+          <line x1="80" y1="105" x2="80" y2="210" stroke="#334155" stroke-width="2"/>
+          <line x1="60" y1="210" x2="700" y2="210" stroke="#475569" stroke-width="2"/>
+          <!-- Soundbar -->
+          <rect x="96" y="168" width="52" height="12" rx="3" fill="#1e293b" stroke="#f59e0b" stroke-width="2"/>
+          <text x="122" y="196" fill="#fbbf24" font-size="10" font-weight="700" text-anchor="middle">Arc / Ultra</text>
+          <!-- Deflected Atmos ray missing listener -->
+          <path d="M 122 168 L 285 78 L 690 132" fill="none" stroke="#f43f5e" stroke-width="3" stroke-dasharray="6 4"/>
+          <circle cx="285" cy="78" r="5" fill="#f43f5e"/>
+          <text x="485" y="96" fill="#fb7185" font-size="10.5" font-weight="700" text-anchor="middle">✕ Deflected Over Listener's Head</text>
+          <!-- Listener -->
+          <circle cx="520" cy="172" r="14" fill="#cbd5e1"/>
+          <text x="520" y="200" fill="#e2e8f0" font-size="10" font-weight="700" text-anchor="middle">Listener</text>
+        </svg>
+        <figcaption class="text-xs text-slate-400">Sloped ceilings reflect upward soundwaves behind the couch. Compensate by boosting Height Audio (+4 to +6 dB) and adding Era 300 surrounds.</figcaption>
+      </figure>
+
       <section class="space-y-3">
         <h2 class="text-xl sm:text-2xl font-bold text-slate-900 tracking-tight">
           3. Tilting Brackets & Mechanical Angle Compensation
@@ -305,12 +378,43 @@
 
     </article>
 
+    <!-- Related Guides Cross-Linking -->
+    <section class="mt-12 pt-8 border-t border-slate-200 space-y-4" data-section="related-guides">
+      <div class="flex items-center justify-between">
+        <h2 class="text-lg sm:text-xl font-bold text-slate-900 tracking-tight">Related Acoustic Placement Guides</h2>
+        <a href="/guides/" class="text-xs font-bold text-amber-700 hover:text-amber-800">View all 40 guides →</a>
+      </div>
+      <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+          <a href="/guides/sonos-beam-gen-2-placement-guide.html" class="group block p-4 bg-white rounded-xl border border-slate-200 hover:border-amber-400 hover:shadow-md transition-all">
+            <span class="inline-block text-[10px] font-bold uppercase tracking-wider text-amber-800 bg-amber-50 border border-amber-200 px-2 py-0.5 rounded mb-2">Compact Cinema</span>
+            <h3 class="text-sm font-bold text-slate-900 group-hover:text-amber-700 leading-snug transition-colors">Sonos Beam Gen 2 Placement: Small Room Acoustic Setup Guide</h3>
+            <span class="inline-block mt-2 text-xs font-semibold text-slate-500 group-hover:text-slate-900">Read Guide →</span>
+          </a>
+          <a href="/guides/sonos-soundbar-fireplace-mantel-mounting.html" class="group block p-4 bg-white rounded-xl border border-slate-200 hover:border-amber-400 hover:shadow-md transition-all">
+            <span class="inline-block text-[10px] font-bold uppercase tracking-wider text-amber-800 bg-amber-50 border border-amber-200 px-2 py-0.5 rounded mb-2">Home Cinema Installation</span>
+            <h3 class="text-sm font-bold text-slate-900 group-hover:text-amber-700 leading-snug transition-colors">Mounting a Sonos Soundbar Above a Fireplace: Heat & Acoustic Rules</h3>
+            <span class="inline-block mt-2 text-xs font-semibold text-slate-500 group-hover:text-slate-900">Read Guide →</span>
+          </a>
+          <a href="/guides/sonos-soundbar-curved-tv-acoustic-clearance.html" class="group block p-4 bg-white rounded-xl border border-slate-200 hover:border-amber-400 hover:shadow-md transition-all">
+            <span class="inline-block text-[10px] font-bold uppercase tracking-wider text-amber-800 bg-amber-50 border border-amber-200 px-2 py-0.5 rounded mb-2">Home Cinema</span>
+            <h3 class="text-sm font-bold text-slate-900 group-hover:text-amber-700 leading-snug transition-colors">Sonos Arc & Beam with Curved TVs: Acoustic Alignment Guide</h3>
+            <span class="inline-block mt-2 text-xs font-semibold text-slate-500 group-hover:text-slate-900">Read Guide →</span>
+          </a>
+          <a href="/guides/era-300-surround-placement.html" class="group block p-4 bg-white rounded-xl border border-slate-200 hover:border-amber-400 hover:shadow-md transition-all">
+            <span class="inline-block text-[10px] font-bold uppercase tracking-wider text-amber-800 bg-amber-50 border border-amber-200 px-2 py-0.5 rounded mb-2">Surround Channel Architecture</span>
+            <h3 class="text-sm font-bold text-slate-900 group-hover:text-amber-700 leading-snug transition-colors">Why You Shouldn't Angle Era 300 Surrounds (Toe-In Explained)</h3>
+            <span class="inline-block mt-2 text-xs font-semibold text-slate-500 group-hover:text-slate-900">Read Guide →</span>
+          </a>
+      </div>
+    </section>
+
+
     <!-- Return to Hub Links -->
     <div class="mt-12 pt-8 border-t border-slate-200 flex flex-col sm:flex-row items-center justify-between gap-4">
-      <a href="https://soundstageguide.com/guides/" class="text-xs font-bold text-slate-900 hover:text-amber-600 flex items-center gap-1 transition-colors">
+      <a href="/guides/" class="text-xs font-bold text-slate-900 hover:text-amber-600 flex items-center gap-1 transition-colors">
         <span>←</span> Back to All Placement Guides
       </a>
-      <a href="https://soundstageguide.com/#calculator" class="text-xs font-bold text-amber-700 hover:text-amber-800 transition-colors">
+      <a href="/#calculator" class="text-xs font-bold text-amber-700 hover:text-amber-800 transition-colors">
         Calculate Your Exact Room Clearance →
       </a>
     </div>
@@ -329,11 +433,13 @@
       </div>
 
       <div class="flex flex-wrap justify-center gap-6 pt-2 text-xs font-semibold text-slate-600">
-        <a href="https://soundstageguide.com/" class="hover:text-slate-900 transition-colors">Home</a>
-        <a href="https://soundstageguide.com/#calculator" class="hover:text-slate-900 transition-colors">Acoustic Calculator</a>
-        <a href="https://soundstageguide.com/#matrix" class="hover:text-slate-900 transition-colors">Clearance Matrix</a>
-        <a href="https://soundstageguide.com/guides/" class="hover:text-slate-900 transition-colors">Acoustic Guides Directory</a>
-        <a href="https://soundstageguide.com/#privacy" class="hover:text-slate-900 transition-colors">Privacy Policy</a>
+        <a href="/" class="hover:text-slate-900 transition-colors">Home</a>
+        <a href="/#calculator" class="hover:text-slate-900 transition-colors">Acoustic Calculator</a>
+        <a href="/#matrix" class="hover:text-slate-900 transition-colors">Clearance Matrix</a>
+        <a href="/guides/" class="hover:text-slate-900 transition-colors">Acoustic Guides Directory</a>
+        <a href="/about.html" class="hover:text-slate-900 transition-colors">About &amp; Methodology</a>
+        <a href="/privacy.html" class="hover:text-slate-900 transition-colors">Privacy Policy</a>
+        <button type="button" onclick="window.SoundstageConsent && window.SoundstageConsent.open()" class="hover:text-slate-900 transition-colors cursor-pointer">Cookie Settings</button>
       </div>
 
       <div class="text-center space-y-2 pt-2">

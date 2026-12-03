@@ -1,14 +1,21 @@
 <!DOCTYPE html>
 <html lang="en" class="scroll-smooth">
 <head>
-  <!-- Google tag (gtag.js) -->
-  <script async src="https://www.googletagmanager.com/gtag/js?id=G-63LZ6DCD7R"></script>
+  <!-- Google tag (gtag.js) with GDPR Consent Mode v2 (Default Denied) -->
   <script>
     window.dataLayer = window.dataLayer || [];
     function gtag(){dataLayer.push(arguments);}
+    gtag('consent', 'default', {
+      'analytics_storage': 'denied',
+      'ad_storage': 'denied',
+      'ad_user_data': 'denied',
+      'ad_personalization': 'denied'
+    });
+  </script>
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-63LZ6DCD7R"></script>
+  <script>
     gtag('js', new Date());
-
-    gtag('config', 'G-63LZ6DCD7R');
+    gtag('config', 'G-63LZ6DCD7R', { 'anonymize_ip': true });
   </script>
 
   <meta charset="UTF-8">
@@ -22,35 +29,20 @@
   <meta property="og:url" content="https://soundstageguide.com/guides/">
   <meta property="og:title" content="Sonos Acoustic Placement & Troubleshooting Guides | SoundstageGuide">
   <meta property="og:description" content="Explore our complete library of Sonos acoustic guides, TV bezel clearance rules, and surround alignment walkthroughs.">
+  <meta property="og:image" content="https://soundstageguide.com/og-image.png">
 
   <!-- Twitter Card -->
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:url" content="https://soundstageguide.com/guides/">
   <meta name="twitter:title" content="Sonos Acoustic Placement & Troubleshooting Guides | SoundstageGuide">
   <meta name="twitter:description" content="In-depth acoustic engineering and placement guides for Sonos Arc, Arc Ultra, Era 100, Era 300, and Sub.">
+  <meta name="twitter:image" content="https://soundstageguide.com/og-image.png">
 
   <!-- Favicon (Inline Acoustic Wave SVG) -->
   <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='6' fill='%230f172a'/><path d='M7 16h2m3-5v10m5-13v16m5-11v6m5-4h2' stroke='%23f59e0b' stroke-width='2.5' stroke-linecap='round'/></svg>">
 
-  <!-- Tailwind CSS CDN -->
-  <script src="https://cdn.tailwindcss.com"></script>
-  <script>
-    tailwind.config = {
-      theme: {
-        extend: {
-          colors: {
-            brand: {
-              50: '#f8fafc',
-              100: '#f1f5f9',
-              800: '#1e293b',
-              900: '#0f172a',
-              amber: '#f59e0b',
-            }
-          }
-        }
-      }
-    }
-  </script>
+  <!-- Compiled Production Stylesheet -->
+  <link rel="stylesheet" href="/styles.css">
 
   <!-- Structured Data: CollectionPage & ItemList Schema -->
   <script type="application/ld+json">
@@ -323,15 +315,15 @@
   <!-- Header / Navigation -->
   <header class="border-b border-slate-200 bg-white sticky top-0 z-30 shadow-sm">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between">
-      <a href="https://soundstageguide.com/" class="flex items-center gap-2">
+      <a href="/" class="flex items-center gap-2">
         <span class="bg-slate-900 text-white font-black text-sm sm:text-base px-2.5 py-1 rounded tracking-tight">SOUNDSTAGE</span>
         <span class="font-semibold text-slate-700 tracking-tight text-sm sm:text-base">Guide</span>
       </a>
       <nav class="flex items-center gap-4 sm:gap-6 text-xs sm:text-sm font-medium text-slate-600">
-        <a href="https://soundstageguide.com/" class="hover:text-slate-900 transition-colors">Home</a>
-        <a href="https://soundstageguide.com/#calculator" class="hover:text-slate-900 transition-colors">Acoustic Calculator</a>
-        <a href="https://soundstageguide.com/#matrix" class="hover:text-slate-900 transition-colors">Clearance Matrix</a>
-        <a href="https://soundstageguide.com/#eq-tuner" class="hover:text-slate-900 transition-colors hidden sm:inline-block">EQ Tuner</a>
+        <a href="/" class="hover:text-slate-900 transition-colors">Home</a>
+        <a href="/#calculator" class="hover:text-slate-900 transition-colors">Acoustic Calculator</a>
+        <a href="/#matrix" class="hover:text-slate-900 transition-colors">Clearance Matrix</a>
+        <a href="/#eq-tuner" class="hover:text-slate-900 transition-colors hidden sm:inline-block">EQ Tuner</a>
       </nav>
     </div>
   </header>
@@ -341,7 +333,7 @@
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
       <div class="max-w-3xl">
         <nav class="flex items-center gap-2 text-xs text-slate-500 mb-4 font-medium">
-          <a href="https://soundstageguide.com/" class="hover:text-slate-900 transition-colors">Home</a>
+          <a href="/" class="hover:text-slate-900 transition-colors">Home</a>
           <span>/</span>
           <span class="text-slate-800 font-semibold">Guides</span>
         </nav>
@@ -365,16 +357,48 @@
         <span class="text-xs font-bold uppercase tracking-wider text-amber-400">Looking for Instant Room Numbers?</span>
         <p class="text-sm font-semibold text-slate-200">Use our interactive clearance &amp; Atmos angle calculator on the homepage.</p>
       </div>
-      <a href="https://soundstageguide.com/#calculator" class="whitespace-nowrap px-4 py-2.5 rounded-lg bg-amber-500 hover:bg-amber-400 text-slate-950 font-bold text-xs tracking-tight text-center transition-all shadow">
+      <a href="/#calculator" class="whitespace-nowrap px-4 py-2.5 rounded-lg bg-amber-500 hover:bg-amber-400 text-slate-950 font-bold text-xs tracking-tight text-center transition-all shadow">
         Open Room Calculator →
       </a>
     </div>
   </section>
 
   <!-- Articles Directory Grid -->
-  <main class="flex-grow py-12 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 w-full">
-    
-    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 sm:gap-8">
+  <main class="flex-grow py-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 w-full space-y-8">
+
+    <!-- Search & Speaker Model Filter Bar -->
+    <div class="bg-white border border-slate-200 rounded-2xl p-4 sm:p-5 shadow-sm space-y-4">
+      <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+        <div class="relative flex-grow max-w-xl">
+          <label for="guide-search" class="sr-only">Search Sonos placement guides</label>
+          <input type="search" id="guide-search" placeholder="Search guides (e.g. Arc Ultra, Era 300, Kallax, Trueplay, fireplace, Sub Mini)..."
+                 class="w-full bg-slate-50 border border-slate-300 rounded-xl px-4 py-2.5 text-sm text-slate-900 placeholder-slate-400 focus:outline-none focus:ring-2 focus:ring-amber-500 focus:bg-white transition-all">
+        </div>
+        <div class="flex items-center justify-between sm:justify-end gap-3 text-xs text-slate-500">
+          <span>Showing <strong id="guides-count" class="text-slate-900">40</strong> of 40 guides</span>
+          <button type="button" id="guides-reset" class="hidden text-amber-700 hover:text-amber-800 font-bold underline cursor-pointer">Reset</button>
+        </div>
+      </div>
+
+      <div class="flex flex-wrap gap-2" id="guide-filter-buttons" role="group" aria-label="Filter guides by speaker or topic">
+        <button type="button" data-topic="all" class="guide-filter-btn px-3 py-1.5 rounded-lg text-xs font-bold transition-all bg-slate-900 text-white shadow-sm cursor-pointer">All Guides</button>
+        <button type="button" data-topic="arc" class="guide-filter-btn px-3 py-1.5 rounded-lg text-xs font-semibold transition-all bg-white border border-slate-300 text-slate-700 hover:bg-slate-50 cursor-pointer">Arc &amp; Arc Ultra</button>
+        <button type="button" data-topic="beam-ray" class="guide-filter-btn px-3 py-1.5 rounded-lg text-xs font-semibold transition-all bg-white border border-slate-300 text-slate-700 hover:bg-slate-50 cursor-pointer">Beam &amp; Ray</button>
+        <button type="button" data-topic="era" class="guide-filter-btn px-3 py-1.5 rounded-lg text-xs font-semibold transition-all bg-white border border-slate-300 text-slate-700 hover:bg-slate-50 cursor-pointer">Era 100 &amp; 300 / Surrounds</button>
+        <button type="button" data-topic="sub" class="guide-filter-btn px-3 py-1.5 rounded-lg text-xs font-semibold transition-all bg-white border border-slate-300 text-slate-700 hover:bg-slate-50 cursor-pointer">Sub &amp; Sub Mini</button>
+        <button type="button" data-topic="five-hifi" class="guide-filter-btn px-3 py-1.5 rounded-lg text-xs font-semibold transition-all bg-white border border-slate-300 text-slate-700 hover:bg-slate-50 cursor-pointer">Five / Amp / Vinyl</button>
+        <button type="button" data-topic="portable" class="guide-filter-btn px-3 py-1.5 rounded-lg text-xs font-semibold transition-all bg-white border border-slate-300 text-slate-700 hover:bg-slate-50 cursor-pointer">Portable &amp; Outdoor</button>
+        <button type="button" data-topic="acoustics" class="guide-filter-btn px-3 py-1.5 rounded-lg text-xs font-semibold transition-all bg-white border border-slate-300 text-slate-700 hover:bg-slate-50 cursor-pointer">Room Acoustics &amp; EQ</button>
+      </div>
+    </div>
+
+    <div id="guides-empty" class="hidden bg-white border border-slate-200 rounded-2xl p-10 text-center space-y-3">
+      <p class="text-base font-bold text-slate-900">No guides match your search.</p>
+      <p class="text-xs sm:text-sm text-slate-500">Try clearing your search term or selecting a different speaker model filter.</p>
+      <button type="button" id="guides-empty-reset" class="px-4 py-2 rounded-lg bg-amber-500 hover:bg-amber-400 text-slate-950 font-bold text-xs cursor-pointer">Show All 40 Guides</button>
+    </div>
+
+    <div id="guides-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 sm:gap-8">
       
       <!-- Guide 1: The Definitive Sonos Arc & Arc Ultra TV Clearance Guide -->
       <article class="flex flex-col bg-white border border-slate-200 rounded-2xl p-6 hover:border-slate-300 hover:shadow-lg transition-all">
@@ -383,7 +407,7 @@
           <span class="text-slate-400">6 min read</span>
         </div>
         <h2 class="text-xl font-bold text-slate-900 tracking-tight leading-snug mb-3">
-          <a href="https://soundstageguide.com/guides/sonos-arc-tv-clearance.html" class="hover:text-amber-600 transition-colors">
+          <a href="/guides/sonos-arc-tv-clearance.html" class="hover:text-amber-600 transition-colors">
             The Definitive Sonos Arc & Arc Ultra TV Clearance Guide
           </a>
         </h2>
@@ -391,7 +415,7 @@
           Why flush-mounted TV soundbars choke upward Atmos drivers, how to calculate your TV bezel drop distance, and when to use extendable wall brackets.
         </p>
         <div class="pt-4 border-t border-slate-100 flex items-center justify-between text-xs font-bold">
-          <a href="https://soundstageguide.com/guides/sonos-arc-tv-clearance.html" class="text-slate-900 hover:text-amber-600 flex items-center gap-1 transition-colors">
+          <a href="/guides/sonos-arc-tv-clearance.html" class="text-slate-900 hover:text-amber-600 flex items-center gap-1 transition-colors">
             Read Full Guide <span>→</span>
           </a>
         </div>
@@ -404,7 +428,7 @@
           <span class="text-slate-400">5 min read</span>
         </div>
         <h2 class="text-xl font-bold text-slate-900 tracking-tight leading-snug mb-3">
-          <a href="https://soundstageguide.com/guides/era-300-surround-placement.html" class="hover:text-amber-600 transition-colors">
+          <a href="/guides/era-300-surround-placement.html" class="hover:text-amber-600 transition-colors">
             Why You Shouldn't Angle Era 300 Surrounds (Toe-In Explained)
           </a>
         </h2>
@@ -412,7 +436,7 @@
           Traditional audio rules tell you to angle rear surrounds at the couch. We explain why doing this on the Era 300 collapses side wall reflection channels.
         </p>
         <div class="pt-4 border-t border-slate-100 flex items-center justify-between text-xs font-bold">
-          <a href="https://soundstageguide.com/guides/era-300-surround-placement.html" class="text-slate-900 hover:text-amber-600 flex items-center gap-1 transition-colors">
+          <a href="/guides/era-300-surround-placement.html" class="text-slate-900 hover:text-amber-600 flex items-center gap-1 transition-colors">
             Read Full Guide <span>→</span>
           </a>
         </div>
@@ -425,7 +449,7 @@
           <span class="text-slate-400">7 min read</span>
         </div>
         <h2 class="text-xl font-bold text-slate-900 tracking-tight leading-snug mb-3">
-          <a href="https://soundstageguide.com/guides/sonos-sub-crawling-guide.html" class="hover:text-amber-600 transition-colors">
+          <a href="/guides/sonos-sub-crawling-guide.html" class="hover:text-amber-600 transition-colors">
             Where to Put the Sonos Sub Mini in Small Apartments
           </a>
         </h2>
@@ -433,7 +457,7 @@
           Master the subwoofer crawl technique, prevent bass bleed to adjoining walls, and eliminate standing wave cancellation in compact living rooms.
         </p>
         <div class="pt-4 border-t border-slate-100 flex items-center justify-between text-xs font-bold">
-          <a href="https://soundstageguide.com/guides/sonos-sub-crawling-guide.html" class="text-slate-900 hover:text-amber-600 flex items-center gap-1 transition-colors">
+          <a href="/guides/sonos-sub-crawling-guide.html" class="text-slate-900 hover:text-amber-600 flex items-center gap-1 transition-colors">
             Read Full Guide <span>→</span>
           </a>
         </div>
@@ -446,7 +470,7 @@
           <span class="text-slate-400">8 min read</span>
         </div>
         <h2 class="text-xl font-bold text-slate-900 tracking-tight leading-snug mb-3">
-          <a href="https://soundstageguide.com/guides/sonos-inside-cabinets-guide.html" class="hover:text-amber-600 transition-colors">
+          <a href="/guides/sonos-inside-cabinets-guide.html" class="hover:text-amber-600 transition-colors">
             Can You Put Sonos Speakers Inside TV Consoles? (Model Breakdown)
           </a>
         </h2>
@@ -454,7 +478,7 @@
           The complete model-by-model compatibility test for enclosed shelving, cubbies, and IKEA Kallax units. Learn which speakers thrive and which will fail.
         </p>
         <div class="pt-4 border-t border-slate-100 flex items-center justify-between text-xs font-bold">
-          <a href="https://soundstageguide.com/guides/sonos-inside-cabinets-guide.html" class="text-slate-900 hover:text-amber-600 flex items-center gap-1 transition-colors">
+          <a href="/guides/sonos-inside-cabinets-guide.html" class="text-slate-900 hover:text-amber-600 flex items-center gap-1 transition-colors">
             Read Full Guide <span>→</span>
           </a>
         </div>
@@ -467,7 +491,7 @@
           <span class="text-slate-400">5 min read</span>
         </div>
         <h2 class="text-xl font-bold text-slate-900 tracking-tight leading-snug mb-3">
-          <a href="https://soundstageguide.com/guides/sonos-five-boomy-bass-fix.html" class="hover:text-amber-600 transition-colors">
+          <a href="/guides/sonos-five-boomy-bass-fix.html" class="hover:text-amber-600 transition-colors">
             How to Fix Boomy Bass on the Sonos Five Without Trueplay
           </a>
         </h2>
@@ -475,7 +499,7 @@
           Solving half-space wall gain and corner resonance when running Android or analog vinyl inputs without access to Apple Trueplay tuning microphones.
         </p>
         <div class="pt-4 border-t border-slate-100 flex items-center justify-between text-xs font-bold">
-          <a href="https://soundstageguide.com/guides/sonos-five-boomy-bass-fix.html" class="text-slate-900 hover:text-amber-600 flex items-center gap-1 transition-colors">
+          <a href="/guides/sonos-five-boomy-bass-fix.html" class="text-slate-900 hover:text-amber-600 flex items-center gap-1 transition-colors">
             Read Full Guide <span>→</span>
           </a>
         </div>
@@ -488,7 +512,7 @@
           <span class="text-slate-400">6 min read</span>
         </div>
         <h2 class="text-xl font-bold text-slate-900 tracking-tight leading-snug mb-3">
-          <a href="https://soundstageguide.com/guides/sonos-beam-gen-2-placement-guide.html" class="hover:text-amber-600 transition-colors">
+          <a href="/guides/sonos-beam-gen-2-placement-guide.html" class="hover:text-amber-600 transition-colors">
             Sonos Beam Gen 2 Placement: Small Room Acoustic Setup Guide
           </a>
         </h2>
@@ -496,7 +520,7 @@
           Why side-wall reflections and TV console front-lip placement dictate virtual Dolby Atmos clarity on the compact Sonos Beam Gen 2.
         </p>
         <div class="pt-4 border-t border-slate-100 flex items-center justify-between text-xs font-bold">
-          <a href="https://soundstageguide.com/guides/sonos-beam-gen-2-placement-guide.html" class="text-slate-900 hover:text-amber-600 flex items-center gap-1 transition-colors">
+          <a href="/guides/sonos-beam-gen-2-placement-guide.html" class="text-slate-900 hover:text-amber-600 flex items-center gap-1 transition-colors">
             Read Full Guide <span>→</span>
           </a>
         </div>
@@ -509,7 +533,7 @@
           <span class="text-slate-400">5 min read</span>
         </div>
         <h2 class="text-xl font-bold text-slate-900 tracking-tight leading-snug mb-3">
-          <a href="https://soundstageguide.com/guides/sonos-era-100-stereo-pair-spacing.html" class="hover:text-amber-600 transition-colors">
+          <a href="/guides/sonos-era-100-stereo-pair-spacing.html" class="hover:text-amber-600 transition-colors">
             Sonos Era 100 Stereo Pair Spacing & Angle Guide
           </a>
         </h2>
@@ -517,7 +541,7 @@
           Master the equilateral triangle rule, toe-in angles, and rear wall boundary clearance when pairing two Era 100s for wide two-channel music staging.
         </p>
         <div class="pt-4 border-t border-slate-100 flex items-center justify-between text-xs font-bold">
-          <a href="https://soundstageguide.com/guides/sonos-era-100-stereo-pair-spacing.html" class="text-slate-900 hover:text-amber-600 flex items-center gap-1 transition-colors">
+          <a href="/guides/sonos-era-100-stereo-pair-spacing.html" class="text-slate-900 hover:text-amber-600 flex items-center gap-1 transition-colors">
             Read Full Guide <span>→</span>
           </a>
         </div>
@@ -530,7 +554,7 @@
           <span class="text-slate-400">7 min read</span>
         </div>
         <h2 class="text-xl font-bold text-slate-900 tracking-tight leading-snug mb-3">
-          <a href="https://soundstageguide.com/guides/sonos-sub-dual-subwoofer-placement.html" class="hover:text-amber-600 transition-colors">
+          <a href="/guides/sonos-sub-dual-subwoofer-placement.html" class="hover:text-amber-600 transition-colors">
             Dual Sonos Sub Placement: How to Eliminate Bass Nulls & Dead Spots
           </a>
         </h2>
@@ -538,7 +562,7 @@
           Cancel axial standing waves and destroy room mode dead zones by positioning dual Sonos Sub Gen 3/4s on opposing midpoint walls or diagonal corners.
         </p>
         <div class="pt-4 border-t border-slate-100 flex items-center justify-between text-xs font-bold">
-          <a href="https://soundstageguide.com/guides/sonos-sub-dual-subwoofer-placement.html" class="text-slate-900 hover:text-amber-600 flex items-center gap-1 transition-colors">
+          <a href="/guides/sonos-sub-dual-subwoofer-placement.html" class="text-slate-900 hover:text-amber-600 flex items-center gap-1 transition-colors">
             Read Full Guide <span>→</span>
           </a>
         </div>
@@ -551,7 +575,7 @@
           <span class="text-slate-400">6 min read</span>
         </div>
         <h2 class="text-xl font-bold text-slate-900 tracking-tight leading-snug mb-3">
-          <a href="https://soundstageguide.com/guides/sonos-arc-vaulted-sloped-ceiling-fix.html" class="hover:text-amber-600 transition-colors">
+          <a href="/guides/sonos-arc-vaulted-sloped-ceiling-fix.html" class="hover:text-amber-600 transition-colors">
             Sonos Arc on Vaulted or Sloped Ceilings: How to Fix Lost Atmos Height
           </a>
         </h2>
@@ -559,7 +583,7 @@
           How Snell's law scatters upward Dolby Atmos waves on pitched ceilings, and how to compensate with Height Audio app boosts and tilting wall mounts.
         </p>
         <div class="pt-4 border-t border-slate-100 flex items-center justify-between text-xs font-bold">
-          <a href="https://soundstageguide.com/guides/sonos-arc-vaulted-sloped-ceiling-fix.html" class="text-slate-900 hover:text-amber-600 flex items-center gap-1 transition-colors">
+          <a href="/guides/sonos-arc-vaulted-sloped-ceiling-fix.html" class="text-slate-900 hover:text-amber-600 flex items-center gap-1 transition-colors">
             Read Full Guide <span>→</span>
           </a>
         </div>
@@ -572,7 +596,7 @@
           <span class="text-slate-400">6 min read</span>
         </div>
         <h2 class="text-xl font-bold text-slate-900 tracking-tight leading-snug mb-3">
-          <a href="https://soundstageguide.com/guides/sonos-surround-speaker-height-guide.html" class="hover:text-amber-600 transition-colors">
+          <a href="/guides/sonos-surround-speaker-height-guide.html" class="hover:text-amber-600 transition-colors">
             Ideal Sonos Surround Speaker Height: Stand vs Wall Mount Rules
           </a>
         </h2>
@@ -580,7 +604,7 @@
           Align Era 100 and Era 300 surrounds with Dolby seated ear-height standards (36–42 in) and avoid cushion absorption on rear wall sofas.
         </p>
         <div class="pt-4 border-t border-slate-100 flex items-center justify-between text-xs font-bold">
-          <a href="https://soundstageguide.com/guides/sonos-surround-speaker-height-guide.html" class="text-slate-900 hover:text-amber-600 flex items-center gap-1 transition-colors">
+          <a href="/guides/sonos-surround-speaker-height-guide.html" class="text-slate-900 hover:text-amber-600 flex items-center gap-1 transition-colors">
             Read Full Guide <span>→</span>
           </a>
         </div>
@@ -593,7 +617,7 @@
           <span class="text-slate-400">6 min read</span>
         </div>
         <h2 class="text-xl font-bold text-slate-900 tracking-tight leading-snug mb-3">
-          <a href="https://soundstageguide.com/guides/sonos-turntable-placement-vibration-isolation.html" class="hover:text-amber-600 transition-colors">
+          <a href="/guides/sonos-turntable-placement-vibration-isolation.html" class="hover:text-amber-600 transition-colors">
             Sonos Turntable Setup: Preventing Bass Feedback & Needle Skip
           </a>
         </h2>
@@ -601,7 +625,7 @@
           Stop low-frequency cabinet feedback howl and needle skipping when connecting vinyl record players to Sonos Five, Port, or Era line-in adapters.
         </p>
         <div class="pt-4 border-t border-slate-100 flex items-center justify-between text-xs font-bold">
-          <a href="https://soundstageguide.com/guides/sonos-turntable-placement-vibration-isolation.html" class="text-slate-900 hover:text-amber-600 flex items-center gap-1 transition-colors">
+          <a href="/guides/sonos-turntable-placement-vibration-isolation.html" class="text-slate-900 hover:text-amber-600 flex items-center gap-1 transition-colors">
             Read Full Guide <span>→</span>
           </a>
         </div>
@@ -614,7 +638,7 @@
           <span class="text-slate-400">5 min read</span>
         </div>
         <h2 class="text-xl font-bold text-slate-900 tracking-tight leading-snug mb-3">
-          <a href="https://soundstageguide.com/guides/sonos-move-2-outdoor-patio-placement.html" class="hover:text-amber-600 transition-colors">
+          <a href="/guides/sonos-move-2-outdoor-patio-placement.html" class="hover:text-amber-600 transition-colors">
             Sonos Move 2 Outdoor & Patio Placement: Maximizing Bass & Coverage
           </a>
         </h2>
@@ -622,7 +646,7 @@
           Harness exterior wall boundary gain to prevent thin open-air sound, dial in Auto Trueplay calibration, and position for wide patio stereo dispersion.
         </p>
         <div class="pt-4 border-t border-slate-100 flex items-center justify-between text-xs font-bold">
-          <a href="https://soundstageguide.com/guides/sonos-move-2-outdoor-patio-placement.html" class="text-slate-900 hover:text-amber-600 flex items-center gap-1 transition-colors">
+          <a href="/guides/sonos-move-2-outdoor-patio-placement.html" class="text-slate-900 hover:text-amber-600 flex items-center gap-1 transition-colors">
             Read Full Guide <span>→</span>
           </a>
         </div>
@@ -635,7 +659,7 @@
           <span class="text-slate-400">5 min read</span>
         </div>
         <h2 class="text-xl font-bold text-slate-900 tracking-tight leading-snug mb-3">
-          <a href="https://soundstageguide.com/guides/sonos-ray-desktop-pc-gaming-setup.html" class="hover:text-amber-600 transition-colors">
+          <a href="/guides/sonos-ray-desktop-pc-gaming-setup.html" class="hover:text-amber-600 transition-colors">
             Using the Sonos Ray as a PC Gaming Soundbar: Nearfield Audio Guide
           </a>
         </h2>
@@ -643,7 +667,7 @@
           Why the all-forward-firing Sonos Ray excels as a nearfield gaming soundbar under computer monitors with zero desk bounce or side-wall comb filtering.
         </p>
         <div class="pt-4 border-t border-slate-100 flex items-center justify-between text-xs font-bold">
-          <a href="https://soundstageguide.com/guides/sonos-ray-desktop-pc-gaming-setup.html" class="text-slate-900 hover:text-amber-600 flex items-center gap-1 transition-colors">
+          <a href="/guides/sonos-ray-desktop-pc-gaming-setup.html" class="text-slate-900 hover:text-amber-600 flex items-center gap-1 transition-colors">
             Read Full Guide <span>→</span>
           </a>
         </div>
@@ -656,7 +680,7 @@
           <span class="text-slate-400">7 min read</span>
         </div>
         <h2 class="text-xl font-bold text-slate-900 tracking-tight leading-snug mb-3">
-          <a href="https://soundstageguide.com/guides/sonos-in-ceiling-architectural-speaker-placement.html" class="hover:text-amber-600 transition-colors">
+          <a href="/guides/sonos-in-ceiling-architectural-speaker-placement.html" class="hover:text-amber-600 transition-colors">
             Sonos In-Ceiling Architectural Speaker Placement & Spacing Guide
           </a>
         </h2>
@@ -664,7 +688,7 @@
           Calculate optimal 8-to-10 ft grid spacing for whole-home background audio, position overhead Atmos channels, and install acoustic backboxes with Sonos Amp.
         </p>
         <div class="pt-4 border-t border-slate-100 flex items-center justify-between text-xs font-bold">
-          <a href="https://soundstageguide.com/guides/sonos-in-ceiling-architectural-speaker-placement.html" class="text-slate-900 hover:text-amber-600 flex items-center gap-1 transition-colors">
+          <a href="/guides/sonos-in-ceiling-architectural-speaker-placement.html" class="text-slate-900 hover:text-amber-600 flex items-center gap-1 transition-colors">
             Read Full Guide <span>→</span>
           </a>
         </div>
@@ -677,7 +701,7 @@
           <span class="text-slate-400">6 min read</span>
         </div>
         <h2 class="text-xl font-bold text-slate-900 tracking-tight leading-snug mb-3">
-          <a href="https://soundstageguide.com/guides/sonos-soundbar-fireplace-mantel-mounting.html" class="hover:text-amber-600 transition-colors">
+          <a href="/guides/sonos-soundbar-fireplace-mantel-mounting.html" class="hover:text-amber-600 transition-colors">
             Mounting a Sonos Soundbar Above a Fireplace: Heat & Acoustic Rules
           </a>
         </h2>
@@ -685,7 +709,7 @@
           Observe the 95°F (35°C) thermal safety limit, preserve upward Atmos clearance under mantels, and use drop-down mounts to restore ear-level dialogue.
         </p>
         <div class="pt-4 border-t border-slate-100 flex items-center justify-between text-xs font-bold">
-          <a href="https://soundstageguide.com/guides/sonos-soundbar-fireplace-mantel-mounting.html" class="text-slate-900 hover:text-amber-600 flex items-center gap-1 transition-colors">
+          <a href="/guides/sonos-soundbar-fireplace-mantel-mounting.html" class="text-slate-900 hover:text-amber-600 flex items-center gap-1 transition-colors">
             Read Full Guide <span>→</span>
           </a>
         </div>
@@ -698,7 +722,7 @@
           <span class="text-slate-400">6 min read</span>
         </div>
         <h2 class="text-xl font-bold text-slate-900 tracking-tight leading-snug mb-3">
-          <a href="https://soundstageguide.com/guides/sonos-trueplay-tuning-common-mistakes.html" class="hover:text-amber-600 transition-colors">
+          <a href="/guides/sonos-trueplay-tuning-common-mistakes.html" class="hover:text-amber-600 transition-colors">
             7 Sonos Trueplay Tuning Mistakes Ruining Your Room EQ
           </a>
         </h2>
@@ -706,7 +730,7 @@
           From thick phone cases and rapid waving to background noise and unfurnished rooms: avoid the 7 traps that cause thin bass and piercing sibilance.
         </p>
         <div class="pt-4 border-t border-slate-100 flex items-center justify-between text-xs font-bold">
-          <a href="https://soundstageguide.com/guides/sonos-trueplay-tuning-common-mistakes.html" class="text-slate-900 hover:text-amber-600 flex items-center gap-1 transition-colors">
+          <a href="/guides/sonos-trueplay-tuning-common-mistakes.html" class="text-slate-900 hover:text-amber-600 flex items-center gap-1 transition-colors">
             Read Full Guide <span>→</span>
           </a>
         </div>
@@ -719,7 +743,7 @@
           <span class="text-slate-400">6 min read</span>
         </div>
         <h2 class="text-xl font-bold text-slate-900 tracking-tight leading-snug mb-3">
-          <a href="https://soundstageguide.com/guides/sonos-glass-hardwood-echo-acoustic-treatment.html" class="hover:text-amber-600 transition-colors">
+          <a href="/guides/sonos-glass-hardwood-echo-acoustic-treatment.html" class="hover:text-amber-600 transition-colors">
             Taming Harsh Treble & Room Echo in Hardwood & Glass Living Rooms
           </a>
         </h2>
@@ -727,7 +751,7 @@
           Eliminate listener fatigue and high-frequency flutter echo using the mirror trick for first reflection points, area rugs, drapes, and Treble EQ trim.
         </p>
         <div class="pt-4 border-t border-slate-100 flex items-center justify-between text-xs font-bold">
-          <a href="https://soundstageguide.com/guides/sonos-glass-hardwood-echo-acoustic-treatment.html" class="text-slate-900 hover:text-amber-600 flex items-center gap-1 transition-colors">
+          <a href="/guides/sonos-glass-hardwood-echo-acoustic-treatment.html" class="text-slate-900 hover:text-amber-600 flex items-center gap-1 transition-colors">
             Read Full Guide <span>→</span>
           </a>
         </div>
@@ -740,7 +764,7 @@
           <span class="text-slate-400">7 min read</span>
         </div>
         <h2 class="text-xl font-bold text-slate-900 tracking-tight leading-snug mb-3">
-          <a href="https://soundstageguide.com/guides/sonos-sub-mini-vs-sub-gen-3-room-size.html" class="hover:text-amber-600 transition-colors">
+          <a href="/guides/sonos-sub-mini-vs-sub-gen-3-room-size.html" class="hover:text-amber-600 transition-colors">
             Sonos Sub Mini vs Sub (Gen 3 / 4): Room Size & Acoustic Guide
           </a>
         </h2>
@@ -748,7 +772,7 @@
           Compare sealed acoustic suspension against dual ported architecture across room air volumes (under vs over 2,500 cu ft) and apartment floor structures.
         </p>
         <div class="pt-4 border-t border-slate-100 flex items-center justify-between text-xs font-bold">
-          <a href="https://soundstageguide.com/guides/sonos-sub-mini-vs-sub-gen-3-room-size.html" class="text-slate-900 hover:text-amber-600 flex items-center gap-1 transition-colors">
+          <a href="/guides/sonos-sub-mini-vs-sub-gen-3-room-size.html" class="text-slate-900 hover:text-amber-600 flex items-center gap-1 transition-colors">
             Read Full Guide <span>→</span>
           </a>
         </div>
@@ -761,7 +785,7 @@
           <span class="text-slate-400">5 min read</span>
         </div>
         <h2 class="text-xl font-bold text-slate-900 tracking-tight leading-snug mb-3">
-          <a href="https://soundstageguide.com/guides/sonos-era-300-wall-mount-upside-down.html" class="hover:text-amber-600 transition-colors">
+          <a href="/guides/sonos-era-300-wall-mount-upside-down.html" class="hover:text-amber-600 transition-colors">
             Inverting the Sonos Era 300: When to Mount Upside Down
           </a>
         </h2>
@@ -769,7 +793,7 @@
           Understand the 2-foot ceiling clearance rule, automatic sensor inversion, and why mounting Era 300s upside down preserves downward Atmos height energy.
         </p>
         <div class="pt-4 border-t border-slate-100 flex items-center justify-between text-xs font-bold">
-          <a href="https://soundstageguide.com/guides/sonos-era-300-wall-mount-upside-down.html" class="text-slate-900 hover:text-amber-600 flex items-center gap-1 transition-colors">
+          <a href="/guides/sonos-era-300-wall-mount-upside-down.html" class="text-slate-900 hover:text-amber-600 flex items-center gap-1 transition-colors">
             Read Full Guide <span>→</span>
           </a>
         </div>
@@ -782,7 +806,7 @@
           <span class="text-slate-400">7 min read</span>
         </div>
         <h2 class="text-xl font-bold text-slate-900 tracking-tight leading-snug mb-3">
-          <a href="https://soundstageguide.com/guides/sonos-amp-passive-speaker-placement-guide.html" class="hover:text-amber-600 transition-colors">
+          <a href="/guides/sonos-amp-passive-speaker-placement-guide.html" class="hover:text-amber-600 transition-colors">
             Sonos Amp Acoustic Placement: Passive Bookshelf & Tower Speaker Setup
           </a>
         </h2>
@@ -790,7 +814,7 @@
           Optimize boundary spacing for rear-ported passive speakers, tune 80 Hz subwoofer crossovers, manage rack heat dissipation, and size speaker wire.
         </p>
         <div class="pt-4 border-t border-slate-100 flex items-center justify-between text-xs font-bold">
-          <a href="https://soundstageguide.com/guides/sonos-amp-passive-speaker-placement-guide.html" class="text-slate-900 hover:text-amber-600 flex items-center gap-1 transition-colors">
+          <a href="/guides/sonos-amp-passive-speaker-placement-guide.html" class="text-slate-900 hover:text-amber-600 flex items-center gap-1 transition-colors">
             Read Full Guide <span>→</span>
           </a>
         </div>
@@ -803,7 +827,7 @@
           <span class="text-slate-400">7 min read</span>
         </div>
         <h2 class="text-xl font-bold text-slate-900 tracking-tight leading-snug mb-3">
-          <a href="https://soundstageguide.com/guides/sonos-arc-ultra-sound-motion-placement.html" class="hover:text-amber-600 transition-colors">
+          <a href="/guides/sonos-arc-ultra-sound-motion-placement.html" class="hover:text-amber-600 transition-colors">
             Sonos Arc Ultra Placement: Sound Motion Woofer Acoustic Clearances
           </a>
         </h2>
@@ -811,7 +835,7 @@
           Why revolutionary Sound Motion planar bass woofers and 9.1.4 spatial audio channels demand 5.5 inches of vertical TV clearance.
         </p>
         <div class="pt-4 border-t border-slate-100 flex items-center justify-between text-xs font-bold">
-          <a href="https://soundstageguide.com/guides/sonos-arc-ultra-sound-motion-placement.html" class="text-slate-900 hover:text-amber-600 flex items-center gap-1 transition-colors">
+          <a href="/guides/sonos-arc-ultra-sound-motion-placement.html" class="text-slate-900 hover:text-amber-600 flex items-center gap-1 transition-colors">
             Read Full Guide <span>→</span>
           </a>
         </div>
@@ -824,7 +848,7 @@
           <span class="text-slate-400">5 min read</span>
         </div>
         <h2 class="text-xl font-bold text-slate-900 tracking-tight leading-snug mb-3">
-          <a href="https://soundstageguide.com/guides/sonos-roam-2-bathroom-shower-acoustics.html" class="hover:text-amber-600 transition-colors">
+          <a href="/guides/sonos-roam-2-bathroom-shower-acoustics.html" class="hover:text-amber-600 transition-colors">
             Sonos Roam 2 in Bathrooms: Water Resistance & Tile Echo Tuning
           </a>
         </h2>
@@ -832,7 +856,7 @@
           Position the IP67 waterproof Sonos Roam 2 safely in steamy bathrooms, tame high-frequency ceramic tile echo, and leverage vanity corner gain.
         </p>
         <div class="pt-4 border-t border-slate-100 flex items-center justify-between text-xs font-bold">
-          <a href="https://soundstageguide.com/guides/sonos-roam-2-bathroom-shower-acoustics.html" class="text-slate-900 hover:text-amber-600 flex items-center gap-1 transition-colors">
+          <a href="/guides/sonos-roam-2-bathroom-shower-acoustics.html" class="text-slate-900 hover:text-amber-600 flex items-center gap-1 transition-colors">
             Read Full Guide <span>→</span>
           </a>
         </div>
@@ -845,7 +869,7 @@
           <span class="text-slate-400">6 min read</span>
         </div>
         <h2 class="text-xl font-bold text-slate-900 tracking-tight leading-snug mb-3">
-          <a href="https://soundstageguide.com/guides/sonos-era-300-spatial-music-sweet-spot.html" class="hover:text-amber-600 transition-colors">
+          <a href="/guides/sonos-era-300-spatial-music-sweet-spot.html" class="hover:text-amber-600 transition-colors">
             Sonos Era 300 Spatial Audio Sweet Spot: Seating Distance & Height
           </a>
         </h2>
@@ -853,7 +877,7 @@
           Lock in holographic Dolby Atmos Music by calculating the exact 8-to-10 ft equilateral listening triangle and zero toe-in alignment.
         </p>
         <div class="pt-4 border-t border-slate-100 flex items-center justify-between text-xs font-bold">
-          <a href="https://soundstageguide.com/guides/sonos-era-300-spatial-music-sweet-spot.html" class="text-slate-900 hover:text-amber-600 flex items-center gap-1 transition-colors">
+          <a href="/guides/sonos-era-300-spatial-music-sweet-spot.html" class="text-slate-900 hover:text-amber-600 flex items-center gap-1 transition-colors">
             Read Full Guide <span>→</span>
           </a>
         </div>
@@ -866,7 +890,7 @@
           <span class="text-slate-400">6 min read</span>
         </div>
         <h2 class="text-xl font-bold text-slate-900 tracking-tight leading-snug mb-3">
-          <a href="https://soundstageguide.com/guides/sonos-sub-orientation-horizontal-under-couch.html" class="hover:text-amber-600 transition-colors">
+          <a href="/guides/sonos-sub-orientation-horizontal-under-couch.html" class="hover:text-amber-600 transition-colors">
             Sliding the Sonos Sub Under a Couch: Acoustic Pros & Cons
           </a>
         </h2>
@@ -874,7 +898,7 @@
           Turn your sofa into a tactile bass shaker by laying the Sonos Sub Gen 3/4 horizontally while maintaining critical 1.5-inch port clearance.
         </p>
         <div class="pt-4 border-t border-slate-100 flex items-center justify-between text-xs font-bold">
-          <a href="https://soundstageguide.com/guides/sonos-sub-orientation-horizontal-under-couch.html" class="text-slate-900 hover:text-amber-600 flex items-center gap-1 transition-colors">
+          <a href="/guides/sonos-sub-orientation-horizontal-under-couch.html" class="text-slate-900 hover:text-amber-600 flex items-center gap-1 transition-colors">
             Read Full Guide <span>→</span>
           </a>
         </div>
@@ -887,7 +911,7 @@
           <span class="text-slate-400">7 min read</span>
         </div>
         <h2 class="text-xl font-bold text-slate-900 tracking-tight leading-snug mb-3">
-          <a href="https://soundstageguide.com/guides/sonos-l-shaped-room-acoustic-placement.html" class="hover:text-amber-600 transition-colors">
+          <a href="/guides/sonos-l-shaped-room-acoustic-placement.html" class="hover:text-amber-600 transition-colors">
             Sonos Placement in L-Shaped & Open-Concept Living Rooms
           </a>
         </h2>
@@ -895,7 +919,7 @@
           Diagnose missing side-wall surround reflections in open-concept spaces and rebalance asymmetric channel gains and delay timings.
         </p>
         <div class="pt-4 border-t border-slate-100 flex items-center justify-between text-xs font-bold">
-          <a href="https://soundstageguide.com/guides/sonos-l-shaped-room-acoustic-placement.html" class="text-slate-900 hover:text-amber-600 flex items-center gap-1 transition-colors">
+          <a href="/guides/sonos-l-shaped-room-acoustic-placement.html" class="text-slate-900 hover:text-amber-600 flex items-center gap-1 transition-colors">
             Read Full Guide <span>→</span>
           </a>
         </div>
@@ -908,7 +932,7 @@
           <span class="text-slate-400">6 min read</span>
         </div>
         <h2 class="text-xl font-bold text-slate-900 tracking-tight leading-snug mb-3">
-          <a href="https://soundstageguide.com/guides/sonos-five-vertical-vs-horizontal-orientation.html" class="hover:text-amber-600 transition-colors">
+          <a href="/guides/sonos-five-vertical-vs-horizontal-orientation.html" class="hover:text-amber-600 transition-colors">
             Sonos Five: Vertical vs Horizontal Placement Acoustics
           </a>
         </h2>
@@ -916,7 +940,7 @@
           How the internal tilt accelerometer dynamically switches between wide 3-tweeter horizontal stereo and focused vertical mono for stereo pairs.
         </p>
         <div class="pt-4 border-t border-slate-100 flex items-center justify-between text-xs font-bold">
-          <a href="https://soundstageguide.com/guides/sonos-five-vertical-vs-horizontal-orientation.html" class="text-slate-900 hover:text-amber-600 flex items-center gap-1 transition-colors">
+          <a href="/guides/sonos-five-vertical-vs-horizontal-orientation.html" class="text-slate-900 hover:text-amber-600 flex items-center gap-1 transition-colors">
             Read Full Guide <span>→</span>
           </a>
         </div>
@@ -929,7 +953,7 @@
           <span class="text-slate-400">6 min read</span>
         </div>
         <h2 class="text-xl font-bold text-slate-900 tracking-tight leading-snug mb-3">
-          <a href="https://soundstageguide.com/guides/sonos-speech-enhancement-dialogue-placement-fix.html" class="hover:text-amber-600 transition-colors">
+          <a href="/guides/sonos-speech-enhancement-dialogue-placement-fix.html" class="hover:text-amber-600 transition-colors">
             Muffled TV Dialogue on Sonos? Physical Placement vs Speech EQ
           </a>
         </h2>
@@ -937,7 +961,7 @@
           Eliminate tabletop comb filtering that muffles actor speech frequencies by sliding soundbars flush with the console furniture edge.
         </p>
         <div class="pt-4 border-t border-slate-100 flex items-center justify-between text-xs font-bold">
-          <a href="https://soundstageguide.com/guides/sonos-speech-enhancement-dialogue-placement-fix.html" class="text-slate-900 hover:text-amber-600 flex items-center gap-1 transition-colors">
+          <a href="/guides/sonos-speech-enhancement-dialogue-placement-fix.html" class="text-slate-900 hover:text-amber-600 flex items-center gap-1 transition-colors">
             Read Full Guide <span>→</span>
           </a>
         </div>
@@ -950,7 +974,7 @@
           <span class="text-slate-400">6 min read</span>
         </div>
         <h2 class="text-xl font-bold text-slate-900 tracking-tight leading-snug mb-3">
-          <a href="https://soundstageguide.com/guides/sonos-corner-placement-boundary-gain-fix.html" class="hover:text-amber-600 transition-colors">
+          <a href="/guides/sonos-corner-placement-boundary-gain-fix.html" class="hover:text-amber-600 transition-colors">
             Sonos Speakers in Room Corners: How to Tame +9dB Bass Boom
           </a>
         </h2>
@@ -958,7 +982,7 @@
           The physics of eighth-space corner boundary loading (+9 dB bass gain) and step-by-step EQ attenuation and decoupling techniques.
         </p>
         <div class="pt-4 border-t border-slate-100 flex items-center justify-between text-xs font-bold">
-          <a href="https://soundstageguide.com/guides/sonos-corner-placement-boundary-gain-fix.html" class="text-slate-900 hover:text-amber-600 flex items-center gap-1 transition-colors">
+          <a href="/guides/sonos-corner-placement-boundary-gain-fix.html" class="text-slate-900 hover:text-amber-600 flex items-center gap-1 transition-colors">
             Read Full Guide <span>→</span>
           </a>
         </div>
@@ -971,7 +995,7 @@
           <span class="text-slate-400">5 min read</span>
         </div>
         <h2 class="text-xl font-bold text-slate-900 tracking-tight leading-snug mb-3">
-          <a href="https://soundstageguide.com/guides/sonos-ceiling-fans-atmos-interference.html" class="hover:text-amber-600 transition-colors">
+          <a href="/guides/sonos-ceiling-fans-atmos-interference.html" class="hover:text-amber-600 transition-colors">
             Do Ceiling Fans Ruin Sonos Dolby Atmos Height Reflections?
           </a>
         </h2>
@@ -979,7 +1003,7 @@
           How spinning ceiling fan blades intercept and scatter upward Atmos height soundwaves, causing acoustic flutter and lost overhead immersion.
         </p>
         <div class="pt-4 border-t border-slate-100 flex items-center justify-between text-xs font-bold">
-          <a href="https://soundstageguide.com/guides/sonos-ceiling-fans-atmos-interference.html" class="text-slate-900 hover:text-amber-600 flex items-center gap-1 transition-colors">
+          <a href="/guides/sonos-ceiling-fans-atmos-interference.html" class="text-slate-900 hover:text-amber-600 flex items-center gap-1 transition-colors">
             Read Full Guide <span>→</span>
           </a>
         </div>
@@ -992,7 +1016,7 @@
           <span class="text-slate-400">7 min read</span>
         </div>
         <h2 class="text-xl font-bold text-slate-900 tracking-tight leading-snug mb-3">
-          <a href="https://soundstageguide.com/guides/sonos-projector-screen-acoustically-transparent-setup.html" class="hover:text-amber-600 transition-colors">
+          <a href="/guides/sonos-projector-screen-acoustically-transparent-setup.html" class="hover:text-amber-600 transition-colors">
             Sonos Behind Projector Screens: Acoustically Transparent Placement
           </a>
         </h2>
@@ -1000,7 +1024,7 @@
           Why upward-firing soundbars fail behind projector screens, and how to configure woven AT fabric with in-wall speakers powered by Sonos Amp.
         </p>
         <div class="pt-4 border-t border-slate-100 flex items-center justify-between text-xs font-bold">
-          <a href="https://soundstageguide.com/guides/sonos-projector-screen-acoustically-transparent-setup.html" class="text-slate-900 hover:text-amber-600 flex items-center gap-1 transition-colors">
+          <a href="/guides/sonos-projector-screen-acoustically-transparent-setup.html" class="text-slate-900 hover:text-amber-600 flex items-center gap-1 transition-colors">
             Read Full Guide <span>→</span>
           </a>
         </div>
@@ -1013,7 +1037,7 @@
           <span class="text-slate-400">6 min read</span>
         </div>
         <h2 class="text-xl font-bold text-slate-900 tracking-tight leading-snug mb-3">
-          <a href="https://soundstageguide.com/guides/sonos-sub-mini-carpet-vs-hardwood-placement.html" class="hover:text-amber-600 transition-colors">
+          <a href="/guides/sonos-sub-mini-carpet-vs-hardwood-placement.html" class="hover:text-amber-600 transition-colors">
             Sonos Sub Mini on Thick Carpet vs Hardwood: Floor Decoupling Guide
           </a>
         </h2>
@@ -1021,7 +1045,7 @@
           Stop plush carpet from choking the Sub Mini pedestal base, eliminate hardwood floor joist buzzing, and use rigid isolation plinths.
         </p>
         <div class="pt-4 border-t border-slate-100 flex items-center justify-between text-xs font-bold">
-          <a href="https://soundstageguide.com/guides/sonos-sub-mini-carpet-vs-hardwood-placement.html" class="text-slate-900 hover:text-amber-600 flex items-center gap-1 transition-colors">
+          <a href="/guides/sonos-sub-mini-carpet-vs-hardwood-placement.html" class="text-slate-900 hover:text-amber-600 flex items-center gap-1 transition-colors">
             Read Full Guide <span>→</span>
           </a>
         </div>
@@ -1034,7 +1058,7 @@
           <span class="text-slate-400">6 min read</span>
         </div>
         <h2 class="text-xl font-bold text-slate-900 tracking-tight leading-snug mb-3">
-          <a href="https://soundstageguide.com/guides/sonos-outdoor-pergola-gazebo-speaker-setup.html" class="hover:text-amber-600 transition-colors">
+          <a href="/guides/sonos-outdoor-pergola-gazebo-speaker-setup.html" class="hover:text-amber-600 transition-colors">
             Sonos in Covered Patios & Pergolas: Weatherproofing & Sound Coverage
           </a>
         </h2>
@@ -1042,7 +1066,7 @@
           Harness roof eave boundary gain (+6 dB) for outdoor pergola audio, run direct-burial CL3 cable, and compare Move 2 with Sonos Outdoor.
         </p>
         <div class="pt-4 border-t border-slate-100 flex items-center justify-between text-xs font-bold">
-          <a href="https://soundstageguide.com/guides/sonos-outdoor-pergola-gazebo-speaker-setup.html" class="text-slate-900 hover:text-amber-600 flex items-center gap-1 transition-colors">
+          <a href="/guides/sonos-outdoor-pergola-gazebo-speaker-setup.html" class="text-slate-900 hover:text-amber-600 flex items-center gap-1 transition-colors">
             Read Full Guide <span>→</span>
           </a>
         </div>
@@ -1055,7 +1079,7 @@
           <span class="text-slate-400">5 min read</span>
         </div>
         <h2 class="text-xl font-bold text-slate-900 tracking-tight leading-snug mb-3">
-          <a href="https://soundstageguide.com/guides/sonos-bedroom-bedside-nightstand-placement.html" class="hover:text-amber-600 transition-colors">
+          <a href="/guides/sonos-bedroom-bedside-nightstand-placement.html" class="hover:text-amber-600 transition-colors">
             Sonos Era 100 on Bedside Nightstands: Nearfield Bedroom Setup
           </a>
         </h2>
@@ -1063,7 +1087,7 @@
           Tame headboard bass boom at 2 feet, set maximum volume limits for late-night listening, and disable status LEDs for a pitch-black room.
         </p>
         <div class="pt-4 border-t border-slate-100 flex items-center justify-between text-xs font-bold">
-          <a href="https://soundstageguide.com/guides/sonos-bedroom-bedside-nightstand-placement.html" class="text-slate-900 hover:text-amber-600 flex items-center gap-1 transition-colors">
+          <a href="/guides/sonos-bedroom-bedside-nightstand-placement.html" class="text-slate-900 hover:text-amber-600 flex items-center gap-1 transition-colors">
             Read Full Guide <span>→</span>
           </a>
         </div>
@@ -1076,7 +1100,7 @@
           <span class="text-slate-400">6 min read</span>
         </div>
         <h2 class="text-xl font-bold text-slate-900 tracking-tight leading-snug mb-3">
-          <a href="https://soundstageguide.com/guides/sonos-surrounds-unequal-distance-fix.html" class="hover:text-amber-600 transition-colors">
+          <a href="/guides/sonos-surrounds-unequal-distance-fix.html" class="hover:text-amber-600 transition-colors">
             How to Fix Unequal Rear Surround Distances in Sonos Systems
           </a>
         </h2>
@@ -1084,7 +1108,7 @@
           Defeat the Haas precedence effect when your sofa sits off-center using independent Surround Distance delay settings and TV level trims.
         </p>
         <div class="pt-4 border-t border-slate-100 flex items-center justify-between text-xs font-bold">
-          <a href="https://soundstageguide.com/guides/sonos-surrounds-unequal-distance-fix.html" class="text-slate-900 hover:text-amber-600 flex items-center gap-1 transition-colors">
+          <a href="/guides/sonos-surrounds-unequal-distance-fix.html" class="text-slate-900 hover:text-amber-600 flex items-center gap-1 transition-colors">
             Read Full Guide <span>→</span>
           </a>
         </div>
@@ -1097,7 +1121,7 @@
           <span class="text-slate-400">6 min read</span>
         </div>
         <h2 class="text-xl font-bold text-slate-900 tracking-tight leading-snug mb-3">
-          <a href="https://soundstageguide.com/guides/sonos-port-vintage-stereo-receiver-integration.html" class="hover:text-amber-600 transition-colors">
+          <a href="/guides/sonos-port-vintage-stereo-receiver-integration.html" class="hover:text-amber-600 transition-colors">
             Sonos Port Placement & Integration with Vintage Hi-Fi Amplifiers
           </a>
         </h2>
@@ -1105,7 +1129,7 @@
           Prevent 60 Hz electromagnetic hum from vintage receiver transformers, set Fixed Line-Out levels, and install ground loop noise isolators.
         </p>
         <div class="pt-4 border-t border-slate-100 flex items-center justify-between text-xs font-bold">
-          <a href="https://soundstageguide.com/guides/sonos-port-vintage-stereo-receiver-integration.html" class="text-slate-900 hover:text-amber-600 flex items-center gap-1 transition-colors">
+          <a href="/guides/sonos-port-vintage-stereo-receiver-integration.html" class="text-slate-900 hover:text-amber-600 flex items-center gap-1 transition-colors">
             Read Full Guide <span>→</span>
           </a>
         </div>
@@ -1118,7 +1142,7 @@
           <span class="text-slate-400">6 min read</span>
         </div>
         <h2 class="text-xl font-bold text-slate-900 tracking-tight leading-snug mb-3">
-          <a href="https://soundstageguide.com/guides/sonos-symfonisk-bookshelf-picture-frame-placement.html" class="hover:text-amber-600 transition-colors">
+          <a href="/guides/sonos-symfonisk-bookshelf-picture-frame-placement.html" class="hover:text-amber-600 transition-colors">
             IKEA SYMFONISK Speaker Placement: Shelf & Wall Frame Acoustics
           </a>
         </h2>
@@ -1126,7 +1150,7 @@
           Optimize IKEA SYMFONISK Picture Frames and Bookshelves: prevent drywall stud buzz, utilize front ports, and pair as stealthy cinema surrounds.
         </p>
         <div class="pt-4 border-t border-slate-100 flex items-center justify-between text-xs font-bold">
-          <a href="https://soundstageguide.com/guides/sonos-symfonisk-bookshelf-picture-frame-placement.html" class="text-slate-900 hover:text-amber-600 flex items-center gap-1 transition-colors">
+          <a href="/guides/sonos-symfonisk-bookshelf-picture-frame-placement.html" class="text-slate-900 hover:text-amber-600 flex items-center gap-1 transition-colors">
             Read Full Guide <span>→</span>
           </a>
         </div>
@@ -1139,7 +1163,7 @@
           <span class="text-slate-400">5 min read</span>
         </div>
         <h2 class="text-xl font-bold text-slate-900 tracking-tight leading-snug mb-3">
-          <a href="https://soundstageguide.com/guides/sonos-soundbar-curved-tv-acoustic-clearance.html" class="hover:text-amber-600 transition-colors">
+          <a href="/guides/sonos-soundbar-curved-tv-acoustic-clearance.html" class="hover:text-amber-600 transition-colors">
             Sonos Arc & Beam with Curved TVs: Acoustic Alignment Guide
           </a>
         </h2>
@@ -1147,7 +1171,7 @@
           Prevent parabolic concave acoustic soundwave trapping by measuring vertical clearances from the center apex of curved TV displays.
         </p>
         <div class="pt-4 border-t border-slate-100 flex items-center justify-between text-xs font-bold">
-          <a href="https://soundstageguide.com/guides/sonos-soundbar-curved-tv-acoustic-clearance.html" class="text-slate-900 hover:text-amber-600 flex items-center gap-1 transition-colors">
+          <a href="/guides/sonos-soundbar-curved-tv-acoustic-clearance.html" class="text-slate-900 hover:text-amber-600 flex items-center gap-1 transition-colors">
             Read Full Guide <span>→</span>
           </a>
         </div>
@@ -1160,7 +1184,7 @@
           <span class="text-slate-400">6 min read</span>
         </div>
         <h2 class="text-xl font-bold text-slate-900 tracking-tight leading-snug mb-3">
-          <a href="https://soundstageguide.com/guides/sonos-bass-traps-acoustic-panels-living-room.html" class="hover:text-amber-600 transition-colors">
+          <a href="/guides/sonos-bass-traps-acoustic-panels-living-room.html" class="hover:text-amber-600 transition-colors">
             Do You Need Acoustic Panels & Bass Traps for a Sonos System?
           </a>
         </h2>
@@ -1168,7 +1192,7 @@
           Learn where digital Trueplay reaches physical limits, how to cure 500ms room mode ringing, and install stylish designer acoustic art panels.
         </p>
         <div class="pt-4 border-t border-slate-100 flex items-center justify-between text-xs font-bold">
-          <a href="https://soundstageguide.com/guides/sonos-bass-traps-acoustic-panels-living-room.html" class="text-slate-900 hover:text-amber-600 flex items-center gap-1 transition-colors">
+          <a href="/guides/sonos-bass-traps-acoustic-panels-living-room.html" class="text-slate-900 hover:text-amber-600 flex items-center gap-1 transition-colors">
             Read Full Guide <span>→</span>
           </a>
         </div>
@@ -1181,7 +1205,7 @@
           <span class="text-slate-400">6 min read</span>
         </div>
         <h2 class="text-xl font-bold text-slate-900 tracking-tight leading-snug mb-3">
-          <a href="https://soundstageguide.com/guides/sonos-multi-subwoofer-gain-matching-calibration.html" class="hover:text-amber-600 transition-colors">
+          <a href="/guides/sonos-multi-subwoofer-gain-matching-calibration.html" class="hover:text-amber-600 transition-colors">
             Calibrating Subwoofer Output: How to Level-Match Your Sonos Sub
           </a>
         </h2>
@@ -1189,7 +1213,7 @@
           Use a C-weighted SPL meter or phone app to level-match your Sonos Sub (+3 to +5 dB target), avoiding boomy dialogue and localization.
         </p>
         <div class="pt-4 border-t border-slate-100 flex items-center justify-between text-xs font-bold">
-          <a href="https://soundstageguide.com/guides/sonos-multi-subwoofer-gain-matching-calibration.html" class="text-slate-900 hover:text-amber-600 flex items-center gap-1 transition-colors">
+          <a href="/guides/sonos-multi-subwoofer-gain-matching-calibration.html" class="text-slate-900 hover:text-amber-600 flex items-center gap-1 transition-colors">
             Read Full Guide <span>→</span>
           </a>
         </div>
@@ -1202,7 +1226,7 @@
           <span class="text-slate-400">6 min read</span>
         </div>
         <h2 class="text-xl font-bold text-slate-900 tracking-tight leading-snug mb-3">
-          <a href="https://soundstageguide.com/guides/sonos-wireless-interference-soundbar-dropouts.html" class="hover:text-amber-600 transition-colors">
+          <a href="/guides/sonos-wireless-interference-soundbar-dropouts.html" class="hover:text-amber-600 transition-colors">
             Sonos Wi-Fi & Audio Dropouts: Router Placement & Interference Fix
           </a>
         </h2>
@@ -1210,7 +1234,7 @@
           Fix audio dropouts and surround disconnects by observing the 3-foot router distance rule and separating 5GHz direct-link mesh channels.
         </p>
         <div class="pt-4 border-t border-slate-100 flex items-center justify-between text-xs font-bold">
-          <a href="https://soundstageguide.com/guides/sonos-wireless-interference-soundbar-dropouts.html" class="text-slate-900 hover:text-amber-600 flex items-center gap-1 transition-colors">
+          <a href="/guides/sonos-wireless-interference-soundbar-dropouts.html" class="text-slate-900 hover:text-amber-600 flex items-center gap-1 transition-colors">
             Read Full Guide <span>→</span>
           </a>
         </div>
@@ -1232,11 +1256,13 @@
       </div>
 
       <div class="flex flex-wrap justify-center gap-6 pt-2 text-xs font-semibold text-slate-600">
-        <a href="https://soundstageguide.com/" class="hover:text-slate-900 transition-colors">Home</a>
-        <a href="https://soundstageguide.com/#calculator" class="hover:text-slate-900 transition-colors">Acoustic Calculator</a>
-        <a href="https://soundstageguide.com/#matrix" class="hover:text-slate-900 transition-colors">Clearance Matrix</a>
-        <a href="https://soundstageguide.com/guides/sonos-arc-tv-clearance.html" class="hover:text-slate-900 transition-colors">Arc TV Clearance Guide</a>
-        <a href="https://soundstageguide.com/#privacy" class="hover:text-slate-900 transition-colors">Privacy Policy</a>
+        <a href="/" class="hover:text-slate-900 transition-colors">Home</a>
+        <a href="/#calculator" class="hover:text-slate-900 transition-colors">Acoustic Calculator</a>
+        <a href="/#matrix" class="hover:text-slate-900 transition-colors">Clearance Matrix</a>
+        <a href="/guides/sonos-arc-tv-clearance.html" class="hover:text-slate-900 transition-colors">Arc TV Clearance Guide</a>
+        <a href="/about.html" class="hover:text-slate-900 transition-colors">About &amp; Methodology</a>
+        <a href="/privacy.html" class="hover:text-slate-900 transition-colors">Privacy Policy</a>
+        <button type="button" onclick="window.SoundstageConsent && window.SoundstageConsent.open()" class="hover:text-slate-900 transition-colors cursor-pointer">Cookie Settings</button>
       </div>
 
       <div class="text-center space-y-2 pt-2">
@@ -1252,6 +1278,78 @@
   <script src="../products.js"></script>
   <script>
     document.getElementById('year').textContent = new Date().getFullYear();
+
+    (function () {
+      const searchInput = document.getElementById('guide-search');
+      const filterBtns = document.querySelectorAll('.guide-filter-btn');
+      const cards = Array.from(document.querySelectorAll('#guides-grid article'));
+      const countEl = document.getElementById('guides-count');
+      const resetBtn = document.getElementById('guides-reset');
+      const emptyBox = document.getElementById('guides-empty');
+      const emptyResetBtn = document.getElementById('guides-empty-reset');
+
+      let activeTopic = 'all';
+
+      const topicMatchers = {
+        all: () => true,
+        arc: (text, href) => /\barc\b|arc ultra|atmos|fireplace|curved|vaulted|ceiling fan|dialogue|projector/.test(text + ' ' + href),
+        'beam-ray': (text, href) => /\bbeam\b|\bray\b|cabinet|console|kallax|pc gaming|dialogue|curved|fireplace/.test(text + ' ' + href),
+        era: (text, href) => /era 100|era 300|surround|toe-in|symfonisk|nightstand|unequal|inverted|upside down/.test(text + ' ' + href),
+        sub: (text, href) => /\bsub\b|subwoofer|bass|carpet|couch|level-match|gain/.test(text + ' ' + href),
+        'five-hifi': (text, href) => /\bfive\b|turntable|vinyl|\bamp\b|\bport\b|in-ceiling|passive|stereo/.test(text + ' ' + href),
+        portable: (text, href) => /move 2|roam 2|outdoor|patio|pergola|bathroom|shower/.test(text + ' ' + href),
+        acoustics: (text, href) => /trueplay|echo|hardwood|glass|corner|boundary|bass trap|acoustic panel|l-shaped|wi-fi|dropout|cabinet|dialogue/.test(text + ' ' + href)
+      };
+
+      function applyFilters() {
+        const q = (searchInput.value || '').trim().toLowerCase();
+        let visible = 0;
+
+        cards.forEach(card => {
+          const text = card.textContent.toLowerCase();
+          const link = card.querySelector('a');
+          const href = link ? link.getAttribute('href').toLowerCase() : '';
+          const topicOk = (topicMatchers[activeTopic] || topicMatchers.all)(text, href);
+          const searchOk = !q || text.includes(q) || href.includes(q);
+
+          if (topicOk && searchOk) {
+            card.style.display = '';
+            visible++;
+          } else {
+            card.style.display = 'none';
+          }
+        });
+
+        countEl.textContent = String(visible);
+        const isFiltered = activeTopic !== 'all' || q.length > 0;
+        resetBtn.classList.toggle('hidden', !isFiltered);
+        emptyBox.classList.toggle('hidden', visible > 0);
+      }
+
+      function setTopic(topic) {
+        activeTopic = topic;
+        filterBtns.forEach(btn => {
+          const isActive = btn.getAttribute('data-topic') === topic;
+          btn.className = isActive
+            ? 'guide-filter-btn px-3 py-1.5 rounded-lg text-xs font-bold transition-all bg-slate-900 text-white shadow-sm cursor-pointer'
+            : 'guide-filter-btn px-3 py-1.5 rounded-lg text-xs font-semibold transition-all bg-white border border-slate-300 text-slate-700 hover:bg-slate-50 cursor-pointer';
+        });
+        applyFilters();
+      }
+
+      filterBtns.forEach(btn => {
+        btn.addEventListener('click', () => setTopic(btn.getAttribute('data-topic')));
+      });
+
+      searchInput.addEventListener('input', applyFilters);
+
+      function resetAll() {
+        searchInput.value = '';
+        setTopic('all');
+      }
+      resetBtn.addEventListener('click', resetAll);
+      emptyResetBtn.addEventListener('click', resetAll);
+    })();
   </script>
 
 </body>

@@ -1,14 +1,21 @@
 <!DOCTYPE html>
 <html lang="en" class="scroll-smooth">
 <head>
-  <!-- Google tag (gtag.js) -->
-  <script async src="https://www.googletagmanager.com/gtag/js?id=G-63LZ6DCD7R"></script>
+  <!-- Google tag (gtag.js) with GDPR Consent Mode v2 (Default Denied) -->
   <script>
     window.dataLayer = window.dataLayer || [];
     function gtag(){dataLayer.push(arguments);}
+    gtag('consent', 'default', {
+      'analytics_storage': 'denied',
+      'ad_storage': 'denied',
+      'ad_user_data': 'denied',
+      'ad_personalization': 'denied'
+    });
+  </script>
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-63LZ6DCD7R"></script>
+  <script>
     gtag('js', new Date());
-
-    gtag('config', 'G-63LZ6DCD7R');
+    gtag('config', 'G-63LZ6DCD7R', { 'anonymize_ip': true });
   </script>
 
   <meta charset="UTF-8">
@@ -22,35 +29,20 @@
   <meta property="og:url" content="https://soundstageguide.com/guides/sonos-move-2-outdoor-patio-placement.html">
   <meta property="og:title" content="Sonos Move 2 Outdoor & Patio Placement: Maximizing Bass & Coverage">
   <meta property="og:description" content="Learn where to position the weather-resistant Sonos Move 2 on patios, decks, and garden spaces to avoid thin sound and optimize Auto Trueplay tuning.">
+  <meta property="og:image" content="https://soundstageguide.com/og-image.png">
 
   <!-- Twitter Card -->
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:url" content="https://soundstageguide.com/guides/sonos-move-2-outdoor-patio-placement.html">
   <meta name="twitter:title" content="Sonos Move 2 Outdoor & Patio Placement: Maximizing Bass & Coverage">
   <meta name="twitter:description" content="Learn where to position the weather-resistant Sonos Move 2 on patios, decks, and garden spaces to avoid thin sound and optimize Auto Trueplay tuning.">
+  <meta name="twitter:image" content="https://soundstageguide.com/og-image.png">
 
   <!-- Favicon (Inline Acoustic Wave SVG) -->
   <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='6' fill='%230f172a'/><path d='M7 16h2m3-5v10m5-13v16m5-11v6m5-4h2' stroke='%23f59e0b' stroke-width='2.5' stroke-linecap='round'/></svg>">
 
-  <!-- Tailwind CSS CDN -->
-  <script src="https://cdn.tailwindcss.com"></script>
-  <script>
-    tailwind.config = {
-      theme: {
-        extend: {
-          colors: {
-            brand: {
-              50: '#f8fafc',
-              100: '#f1f5f9',
-              800: '#1e293b',
-              900: '#0f172a',
-              amber: '#f59e0b',
-            }
-          }
-        }
-      }
-    }
-  </script>
+  <!-- Compiled Production Stylesheet -->
+  <link rel="stylesheet" href="/styles.css">
 
   <!-- Structured Data: Article & FAQPage -->
   <script type="application/ld+json">
@@ -109,14 +101,14 @@
   <!-- Header / Navigation -->
   <header class="border-b border-slate-200 bg-white sticky top-0 z-30 shadow-sm">
     <div class="max-w-4xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between">
-      <a href="https://soundstageguide.com/" class="flex items-center gap-2">
+      <a href="/" class="flex items-center gap-2">
         <span class="bg-slate-900 text-white font-black text-sm sm:text-base px-2.5 py-1 rounded tracking-tight">SOUNDSTAGE</span>
         <span class="font-semibold text-slate-700 tracking-tight text-sm sm:text-base">Guide</span>
       </a>
       <nav class="flex items-center gap-4 sm:gap-6 text-xs sm:text-sm font-medium text-slate-600">
-        <a href="https://soundstageguide.com/#calculator" class="hover:text-slate-900 transition-colors">Acoustic Calculator</a>
-        <a href="https://soundstageguide.com/#matrix" class="hover:text-slate-900 transition-colors">Clearance Matrix</a>
-        <a href="https://soundstageguide.com/guides/" class="hover:text-slate-900 transition-colors">All Guides</a>
+        <a href="/#calculator" class="hover:text-slate-900 transition-colors">Acoustic Calculator</a>
+        <a href="/#matrix" class="hover:text-slate-900 transition-colors">Clearance Matrix</a>
+        <a href="/guides/" class="hover:text-slate-900 transition-colors">All Guides</a>
       </nav>
     </div>
   </header>
@@ -126,9 +118,9 @@
     
     <!-- Breadcrumbs -->
     <nav class="flex items-center gap-2 text-xs text-slate-500 mb-6 font-medium">
-      <a href="https://soundstageguide.com/" class="hover:text-slate-900 transition-colors">Home</a>
+      <a href="/" class="hover:text-slate-900 transition-colors">Home</a>
       <span>/</span>
-      <a href="https://soundstageguide.com/guides/" class="hover:text-slate-900 transition-colors">Guides</a>
+      <a href="/guides/" class="hover:text-slate-900 transition-colors">Guides</a>
       <span>/</span>
       <span class="text-slate-800 font-semibold truncate">Sonos Move 2 Outdoor Placement</span>
     </nav>
@@ -136,7 +128,7 @@
     <!-- Article Header -->
     <header class="mb-10 space-y-4">
       <div class="flex items-center gap-2.5">
-        <span class="px-2.5 py-0.5 rounded text-xs font-bold bg-teal-100 text-teal-900 border-teal-200">
+        <span class="px-2.5 py-0.5 rounded text-xs font-bold bg-teal-100 text-teal-900 border border-teal-200">
           Outdoor Audio
         </span>
         <span class="text-xs text-slate-400">5 min read • Open-Air Acoustic Boundary Loading</span>
@@ -161,7 +153,7 @@
           <p class="text-sm font-semibold text-slate-200">Have a non-standard TV size or ceiling height?</p>
           <p class="text-xs text-slate-400">Calculate your exact TV drop gap and ceiling reflection angle in seconds.</p>
         </div>
-        <a href="https://soundstageguide.com/#calculator" class="whitespace-nowrap px-4 py-2.5 rounded-lg bg-amber-500 hover:bg-amber-400 text-slate-950 font-bold text-xs tracking-tight text-center transition-all shadow">
+        <a href="/#calculator" class="whitespace-nowrap px-4 py-2.5 rounded-lg bg-amber-500 hover:bg-amber-400 text-slate-950 font-bold text-xs tracking-tight text-center transition-all shadow">
           Launch Room Tool →
         </a>
       </div>
@@ -283,12 +275,43 @@
 
     </article>
 
+    <!-- Related Guides Cross-Linking -->
+    <section class="mt-12 pt-8 border-t border-slate-200 space-y-4" data-section="related-guides">
+      <div class="flex items-center justify-between">
+        <h2 class="text-lg sm:text-xl font-bold text-slate-900 tracking-tight">Related Acoustic Placement Guides</h2>
+        <a href="/guides/" class="text-xs font-bold text-amber-700 hover:text-amber-800">View all 40 guides →</a>
+      </div>
+      <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+          <a href="/guides/sonos-roam-2-bathroom-shower-acoustics.html" class="group block p-4 bg-white rounded-xl border border-slate-200 hover:border-amber-400 hover:shadow-md transition-all">
+            <span class="inline-block text-[10px] font-bold uppercase tracking-wider text-amber-800 bg-amber-50 border border-amber-200 px-2 py-0.5 rounded mb-2">Portable & Humidity</span>
+            <h3 class="text-sm font-bold text-slate-900 group-hover:text-amber-700 leading-snug transition-colors">Sonos Roam 2 in Bathrooms: Water Resistance & Tile Echo Tuning</h3>
+            <span class="inline-block mt-2 text-xs font-semibold text-slate-500 group-hover:text-slate-900">Read Guide →</span>
+          </a>
+          <a href="/guides/sonos-outdoor-pergola-gazebo-speaker-setup.html" class="group block p-4 bg-white rounded-xl border border-slate-200 hover:border-amber-400 hover:shadow-md transition-all">
+            <span class="inline-block text-[10px] font-bold uppercase tracking-wider text-amber-800 bg-amber-50 border border-amber-200 px-2 py-0.5 rounded mb-2">Outdoor Architecture</span>
+            <h3 class="text-sm font-bold text-slate-900 group-hover:text-amber-700 leading-snug transition-colors">Sonos in Covered Patios & Pergolas: Weatherproofing & Sound Coverage</h3>
+            <span class="inline-block mt-2 text-xs font-semibold text-slate-500 group-hover:text-slate-900">Read Guide →</span>
+          </a>
+          <a href="/guides/sonos-turntable-placement-vibration-isolation.html" class="group block p-4 bg-white rounded-xl border border-slate-200 hover:border-amber-400 hover:shadow-md transition-all">
+            <span class="inline-block text-[10px] font-bold uppercase tracking-wider text-amber-800 bg-amber-50 border border-amber-200 px-2 py-0.5 rounded mb-2">Vinyl & Hi-Fi</span>
+            <h3 class="text-sm font-bold text-slate-900 group-hover:text-amber-700 leading-snug transition-colors">Sonos Turntable Setup: Preventing Bass Feedback & Needle Skip</h3>
+            <span class="inline-block mt-2 text-xs font-semibold text-slate-500 group-hover:text-slate-900">Read Guide →</span>
+          </a>
+          <a href="/guides/sonos-five-boomy-bass-fix.html" class="group block p-4 bg-white rounded-xl border border-slate-200 hover:border-amber-400 hover:shadow-md transition-all">
+            <span class="inline-block text-[10px] font-bold uppercase tracking-wider text-amber-800 bg-amber-50 border border-amber-200 px-2 py-0.5 rounded mb-2">EQ Calibration &amp; Acoustics</span>
+            <h3 class="text-sm font-bold text-slate-900 group-hover:text-amber-700 leading-snug transition-colors">How to Fix Boomy Bass on the Sonos Five Without Trueplay</h3>
+            <span class="inline-block mt-2 text-xs font-semibold text-slate-500 group-hover:text-slate-900">Read Guide →</span>
+          </a>
+      </div>
+    </section>
+
+
     <!-- Return to Hub Links -->
     <div class="mt-12 pt-8 border-t border-slate-200 flex flex-col sm:flex-row items-center justify-between gap-4">
-      <a href="https://soundstageguide.com/guides/" class="text-xs font-bold text-slate-900 hover:text-amber-600 flex items-center gap-1 transition-colors">
+      <a href="/guides/" class="text-xs font-bold text-slate-900 hover:text-amber-600 flex items-center gap-1 transition-colors">
         <span>←</span> Back to All Placement Guides
       </a>
-      <a href="https://soundstageguide.com/#calculator" class="text-xs font-bold text-amber-700 hover:text-amber-800 transition-colors">
+      <a href="/#calculator" class="text-xs font-bold text-amber-700 hover:text-amber-800 transition-colors">
         Calculate Your Exact Room Clearance →
       </a>
     </div>
@@ -307,11 +330,13 @@
       </div>
 
       <div class="flex flex-wrap justify-center gap-6 pt-2 text-xs font-semibold text-slate-600">
-        <a href="https://soundstageguide.com/" class="hover:text-slate-900 transition-colors">Home</a>
-        <a href="https://soundstageguide.com/#calculator" class="hover:text-slate-900 transition-colors">Acoustic Calculator</a>
-        <a href="https://soundstageguide.com/#matrix" class="hover:text-slate-900 transition-colors">Clearance Matrix</a>
-        <a href="https://soundstageguide.com/guides/" class="hover:text-slate-900 transition-colors">Acoustic Guides Directory</a>
-        <a href="https://soundstageguide.com/#privacy" class="hover:text-slate-900 transition-colors">Privacy Policy</a>
+        <a href="/" class="hover:text-slate-900 transition-colors">Home</a>
+        <a href="/#calculator" class="hover:text-slate-900 transition-colors">Acoustic Calculator</a>
+        <a href="/#matrix" class="hover:text-slate-900 transition-colors">Clearance Matrix</a>
+        <a href="/guides/" class="hover:text-slate-900 transition-colors">Acoustic Guides Directory</a>
+        <a href="/about.html" class="hover:text-slate-900 transition-colors">About &amp; Methodology</a>
+        <a href="/privacy.html" class="hover:text-slate-900 transition-colors">Privacy Policy</a>
+        <button type="button" onclick="window.SoundstageConsent && window.SoundstageConsent.open()" class="hover:text-slate-900 transition-colors cursor-pointer">Cookie Settings</button>
       </div>
 
       <div class="text-center space-y-2 pt-2">

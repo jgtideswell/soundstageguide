@@ -1,14 +1,21 @@
 <!DOCTYPE html>
 <html lang="en" class="scroll-smooth">
 <head>
-  <!-- Google tag (gtag.js) -->
-  <script async src="https://www.googletagmanager.com/gtag/js?id=G-63LZ6DCD7R"></script>
+  <!-- Google tag (gtag.js) with GDPR Consent Mode v2 (Default Denied) -->
   <script>
     window.dataLayer = window.dataLayer || [];
     function gtag(){dataLayer.push(arguments);}
+    gtag('consent', 'default', {
+      'analytics_storage': 'denied',
+      'ad_storage': 'denied',
+      'ad_user_data': 'denied',
+      'ad_personalization': 'denied'
+    });
+  </script>
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-63LZ6DCD7R"></script>
+  <script>
     gtag('js', new Date());
-
-    gtag('config', 'G-63LZ6DCD7R');
+    gtag('config', 'G-63LZ6DCD7R', { 'anonymize_ip': true });
   </script>
 
   <meta charset="UTF-8">
@@ -22,51 +29,20 @@
   <meta property="og:url" content="https://soundstageguide.com/">
   <meta property="og:title" content="Sonos Placement & Room Clearance Matrix | SoundstageGuide">
   <meta property="og:description" content="Calculate physical TV clearances, Atmos ceiling reflection angles, and baseline EQ adjustments for your Sonos system.">
+  <meta property="og:image" content="https://soundstageguide.com/og-image.png">
 
   <!-- Twitter Card -->
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:url" content="https://soundstageguide.com/">
   <meta name="twitter:title" content="Sonos Placement & Room Clearance Matrix | SoundstageGuide">
   <meta name="twitter:description" content="Interactive clearance calculator, ray-tracing simulator, and acoustic setup matrix for Sonos Arc, Arc Ultra, Era 100, Era 300, and Sub.">
+  <meta name="twitter:image" content="https://soundstageguide.com/og-image.png">
 
   <!-- Favicon (Inline Acoustic Wave SVG) -->
   <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='6' fill='%230f172a'/><path d='M7 16h2m3-5v10m5-13v16m5-11v6m5-4h2' stroke='%23f59e0b' stroke-width='2.5' stroke-linecap='round'/></svg>">
 
-  <!-- Tailwind CSS CDN -->
-  <script src="https://cdn.tailwindcss.com"></script>
-  
-  <script>
-    tailwind.config = {
-      theme: {
-        extend: {
-          colors: {
-            brand: {
-              50: '#f8fafc',
-              100: '#f1f5f9',
-              800: '#1e293b',
-              900: '#0f172a',
-              amber: '#f59e0b',
-            }
-          }
-        }
-      }
-    }
-  </script>
-  <style>
-    .table-container::-webkit-scrollbar {
-      height: 8px;
-    }
-    .table-container::-webkit-scrollbar-track {
-      background: #f1f5f9;
-    }
-    .table-container::-webkit-scrollbar-thumb {
-      background: #cbd5e1;
-      border-radius: 4px;
-    }
-    .table-container::-webkit-scrollbar-thumb:hover {
-      background: #94a3b8;
-    }
-  </style>
+  <!-- Compiled Production Stylesheet -->
+  <link rel="stylesheet" href="/styles.css">
 
   <!-- Structured Data: WebApplication Schema -->
   <script type="application/ld+json">
@@ -106,7 +82,7 @@
         "name": "How much clearance does the Sonos Arc or Arc Ultra need under a TV?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "The Sonos Arc requires a minimum gap of 4 inches (10 cm) below the bottom of the TV bezel, while the Sonos Arc Ultra requires at least 5.5 inches (14 cm). Mounting either soundbar flush beneath a TV physically blocks the upward-firing height channels, preventing Dolby Atmos ceiling reflections."
+          "text": "Both the Sonos Arc and Arc Ultra require a minimum of 4 inches (10 cm) of clear vertical space between the top of the mounted soundbar and the bottom edge of the TV bezel. When wall-mounting the Arc Ultra using the official Sonos bracket, measure 5.5 inches (14 cm) from the bottom of the TV to the top of the bracket so the mounted bar achieves the required 4-inch acoustic gap."
         }
       },
       {
@@ -122,15 +98,15 @@
         "name": "Can Sonos Trueplay fix bad speaker placement?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Trueplay uses digital signal processing to adjust EQ curves and mitigate room modes and boundary gain. However, software cannot bend soundwaves around physical barriers. If an upward-firing driver is blocked by an overhanging display or shelf, Trueplay cannot recover the lost spatial cues."
+          "text": "Trueplay uses digital signal processing to adjust EQ frequency curves and trim boundary gain. However, software cannot bend soundwaves around physical obstructions. If an up-firing driver is blocked by a shelf or a soundbar is hidden in a cupboard, Trueplay cannot restore the lost audio."
         }
       },
       {
         "@type": "Question",
-        "name": "How far behind the couch should Sonos surround speakers be positioned?",
+        "name": "How far behind the couch should Sonos surround speakers be?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "The ideal surround placement is 2 to 6 feet behind and 110° to 120° off-axis relative to the main listening position, with tweeters aligned approximately 6 to 12 inches above seated ear level."
+          "text": "Ideal surround placement is 2 to 6 feet behind and 110° to 120° to the side of the listener's head. If your sofa is pushed flat against a back wall, place the surrounds on side walls facing across the seating area, or elevate them on stands 1 to 2 feet above ear level angled down."
         }
       },
       {
@@ -138,7 +114,7 @@
         "name": "Can I mount a Sonos Arc or Arc Ultra above my TV screen?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "While physically possible, it is not acoustically recommended. Tilting the soundbar downward to target seated ear level directs the upward-firing Atmos transducers toward the front wall instead of bouncing off the ceiling, collapsing height imaging."
+          "text": "You can, but it is not acoustically ideal. Mounting above the display requires angling the soundbar slightly downward so the dialogue driver points at the listening position. However, this tilts the up-firing Atmos drivers into the front wall rather than the ceiling, reducing overhead audio immersion."
         }
       }
     ]
@@ -155,17 +131,17 @@
   <!-- Header / Navigation -->
   <header class="border-b border-slate-200 bg-white sticky top-0 z-30 shadow-sm">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between">
-      <a href="https://soundstageguide.com/" class="flex items-center gap-2">
+      <a href="/" class="flex items-center gap-2">
         <span class="bg-slate-900 text-white font-black text-sm sm:text-base px-2.5 py-1 rounded tracking-tight">SOUNDSTAGE</span>
         <span class="font-semibold text-slate-700 tracking-tight text-sm sm:text-base">Guide</span>
       </a>
       <nav class="flex items-center gap-4 sm:gap-6 text-xs sm:text-sm font-medium text-slate-600">
+        <a href="#matrix" class="hover:text-slate-900 transition-colors">Clearance Matrix</a>
         <a href="#calculator" class="hover:text-slate-900 transition-colors">Calculator</a>
         <a href="#visualizer" class="hover:text-slate-900 transition-colors hidden md:inline-block">Ray Tracer</a>
         <a href="#eq-tuner" class="hover:text-slate-900 transition-colors hidden sm:inline-block">EQ Tuner</a>
-        <a href="#matrix" class="hover:text-slate-900 transition-colors">Clearance Matrix</a>
         <a href="#guide" class="hover:text-slate-900 transition-colors hidden lg:inline-block">Engineering Guide</a>
-        <a href="https://soundstageguide.com/guides/" class="text-amber-800 bg-amber-100 hover:bg-amber-200 px-3 py-1 rounded-lg font-bold transition-colors">Guides Index →</a>
+        <a href="/guides/" class="text-amber-800 bg-amber-100 hover:bg-amber-200 px-3 py-1 rounded-lg font-bold transition-colors">Guides Index →</a>
       </nav>
     </div>
   </header>
@@ -194,7 +170,7 @@
           <span class="flex items-center gap-1.5">✓ Up-Firing Clearance Data</span>
           <span class="flex items-center gap-1.5">✓ Interactive Ray Tracer</span>
           <span class="flex items-center gap-1.5">✓ Boundary EQ Tuner</span>
-          <a href="https://soundstageguide.com/guides/" class="flex items-center gap-1 text-amber-700 font-bold hover:underline">
+          <a href="/guides/" class="flex items-center gap-1 text-amber-700 font-bold hover:underline">
             <span>📚 Browse Setup Guides Library →</span>
           </a>
         </div>
@@ -377,7 +353,7 @@
               </td>
               <td class="py-4 px-4">
                 <ul class="list-disc list-inside space-y-1 text-xs">
-                  <li><strong>Below TV:</strong> Min. 5.5" (14 cm) clearance required</li>
+                  <li><strong>Below TV:</strong> Min. 4" (10 cm) soundbar-to-TV gap (5.5" / 14 cm to wall mount bracket)</li>
                   <li><strong>Sides:</strong> Min. 1 ft (30 cm) flanking distance from side walls</li>
                 </ul>
               </td>
@@ -731,7 +707,7 @@
             <span class="text-xs font-semibold px-2 py-0.5 rounded bg-amber-100 text-amber-800">Clearance</span>
           </div>
           <p class="text-sm text-slate-600 leading-relaxed mb-3">
-            The <strong>Sonos Arc &amp; Arc Ultra</strong> require <strong>4 to 5.5 inches (10–14 cm)</strong> between the top of the soundbar and the bottom of your TV screen.
+            The <strong>Sonos Arc &amp; Arc Ultra</strong> require at least <strong>4 inches (10 cm)</strong> between the top of the mounted soundbar and the bottom of your TV (and <strong>5.5 inches / 14 cm</strong> to the Arc Ultra wall bracket during installation).
           </p>
           <p class="text-xs text-slate-500 font-medium border-t border-slate-200 pt-2">
             <strong>Why:</strong> Mounting flush underneath your TV directly blocks the upward-firing height drivers, nullifying ceiling bounce effects.
@@ -927,16 +903,16 @@
             Dolby Atmos Specular Reflection Ray-Tracer
           </h2>
           <p class="text-sm sm:text-base text-slate-400 mt-2 max-w-2xl">
-            See what happens when up-firing Atmos drivers hit obstacles versus a clear ceiling trajectory.
+            Synced live with your Calculator inputs above—adjust ceiling height, TV size, or seating distance to watch your specular reflection path update in real time.
           </p>
         </div>
 
         <!-- Mode Toggle Buttons -->
         <div class="flex items-center gap-2 bg-slate-800 p-1.5 rounded-xl border border-slate-700 self-start md:self-auto">
-          <button onclick="setRayMode('optimal')" id="btn-ray-optimal" class="px-3.5 py-1.5 rounded-lg text-xs font-bold transition-all bg-amber-500 text-slate-950 shadow-sm">
+          <button onclick="setRayMode('optimal')" id="btn-ray-optimal" class="px-3.5 py-1.5 rounded-lg text-xs font-bold transition-all bg-amber-500 text-slate-950 shadow-sm cursor-pointer">
             Optimal Setup (4"+ Gap)
           </button>
-          <button onclick="setRayMode('blocked')" id="btn-ray-blocked" class="px-3.5 py-1.5 rounded-lg text-xs font-bold transition-all text-slate-400 hover:text-white">
+          <button onclick="setRayMode('blocked')" id="btn-ray-blocked" class="px-3.5 py-1.5 rounded-lg text-xs font-bold transition-all text-slate-400 hover:text-white cursor-pointer">
             Flush / Obstructed (0" Gap)
           </button>
         </div>
@@ -944,15 +920,21 @@
 
       <div class="bg-slate-950 rounded-2xl border border-slate-800 p-6 lg:p-8">
         
+        <!-- Live Geometry Sync Pill -->
+        <div class="flex flex-wrap items-center justify-between gap-2 pb-4 mb-4 border-b border-slate-800 text-xs">
+          <span class="text-slate-400 font-medium">Live Simulator Synced to Calculator:</span>
+          <span id="svg-ray-stats" class="font-mono font-bold text-amber-400">Arc • 65" TV • 8.0 ft Ceiling • 9.0 ft Seating</span>
+        </div>
+
         <!-- Side-Profile Blueprint SVG Container -->
         <div class="w-full overflow-hidden flex items-center justify-center">
-          <svg viewBox="0 0 900 360" class="w-full h-auto max-w-4xl font-sans select-none">
+          <svg viewBox="0 0 900 360" class="w-full h-auto max-w-4xl font-sans select-none" role="img" aria-label="Interactive Dolby Atmos ceiling reflection ray tracer">
             <!-- Room Boundary Outline -->
-            <line x1="60" y1="40" x2="840" y2="40" stroke="#475569" stroke-width="2" stroke-dasharray="4 4" />
-            <text x="450" y="30" fill="#94a3b8" font-size="11" text-anchor="middle" font-weight="600">CEILING (FLAT DRYWALL / 8–9 FT)</text>
+            <line id="svg-ceiling-line" x1="60" y1="76" x2="840" y2="76" stroke="#475569" stroke-width="2" stroke-dasharray="4 4" />
+            <text id="svg-ceiling-label" x="450" y="64" fill="#94a3b8" font-size="11" text-anchor="middle" font-weight="600">CEILING (8.0 FT / 2.4 M FLAT DRYWALL)</text>
 
             <!-- Front Wall & Floor Line -->
-            <line x1="120" y1="40" x2="120" y2="320" stroke="#334155" stroke-width="2" />
+            <line id="svg-front-wall" x1="120" y1="76" x2="120" y2="320" stroke="#334155" stroke-width="2" />
             <line x1="60" y1="320" x2="840" y2="320" stroke="#475569" stroke-width="2" />
             <text x="450" y="340" fill="#64748b" font-size="11" text-anchor="middle">FLOOR LEVEL</text>
 
@@ -961,11 +943,11 @@
             <text x="155" y="285" fill="#64748b" font-size="10" text-anchor="middle">Console</text>
 
             <!-- Television Mount -->
-            <rect id="svg-tv" x="110" y="70" width="16" height="130" rx="2" fill="#020617" stroke="#475569" stroke-width="2" />
-            <text x="118" y="140" fill="#94a3b8" font-size="11" font-weight="bold" text-anchor="middle" transform="rotate(-90 118 140)">65" TV DISPLAY</text>
+            <rect id="svg-tv" x="110" y="96" width="16" height="106" rx="2" fill="#020617" stroke="#475569" stroke-width="2" />
+            <text id="svg-tv-label" x="100" y="150" fill="#94a3b8" font-size="10" font-weight="bold" text-anchor="middle" transform="rotate(-90 100 150)">65" TV</text>
 
             <!-- Seated Listener Figure -->
-            <g transform="translate(680, 180)">
+            <g id="svg-listener-group" transform="translate(560, 180)">
               <rect x="0" y="50" width="80" height="90" rx="8" fill="#1e293b" stroke="#334155" stroke-width="1.5" />
               <circle cx="35" cy="20" r="14" fill="#cbd5e1" />
               <path d="M20 38 Q35 34 50 38 L48 75 L22 75 Z" fill="#94a3b8" />
@@ -976,13 +958,13 @@
             <g id="svg-optimal-group">
               <rect x="150" y="230" width="55" height="12" rx="4" fill="#0f172a" stroke="#f59e0b" stroke-width="2" />
               <circle cx="165" cy="232" r="3" fill="#f59e0b" />
-              <text x="177" y="222" fill="#f59e0b" font-size="10" font-weight="bold" text-anchor="middle">Arc (Clear)</text>
+              <text id="svg-bar-label" x="177" y="222" fill="#f59e0b" font-size="10" font-weight="bold" text-anchor="middle">Arc (Clear)</text>
 
-              <path d="M 165 230 L 440 40 L 715 200" fill="none" stroke="#f59e0b" stroke-width="3" stroke-linecap="round" stroke-dasharray="6 4"/>
-              <path d="M 205 236 L 710 205" fill="none" stroke="#38bdf8" stroke-width="2" stroke-linecap="round" stroke-dasharray="3 3"/>
+              <path id="svg-atmos-ray" d="M 165 230 L 395 76 L 595 200" fill="none" stroke="#f59e0b" stroke-width="3" stroke-linecap="round" stroke-dasharray="6 4"/>
+              <path id="svg-direct-ray" d="M 205 236 L 590 205" fill="none" stroke="#38bdf8" stroke-width="2" stroke-linecap="round" stroke-dasharray="3 3"/>
               
-              <circle cx="440" cy="40" r="5" fill="#f59e0b" />
-              <text x="440" y="60" fill="#fcd34d" font-size="10" font-weight="bold" text-anchor="middle">Reflection Sweet Spot</text>
+              <circle id="svg-bounce-dot" cx="395" cy="76" r="5" fill="#f59e0b" />
+              <text id="svg-bounce-label" x="395" y="96" fill="#fcd34d" font-size="10" font-weight="bold" text-anchor="middle">Bounce: 4.9 ft (48°)</text>
             </g>
 
             <!-- Blocked Mode Group (Initially Hidden) -->
@@ -1177,7 +1159,7 @@
             <li><strong>Ideal Ceiling Height:</strong> 8 to 9 feet (2.4m to 2.7m) with a flat, rigid drywall or plaster surface.</li>
             <li><strong>The Problem with Vaulted / Sloped Ceilings:</strong> Ceilings angled at 15 degrees or more deflect up-firing soundwaves into adjacent hallways or front walls instead of returning to your listening position, rendering height channels inaudible.</li>
             <li><strong>Acoustic Tile &amp; Popcorn Ceilings:</strong> Rough textured plaster and acoustic drop tiles absorb high-frequency spatial cues rather than reflecting them. In these rooms, height effects will sound muted.</li>
-            <li><strong>The Critical TV Soundbar Gap:</strong> When mounting a Sonos Arc or Arc Ultra underneath a wall-hung flat screen, leave a minimum clearance of <strong>4 to 5.5 inches (10–14 cm)</strong> between the top lip of the soundbar and the bottom chassis of the TV. Mounting flush underneath physically blocks the upward trajectory.</li>
+            <li><strong>The Critical TV Soundbar Gap:</strong> When mounting a Sonos Arc or Arc Ultra underneath a wall-hung flat screen, leave a minimum clearance of <strong>4 inches (10 cm)</strong> between the top lip of the soundbar and the bottom chassis of the TV (for the Arc Ultra official wall mount, position the bracket <strong>5.5 inches / 14 cm</strong> below the TV so the mounted bar maintains the 4-inch gap). Mounting flush underneath physically blocks the upward trajectory.</li>
           </ul>
         </section>
 
@@ -1280,7 +1262,7 @@
             <div class="bg-white p-4 rounded-xl border border-slate-200">
               <h4 class="font-bold text-slate-900">How much clearance does the Sonos Arc or Arc Ultra need under a TV?</h4>
               <p class="mt-1 text-slate-600">
-                The Sonos Arc requires a minimum gap of 4 inches (10 cm) below the bottom of the TV bezel, while the Sonos Arc Ultra requires at least 5.5 inches (14 cm). Mounting either soundbar flush beneath a TV physically blocks the upward-firing height channels, preventing Dolby Atmos ceiling reflections.
+                Both the Sonos Arc and Arc Ultra require a minimum of 4 inches (10 cm) of clear vertical space between the top of the mounted soundbar and the bottom edge of the TV bezel. When wall-mounting the Arc Ultra using the official Sonos bracket, measure 5.5 inches (14 cm) from the bottom of the TV to the top of the bracket so the mounted bar achieves the required 4-inch acoustic gap.
               </p>
             </div>
             <div class="bg-white p-4 rounded-xl border border-slate-200">
@@ -1322,52 +1304,14 @@
           Explore our complete directory of setup articles covering TV bezel drop measurements, surround speaker angles, and small apartment subwoofer positioning.
         </p>
       </div>
-      <a href="https://soundstageguide.com/guides/" class="whitespace-nowrap px-5 py-3 rounded-xl bg-amber-500 hover:bg-amber-400 text-slate-950 font-bold text-xs tracking-tight transition-all shadow-md">
+      <a href="/guides/" class="whitespace-nowrap px-5 py-3 rounded-xl bg-amber-500 hover:bg-amber-400 text-slate-950 font-bold text-xs tracking-tight transition-all shadow-md">
         View All Guides &amp; Articles →
       </a>
     </div>
-
-    <!-- Privacy Policy Section -->
-    <section id="privacy" class="mt-14 pt-10 border-t border-slate-200">
-      <div class="bg-white border border-slate-200 rounded-xl p-6 sm:p-8 space-y-6 text-slate-600 text-xs sm:text-sm leading-relaxed shadow-sm">
-        <div>
-          <h2 class="text-lg sm:text-xl font-bold text-slate-900 tracking-tight">Privacy Policy</h2>
-          <p class="text-xs text-slate-400 mt-1">Last updated: September 2026</p>
-        </div>
-
-        <div>
-          <h3 class="font-semibold text-slate-800 mb-1">1. Information We Collect</h3>
-          <p>
-            SoundstageGuide is an informational static resource. We do not require account registration, do not maintain user databases, and do not directly collect or store sensitive personal information. Standard, anonymized server logs (e.g., browser user agent, operating system, timestamp, and referring URL) may be processed automatically to maintain site stability, security, and performance.
-          </p>
-        </div>
-
-        <div>
-          <h3 class="font-semibold text-slate-800 mb-1">2. Cookies &amp; Third-Party Technologies</h3>
-          <p>
-            We use Google Analytics (via Google tag) to measure aggregate website traffic, page interactions, and geographic engagement to help us improve content utility. Google Analytics may set first-party cookies to distinguish unique users and sessions. In addition, when you click outbound links on this website leading to external retailers such as Amazon.co.uk, third-party tracking tags may be placed by those third parties to confirm qualifying referrals in accordance with their respective privacy policies.
-          </p>
-        </div>
-
-        <div>
-          <h3 class="font-semibold text-slate-800 mb-1">3. External Links &amp; Retailers</h3>
-          <p>
-            SoundstageGuide contains outbound hyperlinks to third-party merchant sites. Once you leave this domain via an affiliate or external link, you are subject to the terms and privacy practices of that specific destination website. We encourage you to review their privacy disclosures upon arrival.
-          </p>
-        </div>
-
-        <div>
-          <h3 class="font-semibold text-slate-800 mb-1">4. Policy Updates</h3>
-          <p>
-            We reserve the right to revise this Privacy Policy at any time. Continued use of this website signifies acceptance of any procedural updates made to this section.
-          </p>
-        </div>
-      </div>
-    </section>
   </div>
 
 <!-- Legal & Transparency Footer -->
-  <footer class="border-t border-slate-200 bg-white py-10 text-xs text-slate-500">
+  <footer class="border-t border-slate-200 bg-white py-10 text-xs text-slate-500 mt-14">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-4">
       
       <!-- Primary Associate Statutory Disclaimer -->
@@ -1377,15 +1321,17 @@
           As an Amazon Associate I earn from qualifying purchases.
         </p>
         <p class="text-[11px] text-slate-400 mt-1">
-          SoundstageGuide participates in the Amazon EU Associates Programme, an affiliate advertising programme designed to provide a means for sites to earn advertising fees by linking to Amazon.co.uk. Product prices and availability are accurate as of the date/time indicated and are subject to change.
+          SoundstageGuide participates in the Amazon EU Associates Programme, an affiliate advertising programme designed to provide a means for sites to earn advertising fees by linking to Amazon.co.uk and linked OneLink storefronts. Product prices and availability are accurate as of the date/time indicated and are subject to change.
         </p>
       </div>
 
       <div class="flex flex-wrap justify-center gap-6 pt-2 text-xs font-semibold text-slate-600">
-        <a href="https://soundstageguide.com/" class="hover:text-slate-900 transition-colors">Home</a>
-        <a href="https://soundstageguide.com/guides/" class="hover:text-slate-900 transition-colors">Acoustic Guides Directory</a>
-        <a href="https://soundstageguide.com/guides/sonos-arc-tv-clearance.html" class="hover:text-slate-900 transition-colors">Arc TV Clearance Guide</a>
-        <a href="#privacy" class="hover:text-slate-900 transition-colors">Privacy Policy</a>
+        <a href="/" class="hover:text-slate-900 transition-colors">Home</a>
+        <a href="/guides/" class="hover:text-slate-900 transition-colors">Acoustic Guides Directory</a>
+        <a href="/guides/sonos-arc-tv-clearance.html" class="hover:text-slate-900 transition-colors">Arc TV Clearance Guide</a>
+        <a href="/about.html" class="hover:text-slate-900 transition-colors">About &amp; Methodology</a>
+        <a href="/privacy.html" class="hover:text-slate-900 transition-colors">Privacy Policy</a>
+        <button type="button" onclick="window.SoundstageConsent && window.SoundstageConsent.open()" class="hover:text-slate-900 transition-colors cursor-pointer">Cookie Settings</button>
       </div>
 
       <div class="text-center space-y-2 pt-2">
@@ -1448,8 +1394,8 @@
       let subProductId = "sonos-sub-4";
 
       if (soundbar === 'arc-ultra') {
-        minGapInches = 5.5;
-        minGapMetric = "14 cm below display";
+        minGapInches = 4.0;
+        minGapMetric = "10 cm bar-to-TV (5.5\" to wall bracket)";
         accessoryTitle = "Sanus Extendable Wall Mount for Sonos Arc / Arc Ultra";
         accessoryDesc = "Slides forward up to 5 inches beyond TV overhang for unobstructed 9.1.4 height firing.";
         accessoryProductId = "sanus-arc-extendable-wall";
@@ -1484,7 +1430,16 @@
       document.getElementById('res-gap').textContent = `${minGapInches.toFixed(1)} in`;
       document.getElementById('res-gap-metric').textContent = minGapMetric;
 
-      const bouncePointFt = (distance / 2).toFixed(1);
+      // True specular ceiling reflection geometry (soundbar at ~2.6 ft, seated ear at ~3.4 ft)
+      const ceilingFt = ceilingHeight * 3.28084;
+      const speakerHeightFt = 2.6;
+      const earHeightFt = 3.4;
+      const riseFromBar = Math.max(2.0, ceilingFt - speakerHeightFt);
+      const dropToEar = Math.max(1.5, ceilingFt - earHeightFt);
+      const bouncePointNum = distance * (riseFromBar / (riseFromBar + dropToEar));
+      const bouncePointFt = bouncePointNum.toFixed(1);
+      const bounceAngleDeg = Math.round((Math.atan2(riseFromBar, bouncePointNum) * 180) / Math.PI);
+
       const isAtmos = (soundbar === 'arc' || soundbar === 'arc-ultra');
       const badge = document.getElementById('atmos-badge');
 
@@ -1493,11 +1448,15 @@
         badge.textContent = "Virtual / Stereo";
         badge.className = "px-2.5 py-0.5 rounded text-xs font-bold bg-slate-700 text-slate-300 border border-slate-600";
       } else if (ceilingHeight > 3.2) {
-        document.getElementById('res-bounce').textContent = `${bouncePointFt} ft`;
+        document.getElementById('res-bounce').textContent = `${bouncePointFt} ft (${bounceAngleDeg}°)`;
         badge.textContent = "Ceiling Too High";
         badge.className = "px-2.5 py-0.5 rounded text-xs font-bold bg-rose-500/20 text-rose-400 border border-rose-500/30";
+      } else if (bounceAngleDeg > 68 || bounceAngleDeg < 38) {
+        document.getElementById('res-bounce').textContent = `${bouncePointFt} ft (${bounceAngleDeg}°)`;
+        badge.textContent = "Steep / Shallow Angle";
+        badge.className = "px-2.5 py-0.5 rounded text-xs font-bold bg-amber-500/20 text-amber-300 border border-amber-500/30";
       } else {
-        document.getElementById('res-bounce').textContent = `${bouncePointFt} ft`;
+        document.getElementById('res-bounce').textContent = `${bouncePointFt} ft (${bounceAngleDeg}°)`;
         badge.textContent = "Optimal Atmos";
         badge.className = "px-2.5 py-0.5 rounded text-xs font-bold bg-emerald-500/20 text-emerald-400 border border-emerald-500/30";
       }
@@ -1513,11 +1472,20 @@
         document.getElementById('res-angle-sub').textContent = "Front stage only";
       }
 
+      // TV width vs Soundbar width check (43" TV ≈ 38" wide; Arc/Arc Ultra = 45"–46.4" wide)
+      const tvWidthIn = Math.round(tvSize * 0.872);
+      const barWidthIn = soundbar === 'arc-ultra' ? 46.4 : (soundbar === 'arc' ? 45.0 : (soundbar === 'beam' ? 25.6 : 22.0));
+
       let critiqueHtml = "";
       if (soundbar === 'arc' || soundbar === 'arc-ultra') {
-        critiqueHtml += `<p><strong>Soundbar Placement:</strong> With a <strong>${tvSize}"</strong> screen, leave at least <strong>${minGapInches}"</strong> under the bezel. Soundwaves shoot upward at 20°–30°; if the TV protrudes out more than 2 inches, pull the soundbar flush with the front lip of your console.</p>`;
+        const bracketNote = soundbar === 'arc-ultra' ? ` (measure <strong>5.5" / 14 cm</strong> to the official wall mount bracket during installation)` : '';
+        critiqueHtml += `<p><strong>Soundbar Placement:</strong> With a <strong>${tvSize}"</strong> screen (~${tvWidthIn}" wide), keep at least <strong>4.0" (10 cm)</strong> between the top of the soundbar and the TV bezel${bracketNote}. Your specular ceiling bounce hits <strong>${bouncePointFt} ft</strong> out from the wall at a <strong>${bounceAngleDeg}°</strong> angle.</p>`;
       } else {
-        critiqueHtml += `<p><strong>Soundbar Placement:</strong> The <strong>${soundbar.toUpperCase()}</strong> has no up-firing drivers, making it safe for low clearances or enclosed shelves (flush with front edge).</p>`;
+        critiqueHtml += `<p><strong>Soundbar Placement:</strong> The <strong>${soundbar.toUpperCase()}</strong> (${barWidthIn}" wide) has no upward-firing height drivers, making it safe for low clearances or enclosed shelves when pulled flush with the front edge.</p>`;
+      }
+
+      if (barWidthIn > tvWidthIn) {
+        critiqueHtml += `<p class="text-rose-400 font-semibold">⚠️ TV Width Warning: A ${tvSize}" display (~${tvWidthIn}" wide) is narrower than the ${barWidthIn}" soundbar—the bar will overhang both sides of your TV. Consider the 25.6" Sonos Beam (Gen 2) or upgrading to a 55"+ screen.</p>`;
       }
 
       if (rears === 'era-300') {
@@ -1527,10 +1495,17 @@
       }
 
       if (ceilingHeight > 3.0 && isAtmos) {
-        critiqueHtml += `<p class="text-amber-400 font-semibold">⚠️ Note: Ceilings over 10 ft weaken Atmos reflections noticeably. You will need to boost Height Audio in the Sonos App by +4 to +6 dB.</p>`;
+        critiqueHtml += `<p class="text-amber-400 font-semibold">⚠️ High Ceiling Alert: Ceilings over 10 ft weaken Atmos reflections noticeably. Boost Height Audio in the Sonos App by +4 to +6 dB.</p>`;
+      } else if (isAtmos && (bounceAngleDeg > 68 || bounceAngleDeg < 38)) {
+        critiqueHtml += `<p class="text-amber-400 font-semibold">⚠️ Seating Envelope Tip: At ${distance} ft with a ${ceilingFt.toFixed(1)} ft ceiling (${bounceAngleDeg}° angle), adjust Height Audio +2 to +4 dB in the Sonos App or shift seating 1–2 ft to keep overhead effects centered.</p>`;
       }
 
       document.getElementById('res-critique').innerHTML = critiqueHtml;
+
+      // Live-sync SVG Ray-Tracer right below the Calculator
+      updateRayTracerVisual({
+        soundbar, tvSize, ceilingHeight, ceilingFt, distance, bouncePointNum, bouncePointFt, bounceAngleDeg, isAtmos
+      });
 
       document.getElementById('accessory-title').textContent = accessoryTitle;
       document.getElementById('accessory-desc').textContent = accessoryDesc;
@@ -1612,7 +1587,82 @@
       });
     }
 
-    // 3. SVG Ray-Tracing Visualizer Toggle
+    // 3. SVG Ray-Tracing Visualizer Live Sync & Mode Toggle
+    function updateRayTracerVisual(state) {
+      const ceilLine = document.getElementById('svg-ceiling-line');
+      if (!ceilLine) return;
+
+      // Map ceiling height (2.4m..3.6m -> Y=92..28) and seating distance (5..16ft -> X=360..750)
+      const ceilY = Math.round(92 - ((state.ceilingHeight - 2.4) / 1.2) * 64);
+      const earX = Math.round(360 + ((state.distance - 5) / 11) * 380);
+      const listenerX = earX - 35;
+      const barX = 165;
+      const barY = 230;
+      const earY = 200;
+
+      // Specular reflection X proportional to real calculated bouncePointNum / distance
+      const ratio = state.bouncePointNum / Math.max(1, state.distance);
+      const bounceX = Math.round(barX + (earX - barX) * ratio);
+
+      ceilLine.setAttribute('y1', ceilY);
+      ceilLine.setAttribute('y2', ceilY);
+      const frontWall = document.getElementById('svg-front-wall');
+      if (frontWall) frontWall.setAttribute('y1', ceilY);
+
+      const ceilLabel = document.getElementById('svg-ceiling-label');
+      if (ceilLabel) {
+        ceilLabel.setAttribute('y', Math.max(16, ceilY - 10));
+        ceilLabel.textContent = `CEILING (${state.ceilingFt.toFixed(1)} FT / ${state.ceilingHeight.toFixed(1)} M FLAT DRYWALL)`;
+      }
+
+      const tvLabel = document.getElementById('svg-tv-label');
+      if (tvLabel) tvLabel.textContent = `${state.tvSize}" TV`;
+
+      const listenerGrp = document.getElementById('svg-listener-group');
+      if (listenerGrp) listenerGrp.setAttribute('transform', `translate(${listenerX}, 180)`);
+
+      const barNames = { 'arc-ultra': 'Arc Ultra', 'arc': 'Arc', 'beam': 'Beam Gen 2', 'ray': 'Ray' };
+      const barName = barNames[state.soundbar] || 'Arc';
+      const barLabel = document.getElementById('svg-bar-label');
+      if (barLabel) barLabel.textContent = `${barName} (Clear)`;
+
+      const atmosRay = document.getElementById('svg-atmos-ray');
+      const directRay = document.getElementById('svg-direct-ray');
+      const bounceDot = document.getElementById('svg-bounce-dot');
+      const bounceLabel = document.getElementById('svg-bounce-label');
+      const statsPill = document.getElementById('svg-ray-stats');
+
+      if (directRay) directRay.setAttribute('d', `M 205 236 L ${earX - 6} ${earY + 4}`);
+
+      if (state.isAtmos) {
+        if (atmosRay) {
+          atmosRay.style.display = '';
+          atmosRay.setAttribute('d', `M ${barX} ${barY} L ${bounceX} ${ceilY} L ${earX} ${earY}`);
+          atmosRay.setAttribute('stroke', state.ceilingHeight > 3.2 ? '#f43f5e' : '#f59e0b');
+        }
+        if (bounceDot) {
+          bounceDot.style.display = '';
+          bounceDot.setAttribute('cx', bounceX);
+          bounceDot.setAttribute('cy', ceilY);
+          bounceDot.setAttribute('fill', state.ceilingHeight > 3.2 ? '#f43f5e' : '#f59e0b');
+        }
+        if (bounceLabel) {
+          bounceLabel.style.display = '';
+          bounceLabel.setAttribute('x', bounceX);
+          bounceLabel.setAttribute('y', ceilY + 20);
+          bounceLabel.textContent = `Bounce: ${state.bouncePointFt} ft (${state.bounceAngleDeg}°)`;
+        }
+      } else {
+        if (atmosRay) atmosRay.style.display = 'none';
+        if (bounceDot) bounceDot.style.display = 'none';
+        if (bounceLabel) bounceLabel.style.display = 'none';
+      }
+
+      if (statsPill) {
+        statsPill.textContent = `${barName} • ${state.tvSize}" TV • ${state.ceilingFt.toFixed(1)} ft Ceiling • ${state.distance.toFixed(1)} ft Seating`;
+      }
+    }
+
     function setRayMode(mode) {
       const optimalGrp = document.getElementById('svg-optimal-group');
       const blockedGrp = document.getElementById('svg-blocked-group');

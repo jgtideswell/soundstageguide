@@ -1,14 +1,21 @@
 <!DOCTYPE html>
 <html lang="en" class="scroll-smooth">
 <head>
-  <!-- Google tag (gtag.js) -->
-  <script async src="https://www.googletagmanager.com/gtag/js?id=G-63LZ6DCD7R"></script>
+  <!-- Google tag (gtag.js) with GDPR Consent Mode v2 (Default Denied) -->
   <script>
     window.dataLayer = window.dataLayer || [];
     function gtag(){dataLayer.push(arguments);}
+    gtag('consent', 'default', {
+      'analytics_storage': 'denied',
+      'ad_storage': 'denied',
+      'ad_user_data': 'denied',
+      'ad_personalization': 'denied'
+    });
+  </script>
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-63LZ6DCD7R"></script>
+  <script>
     gtag('js', new Date());
-
-    gtag('config', 'G-63LZ6DCD7R');
+    gtag('config', 'G-63LZ6DCD7R', { 'anonymize_ip': true });
   </script>
 
   <meta charset="UTF-8">
@@ -22,35 +29,20 @@
   <meta property="og:url" content="https://soundstageguide.com/guides/sonos-surrounds-unequal-distance-fix.html">
   <meta property="og:title" content="How to Fix Unequal Rear Surround Distances in Sonos Systems">
   <meta property="og:description" content="Fix asymmetric rear surround speaker placement when your sofa is pushed into a corner and one speaker is 3 feet away while the other is 10 feet away.">
+  <meta property="og:image" content="https://soundstageguide.com/og-image.png">
 
   <!-- Twitter Card -->
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:url" content="https://soundstageguide.com/guides/sonos-surrounds-unequal-distance-fix.html">
   <meta name="twitter:title" content="How to Fix Unequal Rear Surround Distances in Sonos Systems">
   <meta name="twitter:description" content="Fix asymmetric rear surround speaker placement when your sofa is pushed into a corner and one speaker is 3 feet away while the other is 10 feet away.">
+  <meta name="twitter:image" content="https://soundstageguide.com/og-image.png">
 
   <!-- Favicon (Inline Acoustic Wave SVG) -->
   <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='6' fill='%230f172a'/><path d='M7 16h2m3-5v10m5-13v16m5-11v6m5-4h2' stroke='%23f59e0b' stroke-width='2.5' stroke-linecap='round'/></svg>">
 
-  <!-- Tailwind CSS CDN -->
-  <script src="https://cdn.tailwindcss.com"></script>
-  <script>
-    tailwind.config = {
-      theme: {
-        extend: {
-          colors: {
-            brand: {
-              50: '#f8fafc',
-              100: '#f1f5f9',
-              800: '#1e293b',
-              900: '#0f172a',
-              amber: '#f59e0b',
-            }
-          }
-        }
-      }
-    }
-  </script>
+  <!-- Compiled Production Stylesheet -->
+  <link rel="stylesheet" href="/styles.css">
 
   <!-- Structured Data: Article & FAQPage -->
   <script type="application/ld+json">
@@ -109,14 +101,14 @@
   <!-- Header / Navigation -->
   <header class="border-b border-slate-200 bg-white sticky top-0 z-30 shadow-sm">
     <div class="max-w-4xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between">
-      <a href="https://soundstageguide.com/" class="flex items-center gap-2">
+      <a href="/" class="flex items-center gap-2">
         <span class="bg-slate-900 text-white font-black text-sm sm:text-base px-2.5 py-1 rounded tracking-tight">SOUNDSTAGE</span>
         <span class="font-semibold text-slate-700 tracking-tight text-sm sm:text-base">Guide</span>
       </a>
       <nav class="flex items-center gap-4 sm:gap-6 text-xs sm:text-sm font-medium text-slate-600">
-        <a href="https://soundstageguide.com/#calculator" class="hover:text-slate-900 transition-colors">Acoustic Calculator</a>
-        <a href="https://soundstageguide.com/#matrix" class="hover:text-slate-900 transition-colors">Clearance Matrix</a>
-        <a href="https://soundstageguide.com/guides/" class="hover:text-slate-900 transition-colors">All Guides</a>
+        <a href="/#calculator" class="hover:text-slate-900 transition-colors">Acoustic Calculator</a>
+        <a href="/#matrix" class="hover:text-slate-900 transition-colors">Clearance Matrix</a>
+        <a href="/guides/" class="hover:text-slate-900 transition-colors">All Guides</a>
       </nav>
     </div>
   </header>
@@ -126,9 +118,9 @@
     
     <!-- Breadcrumbs -->
     <nav class="flex items-center gap-2 text-xs text-slate-500 mb-6 font-medium">
-      <a href="https://soundstageguide.com/" class="hover:text-slate-900 transition-colors">Home</a>
+      <a href="/" class="hover:text-slate-900 transition-colors">Home</a>
       <span>/</span>
-      <a href="https://soundstageguide.com/guides/" class="hover:text-slate-900 transition-colors">Guides</a>
+      <a href="/guides/" class="hover:text-slate-900 transition-colors">Guides</a>
       <span>/</span>
       <span class="text-slate-800 font-semibold truncate">Fix Unequal Surround Distances</span>
     </nav>
@@ -136,7 +128,7 @@
     <!-- Article Header -->
     <header class="mb-10 space-y-4">
       <div class="flex items-center gap-2.5">
-        <span class="px-2.5 py-0.5 rounded text-xs font-bold bg-cyan-100 text-cyan-900 border-cyan-200">
+        <span class="px-2.5 py-0.5 rounded text-xs font-bold bg-cyan-100 text-cyan-900 border border-cyan-200">
           Surround Setup
         </span>
         <span class="text-xs text-slate-400">6 min read • Asymmetric Delay & Gain Compensation</span>
@@ -161,7 +153,7 @@
           <p class="text-sm font-semibold text-slate-200">Have a non-standard TV size or ceiling height?</p>
           <p class="text-xs text-slate-400">Calculate your exact TV drop gap and ceiling reflection angle in seconds.</p>
         </div>
-        <a href="https://soundstageguide.com/#calculator" class="whitespace-nowrap px-4 py-2.5 rounded-lg bg-amber-500 hover:bg-amber-400 text-slate-950 font-bold text-xs tracking-tight text-center transition-all shadow">
+        <a href="/#calculator" class="whitespace-nowrap px-4 py-2.5 rounded-lg bg-amber-500 hover:bg-amber-400 text-slate-950 font-bold text-xs tracking-tight text-center transition-all shadow">
           Launch Room Tool →
         </a>
       </div>
@@ -217,6 +209,45 @@
       </div>
 
       
+            <!-- Inline Acoustic Diagram: Era 300 0° Straight vs Era 100 Toe-In -->
+      <figure class="bg-slate-950 border border-slate-800 rounded-2xl p-5 sm:p-6 text-white space-y-3 shadow-md" data-diagram="surround-angles">
+        <div class="flex items-center justify-between">
+          <span class="text-[11px] font-bold uppercase tracking-wider text-amber-400">Acoustic Blueprint • Top-Down Room View</span>
+          <span class="text-[11px] text-slate-400">Era 300 (0° Parallel) vs. Era 100 (35° Toe-In)</span>
+        </div>
+        <svg viewBox="0 0 760 250" class="w-full h-auto font-sans select-none" role="img" aria-label="Top down comparison showing Sonos Era 300 facing straight forward for side wall reflections versus Era 100 angled inward toward the sofa">
+          <!-- Left panel: Era 300 -->
+          <rect x="20" y="20" width="340" height="210" rx="10" fill="#0f172a" stroke="#334155" stroke-width="1.5"/>
+          <text x="190" y="42" fill="#fbbf24" font-size="11" font-weight="700" text-anchor="middle">ERA 300: FACE STRAIGHT AHEAD (0°)</text>
+          <rect x="130" y="54" width="120" height="10" rx="2" fill="#475569"/>
+          <text x="190" y="76" fill="#94a3b8" font-size="9" text-anchor="middle">TV + Soundbar</text>
+          <rect x="125" y="140" width="130" height="36" rx="8" fill="#1e293b" stroke="#475569"/>
+          <text x="190" y="162" fill="#e2e8f0" font-size="10" font-weight="700" text-anchor="middle">Sofa Sweet Spot</text>
+          <!-- Era 300 L/R facing straight up -->
+          <rect x="64" y="164" width="24" height="14" rx="3" fill="#f59e0b"/>
+          <rect x="292" y="164" width="24" height="14" rx="3" fill="#f59e0b"/>
+          <!-- Side wall reflection paths -->
+          <path d="M 64 171 L 24 140 L 130 154" fill="none" stroke="#f59e0b" stroke-width="2.5" stroke-dasharray="5 3"/>
+          <path d="M 316 171 L 356 140 L 250 154" fill="none" stroke="#f59e0b" stroke-width="2.5" stroke-dasharray="5 3"/>
+          <text x="190" y="216" fill="#34d399" font-size="10" font-weight="700" text-anchor="middle">✓ Side drivers bounce cleanly off walls</text>
+
+          <!-- Right panel: Era 100 -->
+          <rect x="400" y="20" width="340" height="210" rx="10" fill="#0f172a" stroke="#334155" stroke-width="1.5"/>
+          <text x="570" y="42" fill="#38bdf8" font-size="11" font-weight="700" text-anchor="middle">ERA 100: ANGLE INWARD (30°–45°)</text>
+          <rect x="510" y="54" width="120" height="10" rx="2" fill="#475569"/>
+          <text x="570" y="76" fill="#94a3b8" font-size="9" text-anchor="middle">TV + Soundbar</text>
+          <rect x="505" y="140" width="130" height="36" rx="8" fill="#1e293b" stroke="#475569"/>
+          <text x="570" y="162" fill="#e2e8f0" font-size="10" font-weight="700" text-anchor="middle">Sofa Sweet Spot</text>
+          <!-- Era 100 L/R angled inward -->
+          <rect x="444" y="164" width="22" height="14" rx="3" fill="#38bdf8" transform="rotate(35 455 171)"/>
+          <rect x="674" y="164" width="22" height="14" rx="3" fill="#38bdf8" transform="rotate(-35 685 171)"/>
+          <path d="M 465 166 L 545 156" fill="none" stroke="#38bdf8" stroke-width="2.5" stroke-dasharray="5 3"/>
+          <path d="M 675 166 L 595 156" fill="none" stroke="#38bdf8" stroke-width="2.5" stroke-dasharray="5 3"/>
+          <text x="570" y="216" fill="#34d399" font-size="10" font-weight="700" text-anchor="middle">✓ Direct tweeters focus cleanly on ears</text>
+        </svg>
+        <figcaption class="text-xs text-slate-400">Era 300 surrounds use lateral wall reflections (0° straight ahead), while direct-radiating Era 100 surrounds perform best angled inward toward the primary seat.</figcaption>
+      </figure>
+
       <section class="space-y-3">
         <h2 class="text-xl sm:text-2xl font-bold text-slate-900 tracking-tight">
           1. The Precedence Effect (Haas Effect) & Volume Dominance
@@ -228,6 +259,45 @@
         
       </section>
     
+            <!-- Inline Acoustic Diagram: Era 300 0° Straight vs Era 100 Toe-In -->
+      <figure class="bg-slate-950 border border-slate-800 rounded-2xl p-5 sm:p-6 text-white space-y-3 shadow-md" data-diagram="surround-angles">
+        <div class="flex items-center justify-between">
+          <span class="text-[11px] font-bold uppercase tracking-wider text-amber-400">Acoustic Blueprint • Top-Down Room View</span>
+          <span class="text-[11px] text-slate-400">Era 300 (0° Parallel) vs. Era 100 (35° Toe-In)</span>
+        </div>
+        <svg viewBox="0 0 760 250" class="w-full h-auto font-sans select-none" role="img" aria-label="Top down comparison showing Sonos Era 300 facing straight forward for side wall reflections versus Era 100 angled inward toward the sofa">
+          <!-- Left panel: Era 300 -->
+          <rect x="20" y="20" width="340" height="210" rx="10" fill="#0f172a" stroke="#334155" stroke-width="1.5"/>
+          <text x="190" y="42" fill="#fbbf24" font-size="11" font-weight="700" text-anchor="middle">ERA 300: FACE STRAIGHT AHEAD (0°)</text>
+          <rect x="130" y="54" width="120" height="10" rx="2" fill="#475569"/>
+          <text x="190" y="76" fill="#94a3b8" font-size="9" text-anchor="middle">TV + Soundbar</text>
+          <rect x="125" y="140" width="130" height="36" rx="8" fill="#1e293b" stroke="#475569"/>
+          <text x="190" y="162" fill="#e2e8f0" font-size="10" font-weight="700" text-anchor="middle">Sofa Sweet Spot</text>
+          <!-- Era 300 L/R facing straight up -->
+          <rect x="64" y="164" width="24" height="14" rx="3" fill="#f59e0b"/>
+          <rect x="292" y="164" width="24" height="14" rx="3" fill="#f59e0b"/>
+          <!-- Side wall reflection paths -->
+          <path d="M 64 171 L 24 140 L 130 154" fill="none" stroke="#f59e0b" stroke-width="2.5" stroke-dasharray="5 3"/>
+          <path d="M 316 171 L 356 140 L 250 154" fill="none" stroke="#f59e0b" stroke-width="2.5" stroke-dasharray="5 3"/>
+          <text x="190" y="216" fill="#34d399" font-size="10" font-weight="700" text-anchor="middle">✓ Side drivers bounce cleanly off walls</text>
+
+          <!-- Right panel: Era 100 -->
+          <rect x="400" y="20" width="340" height="210" rx="10" fill="#0f172a" stroke="#334155" stroke-width="1.5"/>
+          <text x="570" y="42" fill="#38bdf8" font-size="11" font-weight="700" text-anchor="middle">ERA 100: ANGLE INWARD (30°–45°)</text>
+          <rect x="510" y="54" width="120" height="10" rx="2" fill="#475569"/>
+          <text x="570" y="76" fill="#94a3b8" font-size="9" text-anchor="middle">TV + Soundbar</text>
+          <rect x="505" y="140" width="130" height="36" rx="8" fill="#1e293b" stroke="#475569"/>
+          <text x="570" y="162" fill="#e2e8f0" font-size="10" font-weight="700" text-anchor="middle">Sofa Sweet Spot</text>
+          <!-- Era 100 L/R angled inward -->
+          <rect x="444" y="164" width="22" height="14" rx="3" fill="#38bdf8" transform="rotate(35 455 171)"/>
+          <rect x="674" y="164" width="22" height="14" rx="3" fill="#38bdf8" transform="rotate(-35 685 171)"/>
+          <path d="M 465 166 L 545 156" fill="none" stroke="#38bdf8" stroke-width="2.5" stroke-dasharray="5 3"/>
+          <path d="M 675 166 L 595 156" fill="none" stroke="#38bdf8" stroke-width="2.5" stroke-dasharray="5 3"/>
+          <text x="570" y="216" fill="#34d399" font-size="10" font-weight="700" text-anchor="middle">✓ Direct tweeters focus cleanly on ears</text>
+        </svg>
+        <figcaption class="text-xs text-slate-400">Era 300 surrounds use lateral wall reflections (0° straight ahead), while direct-radiating Era 100 surrounds perform best angled inward toward the primary seat.</figcaption>
+      </figure>
+
       <section class="space-y-3">
         <h2 class="text-xl sm:text-2xl font-bold text-slate-900 tracking-tight">
           2. The Sonos Distance Settings: Calibrating Millisecond Delay
@@ -244,6 +314,45 @@
         
       </section>
     
+            <!-- Inline Acoustic Diagram: Era 300 0° Straight vs Era 100 Toe-In -->
+      <figure class="bg-slate-950 border border-slate-800 rounded-2xl p-5 sm:p-6 text-white space-y-3 shadow-md" data-diagram="surround-angles">
+        <div class="flex items-center justify-between">
+          <span class="text-[11px] font-bold uppercase tracking-wider text-amber-400">Acoustic Blueprint • Top-Down Room View</span>
+          <span class="text-[11px] text-slate-400">Era 300 (0° Parallel) vs. Era 100 (35° Toe-In)</span>
+        </div>
+        <svg viewBox="0 0 760 250" class="w-full h-auto font-sans select-none" role="img" aria-label="Top down comparison showing Sonos Era 300 facing straight forward for side wall reflections versus Era 100 angled inward toward the sofa">
+          <!-- Left panel: Era 300 -->
+          <rect x="20" y="20" width="340" height="210" rx="10" fill="#0f172a" stroke="#334155" stroke-width="1.5"/>
+          <text x="190" y="42" fill="#fbbf24" font-size="11" font-weight="700" text-anchor="middle">ERA 300: FACE STRAIGHT AHEAD (0°)</text>
+          <rect x="130" y="54" width="120" height="10" rx="2" fill="#475569"/>
+          <text x="190" y="76" fill="#94a3b8" font-size="9" text-anchor="middle">TV + Soundbar</text>
+          <rect x="125" y="140" width="130" height="36" rx="8" fill="#1e293b" stroke="#475569"/>
+          <text x="190" y="162" fill="#e2e8f0" font-size="10" font-weight="700" text-anchor="middle">Sofa Sweet Spot</text>
+          <!-- Era 300 L/R facing straight up -->
+          <rect x="64" y="164" width="24" height="14" rx="3" fill="#f59e0b"/>
+          <rect x="292" y="164" width="24" height="14" rx="3" fill="#f59e0b"/>
+          <!-- Side wall reflection paths -->
+          <path d="M 64 171 L 24 140 L 130 154" fill="none" stroke="#f59e0b" stroke-width="2.5" stroke-dasharray="5 3"/>
+          <path d="M 316 171 L 356 140 L 250 154" fill="none" stroke="#f59e0b" stroke-width="2.5" stroke-dasharray="5 3"/>
+          <text x="190" y="216" fill="#34d399" font-size="10" font-weight="700" text-anchor="middle">✓ Side drivers bounce cleanly off walls</text>
+
+          <!-- Right panel: Era 100 -->
+          <rect x="400" y="20" width="340" height="210" rx="10" fill="#0f172a" stroke="#334155" stroke-width="1.5"/>
+          <text x="570" y="42" fill="#38bdf8" font-size="11" font-weight="700" text-anchor="middle">ERA 100: ANGLE INWARD (30°–45°)</text>
+          <rect x="510" y="54" width="120" height="10" rx="2" fill="#475569"/>
+          <text x="570" y="76" fill="#94a3b8" font-size="9" text-anchor="middle">TV + Soundbar</text>
+          <rect x="505" y="140" width="130" height="36" rx="8" fill="#1e293b" stroke="#475569"/>
+          <text x="570" y="162" fill="#e2e8f0" font-size="10" font-weight="700" text-anchor="middle">Sofa Sweet Spot</text>
+          <!-- Era 100 L/R angled inward -->
+          <rect x="444" y="164" width="22" height="14" rx="3" fill="#38bdf8" transform="rotate(35 455 171)"/>
+          <rect x="674" y="164" width="22" height="14" rx="3" fill="#38bdf8" transform="rotate(-35 685 171)"/>
+          <path d="M 465 166 L 545 156" fill="none" stroke="#38bdf8" stroke-width="2.5" stroke-dasharray="5 3"/>
+          <path d="M 675 166 L 595 156" fill="none" stroke="#38bdf8" stroke-width="2.5" stroke-dasharray="5 3"/>
+          <text x="570" y="216" fill="#34d399" font-size="10" font-weight="700" text-anchor="middle">✓ Direct tweeters focus cleanly on ears</text>
+        </svg>
+        <figcaption class="text-xs text-slate-400">Era 300 surrounds use lateral wall reflections (0° straight ahead), while direct-radiating Era 100 surrounds perform best angled inward toward the primary seat.</figcaption>
+      </figure>
+
       <section class="space-y-3">
         <h2 class="text-xl sm:text-2xl font-bold text-slate-900 tracking-tight">
           3. Manual Volume Level Balancing (TV vs. Music)
@@ -307,12 +416,43 @@
 
     </article>
 
+    <!-- Related Guides Cross-Linking -->
+    <section class="mt-12 pt-8 border-t border-slate-200 space-y-4" data-section="related-guides">
+      <div class="flex items-center justify-between">
+        <h2 class="text-lg sm:text-xl font-bold text-slate-900 tracking-tight">Related Acoustic Placement Guides</h2>
+        <a href="/guides/" class="text-xs font-bold text-amber-700 hover:text-amber-800">View all 40 guides →</a>
+      </div>
+      <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+          <a href="/guides/sonos-era-100-stereo-pair-spacing.html" class="group block p-4 bg-white rounded-xl border border-slate-200 hover:border-amber-400 hover:shadow-md transition-all">
+            <span class="inline-block text-[10px] font-bold uppercase tracking-wider text-amber-800 bg-amber-50 border border-amber-200 px-2 py-0.5 rounded mb-2">Stereo Hi-Fi</span>
+            <h3 class="text-sm font-bold text-slate-900 group-hover:text-amber-700 leading-snug transition-colors">Sonos Era 100 Stereo Pair Spacing & Angle Guide</h3>
+            <span class="inline-block mt-2 text-xs font-semibold text-slate-500 group-hover:text-slate-900">Read Guide →</span>
+          </a>
+          <a href="/guides/sonos-symfonisk-bookshelf-picture-frame-placement.html" class="group block p-4 bg-white rounded-xl border border-slate-200 hover:border-amber-400 hover:shadow-md transition-all">
+            <span class="inline-block text-[10px] font-bold uppercase tracking-wider text-amber-800 bg-amber-50 border border-amber-200 px-2 py-0.5 rounded mb-2">Architectural Lifestyle</span>
+            <h3 class="text-sm font-bold text-slate-900 group-hover:text-amber-700 leading-snug transition-colors">IKEA SYMFONISK Speaker Placement: Shelf & Wall Frame Acoustics</h3>
+            <span class="inline-block mt-2 text-xs font-semibold text-slate-500 group-hover:text-slate-900">Read Guide →</span>
+          </a>
+          <a href="/guides/sonos-bedroom-bedside-nightstand-placement.html" class="group block p-4 bg-white rounded-xl border border-slate-200 hover:border-amber-400 hover:shadow-md transition-all">
+            <span class="inline-block text-[10px] font-bold uppercase tracking-wider text-amber-800 bg-amber-50 border border-amber-200 px-2 py-0.5 rounded mb-2">Bedroom Audio</span>
+            <h3 class="text-sm font-bold text-slate-900 group-hover:text-amber-700 leading-snug transition-colors">Sonos Era 100 on Bedside Nightstands: Nearfield Bedroom Setup</h3>
+            <span class="inline-block mt-2 text-xs font-semibold text-slate-500 group-hover:text-slate-900">Read Guide →</span>
+          </a>
+          <a href="/guides/sonos-arc-tv-clearance.html" class="group block p-4 bg-white rounded-xl border border-slate-200 hover:border-amber-400 hover:shadow-md transition-all">
+            <span class="inline-block text-[10px] font-bold uppercase tracking-wider text-amber-800 bg-amber-50 border border-amber-200 px-2 py-0.5 rounded mb-2">Home Cinema Installation</span>
+            <h3 class="text-sm font-bold text-slate-900 group-hover:text-amber-700 leading-snug transition-colors">The Definitive Sonos Arc &amp; Arc Ultra TV Clearance Guide</h3>
+            <span class="inline-block mt-2 text-xs font-semibold text-slate-500 group-hover:text-slate-900">Read Guide →</span>
+          </a>
+      </div>
+    </section>
+
+
     <!-- Return to Hub Links -->
     <div class="mt-12 pt-8 border-t border-slate-200 flex flex-col sm:flex-row items-center justify-between gap-4">
-      <a href="https://soundstageguide.com/guides/" class="text-xs font-bold text-slate-900 hover:text-amber-600 flex items-center gap-1 transition-colors">
+      <a href="/guides/" class="text-xs font-bold text-slate-900 hover:text-amber-600 flex items-center gap-1 transition-colors">
         <span>←</span> Back to All Placement Guides
       </a>
-      <a href="https://soundstageguide.com/#calculator" class="text-xs font-bold text-amber-700 hover:text-amber-800 transition-colors">
+      <a href="/#calculator" class="text-xs font-bold text-amber-700 hover:text-amber-800 transition-colors">
         Calculate Your Exact Room Clearance →
       </a>
     </div>
@@ -331,11 +471,13 @@
       </div>
 
       <div class="flex flex-wrap justify-center gap-6 pt-2 text-xs font-semibold text-slate-600">
-        <a href="https://soundstageguide.com/" class="hover:text-slate-900 transition-colors">Home</a>
-        <a href="https://soundstageguide.com/#calculator" class="hover:text-slate-900 transition-colors">Acoustic Calculator</a>
-        <a href="https://soundstageguide.com/#matrix" class="hover:text-slate-900 transition-colors">Clearance Matrix</a>
-        <a href="https://soundstageguide.com/guides/" class="hover:text-slate-900 transition-colors">Acoustic Guides Directory</a>
-        <a href="https://soundstageguide.com/#privacy" class="hover:text-slate-900 transition-colors">Privacy Policy</a>
+        <a href="/" class="hover:text-slate-900 transition-colors">Home</a>
+        <a href="/#calculator" class="hover:text-slate-900 transition-colors">Acoustic Calculator</a>
+        <a href="/#matrix" class="hover:text-slate-900 transition-colors">Clearance Matrix</a>
+        <a href="/guides/" class="hover:text-slate-900 transition-colors">Acoustic Guides Directory</a>
+        <a href="/about.html" class="hover:text-slate-900 transition-colors">About &amp; Methodology</a>
+        <a href="/privacy.html" class="hover:text-slate-900 transition-colors">Privacy Policy</a>
+        <button type="button" onclick="window.SoundstageConsent && window.SoundstageConsent.open()" class="hover:text-slate-900 transition-colors cursor-pointer">Cookie Settings</button>
       </div>
 
       <div class="text-center space-y-2 pt-2">

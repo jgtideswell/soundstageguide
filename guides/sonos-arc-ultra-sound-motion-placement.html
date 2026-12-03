@@ -1,20 +1,27 @@
 <!DOCTYPE html>
 <html lang="en" class="scroll-smooth">
 <head>
-  <!-- Google tag (gtag.js) -->
-  <script async src="https://www.googletagmanager.com/gtag/js?id=G-63LZ6DCD7R"></script>
+  <!-- Google tag (gtag.js) with GDPR Consent Mode v2 (Default Denied) -->
   <script>
     window.dataLayer = window.dataLayer || [];
     function gtag(){dataLayer.push(arguments);}
+    gtag('consent', 'default', {
+      'analytics_storage': 'denied',
+      'ad_storage': 'denied',
+      'ad_user_data': 'denied',
+      'ad_personalization': 'denied'
+    });
+  </script>
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-63LZ6DCD7R"></script>
+  <script>
     gtag('js', new Date());
-
-    gtag('config', 'G-63LZ6DCD7R');
+    gtag('config', 'G-63LZ6DCD7R', { 'anonymize_ip': true });
   </script>
 
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Sonos Arc Ultra Placement: Sound Motion Woofer Acoustic Clearances | SoundstageGuide</title>
-  <meta name="description" content="Master placement for the flagship Sonos Arc Ultra. Learn why revolutionary Sound Motion woofers require 5.5 inches of TV clearance and front-lip console alignment.">
+  <meta name="description" content="Master placement for the flagship Sonos Arc Ultra. Learn the 4.0-inch soundbar clearance vs. 5.5-inch wall-bracket rule and front-lip alignment for Sound Motion woofers.">
   <link rel="canonical" href="https://soundstageguide.com/guides/sonos-arc-ultra-sound-motion-placement.html">
 
   <!-- Open Graph -->
@@ -22,35 +29,20 @@
   <meta property="og:url" content="https://soundstageguide.com/guides/sonos-arc-ultra-sound-motion-placement.html">
   <meta property="og:title" content="Sonos Arc Ultra Placement: Sound Motion Woofer Acoustic Clearances">
   <meta property="og:description" content="Master placement for the flagship Sonos Arc Ultra. Learn why revolutionary Sound Motion woofers require 5.5 inches of TV clearance and front-lip console alignment.">
+  <meta property="og:image" content="https://soundstageguide.com/og-image.png">
 
   <!-- Twitter Card -->
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:url" content="https://soundstageguide.com/guides/sonos-arc-ultra-sound-motion-placement.html">
   <meta name="twitter:title" content="Sonos Arc Ultra Placement: Sound Motion Woofer Acoustic Clearances">
   <meta name="twitter:description" content="Master placement for the flagship Sonos Arc Ultra. Learn why revolutionary Sound Motion woofers require 5.5 inches of TV clearance and front-lip console alignment.">
+  <meta name="twitter:image" content="https://soundstageguide.com/og-image.png">
 
   <!-- Favicon (Inline Acoustic Wave SVG) -->
   <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='6' fill='%230f172a'/><path d='M7 16h2m3-5v10m5-13v16m5-11v6m5-4h2' stroke='%23f59e0b' stroke-width='2.5' stroke-linecap='round'/></svg>">
 
-  <!-- Tailwind CSS CDN -->
-  <script src="https://cdn.tailwindcss.com"></script>
-  <script>
-    tailwind.config = {
-      theme: {
-        extend: {
-          colors: {
-            brand: {
-              50: '#f8fafc',
-              100: '#f1f5f9',
-              800: '#1e293b',
-              900: '#0f172a',
-              amber: '#f59e0b',
-            }
-          }
-        }
-      }
-    }
-  </script>
+  <!-- Compiled Production Stylesheet -->
+  <link rel="stylesheet" href="/styles.css">
 
   <!-- Structured Data: Article & FAQPage -->
   <script type="application/ld+json">
@@ -79,10 +71,10 @@
       "mainEntity": [
         {
           "@type": "Question",
-          "name": "Does the Sonos Arc Ultra require more TV clearance than the original Arc?",
+          "name": "Does the Sonos Arc Ultra require 4 inches or 5.5 inches of TV clearance?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes. While the original Arc required at least 4 inches (10 cm), the Arc Ultra requires at least 5.5 inches (14 cm) of clearance beneath the TV bezel to accommodate its redesigned 9.1.4 spatial driver angles and high-output Sound Motion woofers."
+            "text": "Both numbers are official Sonos measurements for different reference points: keep at least 4.0 inches (10 cm) of clear vertical space between the top of the mounted Arc Ultra and the bottom of your TV, and measure 5.5 inches (14 cm) from the bottom of the TV to the top of the official wall-mount bracket during installation so the soundbar achieves that 4-inch acoustic gap."
           }
         },
         {
@@ -109,14 +101,14 @@
   <!-- Header / Navigation -->
   <header class="border-b border-slate-200 bg-white sticky top-0 z-30 shadow-sm">
     <div class="max-w-4xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between">
-      <a href="https://soundstageguide.com/" class="flex items-center gap-2">
+      <a href="/" class="flex items-center gap-2">
         <span class="bg-slate-900 text-white font-black text-sm sm:text-base px-2.5 py-1 rounded tracking-tight">SOUNDSTAGE</span>
         <span class="font-semibold text-slate-700 tracking-tight text-sm sm:text-base">Guide</span>
       </a>
       <nav class="flex items-center gap-4 sm:gap-6 text-xs sm:text-sm font-medium text-slate-600">
-        <a href="https://soundstageguide.com/#calculator" class="hover:text-slate-900 transition-colors">Acoustic Calculator</a>
-        <a href="https://soundstageguide.com/#matrix" class="hover:text-slate-900 transition-colors">Clearance Matrix</a>
-        <a href="https://soundstageguide.com/guides/" class="hover:text-slate-900 transition-colors">All Guides</a>
+        <a href="/#calculator" class="hover:text-slate-900 transition-colors">Acoustic Calculator</a>
+        <a href="/#matrix" class="hover:text-slate-900 transition-colors">Clearance Matrix</a>
+        <a href="/guides/" class="hover:text-slate-900 transition-colors">All Guides</a>
       </nav>
     </div>
   </header>
@@ -126,9 +118,9 @@
     
     <!-- Breadcrumbs -->
     <nav class="flex items-center gap-2 text-xs text-slate-500 mb-6 font-medium">
-      <a href="https://soundstageguide.com/" class="hover:text-slate-900 transition-colors">Home</a>
+      <a href="/" class="hover:text-slate-900 transition-colors">Home</a>
       <span>/</span>
-      <a href="https://soundstageguide.com/guides/" class="hover:text-slate-900 transition-colors">Guides</a>
+      <a href="/guides/" class="hover:text-slate-900 transition-colors">Guides</a>
       <span>/</span>
       <span class="text-slate-800 font-semibold truncate">Arc Ultra Sound Motion Placement</span>
     </nav>
@@ -136,7 +128,7 @@
     <!-- Article Header -->
     <header class="mb-10 space-y-4">
       <div class="flex items-center gap-2.5">
-        <span class="px-2.5 py-0.5 rounded text-xs font-bold bg-amber-100 text-amber-900 border-amber-200">
+        <span class="px-2.5 py-0.5 rounded text-xs font-bold bg-amber-100 text-amber-900 border border-amber-200">
           Flagship Cinema
         </span>
         <span class="text-xs text-slate-400">7 min read • Sound Motion Woofer Mechanics</span>
@@ -161,7 +153,7 @@
           <p class="text-sm font-semibold text-slate-200">Have a non-standard TV size or ceiling height?</p>
           <p class="text-xs text-slate-400">Calculate your exact TV drop gap and ceiling reflection angle in seconds.</p>
         </div>
-        <a href="https://soundstageguide.com/#calculator" class="whitespace-nowrap px-4 py-2.5 rounded-lg bg-amber-500 hover:bg-amber-400 text-slate-950 font-bold text-xs tracking-tight text-center transition-all shadow">
+        <a href="/#calculator" class="whitespace-nowrap px-4 py-2.5 rounded-lg bg-amber-500 hover:bg-amber-400 text-slate-950 font-bold text-xs tracking-tight text-center transition-all shadow">
           Launch Room Tool →
         </a>
       </div>
@@ -217,6 +209,47 @@
       </div>
 
       
+            <!-- Inline Acoustic Diagram: TV Clearance & Front-Plane Rule -->
+      <figure class="bg-slate-950 border border-slate-800 rounded-2xl p-5 sm:p-6 text-white space-y-3 shadow-md" data-diagram="tv-clearance">
+        <div class="flex items-center justify-between">
+          <span class="text-[11px] font-bold uppercase tracking-wider text-amber-400">Acoustic Blueprint • Side Profile</span>
+          <span class="text-[11px] text-slate-400">4.0" Bar-to-TV Gap / 5.5" Bracket Rule</span>
+        </div>
+        <svg viewBox="0 0 760 260" class="w-full h-auto font-sans select-none" role="img" aria-label="Side profile showing 4 inch minimum vertical clearance between Sonos Arc or Arc Ultra and bottom of TV bezel">
+          <line x1="40" y1="24" x2="720" y2="24" stroke="#475569" stroke-width="2" stroke-dasharray="5 5"/>
+          <text x="380" y="16" fill="#94a3b8" font-size="10" text-anchor="middle" font-weight="700">CEILING REFLECTION PLANE</text>
+          <line x1="90" y1="24" x2="90" y2="236" stroke="#334155" stroke-width="2"/>
+          <text x="72" y="130" fill="#64748b" font-size="10" text-anchor="middle" transform="rotate(-90 72 130)">WALL</text>
+          <!-- TV -->
+          <rect x="96" y="42" width="18" height="104" rx="2" fill="#0f172a" stroke="#94a3b8" stroke-width="2"/>
+          <text x="148" y="96" fill="#e2e8f0" font-size="11" font-weight="700">Wall-Mounted TV</text>
+          <!-- Front Plane dashed vertical reference -->
+          <line x1="114" y1="42" x2="114" y2="230" stroke="#38bdf8" stroke-width="1.5" stroke-dasharray="4 4"/>
+          <text x="122" y="226" fill="#38bdf8" font-size="10" font-weight="600">TV Front Plane (Keep bar flush or forward)</text>
+          <!-- Clearance Dimension Arrows -->
+          <line x1="132" y1="146" x2="132" y2="196" stroke="#f59e0b" stroke-width="2"/>
+          <line x1="126" y1="146" x2="138" y2="146" stroke="#f59e0b" stroke-width="2"/>
+          <line x1="126" y1="196" x2="138" y2="196" stroke="#f59e0b" stroke-width="2"/>
+          <text x="146" y="170" fill="#fbbf24" font-size="11" font-weight="700">Min. 4.0" (10 cm) Gap</text>
+          <text x="146" y="184" fill="#94a3b8" font-size="9.5">(5.5" / 14 cm to Arc Ultra wall bracket)</text>
+          <!-- Soundbar pulled clear -->
+          <rect x="114" y="196" width="56" height="14" rx="4" fill="#1e293b" stroke="#f59e0b" stroke-width="2"/>
+          <circle cx="148" cy="198" r="3" fill="#f59e0b"/>
+          <text x="142" y="224" fill="#f8fafc" font-size="10" font-weight="700" text-anchor="middle" dy="-38"></text>
+          <!-- Clear upward Atmos ray -->
+          <path d="M 148 196 L 410 24 L 670 185" fill="none" stroke="#f59e0b" stroke-width="3" stroke-dasharray="7 4"/>
+          <circle cx="410" cy="24" r="5" fill="#f59e0b"/>
+          <text x="410" y="44" fill="#fcd34d" font-size="10" font-weight="700" text-anchor="middle">Clean Atmos Ceiling Bounce</text>
+          <!-- Direct Dialogue ray -->
+          <path d="M 170 203 L 665 188" fill="none" stroke="#38bdf8" stroke-width="2" stroke-dasharray="3 3"/>
+          <text x="430" y="212" fill="#7dd3fc" font-size="10" text-anchor="middle">Direct Dialogue &amp; Center Channel</text>
+          <!-- Listener -->
+          <circle cx="678" cy="186" r="14" fill="#cbd5e1"/>
+          <text x="678" y="216" fill="#e2e8f0" font-size="10" font-weight="700" text-anchor="middle">Listener</text>
+        </svg>
+        <figcaption class="text-xs text-slate-400">Keep at least <strong class="text-white">4.0 in (10 cm)</strong> between the top of the soundbar and the TV bezel, with the front grille flush with or forward of the TV screen plane.</figcaption>
+      </figure>
+
       <section class="space-y-3">
         <h2 class="text-xl sm:text-2xl font-bold text-slate-900 tracking-tight">
           1. Sound Motion Technology: How Flat Woofers Displace Air
@@ -228,21 +261,103 @@
         
       </section>
     
+            <!-- Inline Acoustic Diagram: TV Clearance & Front-Plane Rule -->
+      <figure class="bg-slate-950 border border-slate-800 rounded-2xl p-5 sm:p-6 text-white space-y-3 shadow-md" data-diagram="tv-clearance">
+        <div class="flex items-center justify-between">
+          <span class="text-[11px] font-bold uppercase tracking-wider text-amber-400">Acoustic Blueprint • Side Profile</span>
+          <span class="text-[11px] text-slate-400">4.0" Bar-to-TV Gap / 5.5" Bracket Rule</span>
+        </div>
+        <svg viewBox="0 0 760 260" class="w-full h-auto font-sans select-none" role="img" aria-label="Side profile showing 4 inch minimum vertical clearance between Sonos Arc or Arc Ultra and bottom of TV bezel">
+          <line x1="40" y1="24" x2="720" y2="24" stroke="#475569" stroke-width="2" stroke-dasharray="5 5"/>
+          <text x="380" y="16" fill="#94a3b8" font-size="10" text-anchor="middle" font-weight="700">CEILING REFLECTION PLANE</text>
+          <line x1="90" y1="24" x2="90" y2="236" stroke="#334155" stroke-width="2"/>
+          <text x="72" y="130" fill="#64748b" font-size="10" text-anchor="middle" transform="rotate(-90 72 130)">WALL</text>
+          <!-- TV -->
+          <rect x="96" y="42" width="18" height="104" rx="2" fill="#0f172a" stroke="#94a3b8" stroke-width="2"/>
+          <text x="148" y="96" fill="#e2e8f0" font-size="11" font-weight="700">Wall-Mounted TV</text>
+          <!-- Front Plane dashed vertical reference -->
+          <line x1="114" y1="42" x2="114" y2="230" stroke="#38bdf8" stroke-width="1.5" stroke-dasharray="4 4"/>
+          <text x="122" y="226" fill="#38bdf8" font-size="10" font-weight="600">TV Front Plane (Keep bar flush or forward)</text>
+          <!-- Clearance Dimension Arrows -->
+          <line x1="132" y1="146" x2="132" y2="196" stroke="#f59e0b" stroke-width="2"/>
+          <line x1="126" y1="146" x2="138" y2="146" stroke="#f59e0b" stroke-width="2"/>
+          <line x1="126" y1="196" x2="138" y2="196" stroke="#f59e0b" stroke-width="2"/>
+          <text x="146" y="170" fill="#fbbf24" font-size="11" font-weight="700">Min. 4.0" (10 cm) Gap</text>
+          <text x="146" y="184" fill="#94a3b8" font-size="9.5">(5.5" / 14 cm to Arc Ultra wall bracket)</text>
+          <!-- Soundbar pulled clear -->
+          <rect x="114" y="196" width="56" height="14" rx="4" fill="#1e293b" stroke="#f59e0b" stroke-width="2"/>
+          <circle cx="148" cy="198" r="3" fill="#f59e0b"/>
+          <text x="142" y="224" fill="#f8fafc" font-size="10" font-weight="700" text-anchor="middle" dy="-38"></text>
+          <!-- Clear upward Atmos ray -->
+          <path d="M 148 196 L 410 24 L 670 185" fill="none" stroke="#f59e0b" stroke-width="3" stroke-dasharray="7 4"/>
+          <circle cx="410" cy="24" r="5" fill="#f59e0b"/>
+          <text x="410" y="44" fill="#fcd34d" font-size="10" font-weight="700" text-anchor="middle">Clean Atmos Ceiling Bounce</text>
+          <!-- Direct Dialogue ray -->
+          <path d="M 170 203 L 665 188" fill="none" stroke="#38bdf8" stroke-width="2" stroke-dasharray="3 3"/>
+          <text x="430" y="212" fill="#7dd3fc" font-size="10" text-anchor="middle">Direct Dialogue &amp; Center Channel</text>
+          <!-- Listener -->
+          <circle cx="678" cy="186" r="14" fill="#cbd5e1"/>
+          <text x="678" y="216" fill="#e2e8f0" font-size="10" font-weight="700" text-anchor="middle">Listener</text>
+        </svg>
+        <figcaption class="text-xs text-slate-400">Keep at least <strong class="text-white">4.0 in (10 cm)</strong> between the top of the soundbar and the TV bezel, with the front grille flush with or forward of the TV screen plane.</figcaption>
+      </figure>
+
       <section class="space-y-3">
         <h2 class="text-xl sm:text-2xl font-bold text-slate-900 tracking-tight">
-          2. The 5.5-Inch (14 cm) Vertical Bezel Clearance Rule
+          2. The 4.0-Inch Soundbar Gap vs. 5.5-Inch Wall-Bracket Rule
         </h2>
         
-          <p>The standard Sonos Arc required a 4.0-inch gap below your screen. The <strong>Arc Ultra increases this requirement to a strict 5.5 inches (14 cm)</strong> minimum clearance:</p>
+          <p>Installers frequently mix up the two official Sonos clearance numbers for the <strong>Arc Ultra</strong>. Here is the exact difference:</p>
           <ul class="list-disc list-inside space-y-2 my-3 text-slate-700">
-            <li><strong>Upgraded 9.1.4 Height Arrays:</strong> The Arc Ultra houses redesigned upward-firing tweeters and mid-range drivers angled at 22° forward. A gap smaller than 5.5 inches causes the lower bezel of modern flat screens to physically occlude overhead reflection cones.</li>
-            <li><strong>Sound Motion Low-End Breathing:</strong> High-excursion Sound Motion planar waves need unrestricted air volume to pressurize the room cleanly without rattling TV casing plastics.</li>
-            <li><strong>Console Flush Alignment:</strong> Never push the Arc Ultra back against your wall. Pull the front edge flush with the furniture lip to eliminate immediate floor and tabletop reflection smearing.</li>
+            <li><strong>4.0 inches (10 cm) Soundbar-to-TV Gap:</strong> Keep at least 4.0 inches of unobstructed vertical space between the <em>top surface of the mounted Arc Ultra</em> and the bottom bezel of your TV so the 9.1.4 upward-firing height drivers clear the screen cleanly.</li>
+            <li><strong>5.5 inches (14 cm) Wall-Bracket Measurement:</strong> When using the official Sonos Arc Ultra wall mount template, measure 5.5 inches from the bottom of the TV to the <em>top of the wall bracket</em>. Because the bar slides down and hooks onto the bracket, 5.5" at the bracket produces the exact 4.0" acoustic clearance above the mounted soundbar.</li>
+            <li><strong>Console Flush Alignment:</strong> On a media console, never push the Arc Ultra back against the wall. Pull the front edge flush with the furniture lip so Sound Motion™ low-end energy breathes freely without tabletop reflection smearing.</li>
           </ul>
         
         
       </section>
     
+            <!-- Inline Acoustic Diagram: TV Clearance & Front-Plane Rule -->
+      <figure class="bg-slate-950 border border-slate-800 rounded-2xl p-5 sm:p-6 text-white space-y-3 shadow-md" data-diagram="tv-clearance">
+        <div class="flex items-center justify-between">
+          <span class="text-[11px] font-bold uppercase tracking-wider text-amber-400">Acoustic Blueprint • Side Profile</span>
+          <span class="text-[11px] text-slate-400">4.0" Bar-to-TV Gap / 5.5" Bracket Rule</span>
+        </div>
+        <svg viewBox="0 0 760 260" class="w-full h-auto font-sans select-none" role="img" aria-label="Side profile showing 4 inch minimum vertical clearance between Sonos Arc or Arc Ultra and bottom of TV bezel">
+          <line x1="40" y1="24" x2="720" y2="24" stroke="#475569" stroke-width="2" stroke-dasharray="5 5"/>
+          <text x="380" y="16" fill="#94a3b8" font-size="10" text-anchor="middle" font-weight="700">CEILING REFLECTION PLANE</text>
+          <line x1="90" y1="24" x2="90" y2="236" stroke="#334155" stroke-width="2"/>
+          <text x="72" y="130" fill="#64748b" font-size="10" text-anchor="middle" transform="rotate(-90 72 130)">WALL</text>
+          <!-- TV -->
+          <rect x="96" y="42" width="18" height="104" rx="2" fill="#0f172a" stroke="#94a3b8" stroke-width="2"/>
+          <text x="148" y="96" fill="#e2e8f0" font-size="11" font-weight="700">Wall-Mounted TV</text>
+          <!-- Front Plane dashed vertical reference -->
+          <line x1="114" y1="42" x2="114" y2="230" stroke="#38bdf8" stroke-width="1.5" stroke-dasharray="4 4"/>
+          <text x="122" y="226" fill="#38bdf8" font-size="10" font-weight="600">TV Front Plane (Keep bar flush or forward)</text>
+          <!-- Clearance Dimension Arrows -->
+          <line x1="132" y1="146" x2="132" y2="196" stroke="#f59e0b" stroke-width="2"/>
+          <line x1="126" y1="146" x2="138" y2="146" stroke="#f59e0b" stroke-width="2"/>
+          <line x1="126" y1="196" x2="138" y2="196" stroke="#f59e0b" stroke-width="2"/>
+          <text x="146" y="170" fill="#fbbf24" font-size="11" font-weight="700">Min. 4.0" (10 cm) Gap</text>
+          <text x="146" y="184" fill="#94a3b8" font-size="9.5">(5.5" / 14 cm to Arc Ultra wall bracket)</text>
+          <!-- Soundbar pulled clear -->
+          <rect x="114" y="196" width="56" height="14" rx="4" fill="#1e293b" stroke="#f59e0b" stroke-width="2"/>
+          <circle cx="148" cy="198" r="3" fill="#f59e0b"/>
+          <text x="142" y="224" fill="#f8fafc" font-size="10" font-weight="700" text-anchor="middle" dy="-38"></text>
+          <!-- Clear upward Atmos ray -->
+          <path d="M 148 196 L 410 24 L 670 185" fill="none" stroke="#f59e0b" stroke-width="3" stroke-dasharray="7 4"/>
+          <circle cx="410" cy="24" r="5" fill="#f59e0b"/>
+          <text x="410" y="44" fill="#fcd34d" font-size="10" font-weight="700" text-anchor="middle">Clean Atmos Ceiling Bounce</text>
+          <!-- Direct Dialogue ray -->
+          <path d="M 170 203 L 665 188" fill="none" stroke="#38bdf8" stroke-width="2" stroke-dasharray="3 3"/>
+          <text x="430" y="212" fill="#7dd3fc" font-size="10" text-anchor="middle">Direct Dialogue &amp; Center Channel</text>
+          <!-- Listener -->
+          <circle cx="678" cy="186" r="14" fill="#cbd5e1"/>
+          <text x="678" y="216" fill="#e2e8f0" font-size="10" font-weight="700" text-anchor="middle">Listener</text>
+        </svg>
+        <figcaption class="text-xs text-slate-400">Keep at least <strong class="text-white">4.0 in (10 cm)</strong> between the top of the soundbar and the TV bezel, with the front grille flush with or forward of the TV screen plane.</figcaption>
+      </figure>
+
       <section class="space-y-3">
         <h2 class="text-xl sm:text-2xl font-bold text-slate-900 tracking-tight">
           3. Wall Mounting: Why Extendable Brackets are Mandatory
@@ -290,8 +405,8 @@
         <div class="space-y-3">
           
     <div class="bg-white p-4 rounded-xl border border-slate-200">
-      <h3 class="font-bold text-slate-900 text-sm">Does the Sonos Arc Ultra require more TV clearance than the original Arc?</h3>
-      <p class="mt-1 text-xs sm:text-sm text-slate-600">Yes. While the original Arc required at least 4 inches (10 cm), the Arc Ultra requires at least 5.5 inches (14 cm) of clearance beneath the TV bezel to accommodate its redesigned 9.1.4 spatial driver angles and high-output Sound Motion woofers.</p>
+      <h3 class="font-bold text-slate-900 text-sm">Does the Sonos Arc Ultra require 4 inches or 5.5 inches of TV clearance?</h3>
+      <p class="mt-1 text-xs sm:text-sm text-slate-600">Both numbers are official Sonos measurements for different reference points: keep at least 4.0 inches (10 cm) of clear vertical space between the top of the mounted Arc Ultra and the bottom of your TV, and measure 5.5 inches (14 cm) from the bottom of the TV to the top of the official wall-mount bracket during installation so the soundbar achieves that 4-inch acoustic gap.</p>
     </div>
   
     <div class="bg-white p-4 rounded-xl border border-slate-200">
@@ -304,12 +419,43 @@
 
     </article>
 
+    <!-- Related Guides Cross-Linking -->
+    <section class="mt-12 pt-8 border-t border-slate-200 space-y-4" data-section="related-guides">
+      <div class="flex items-center justify-between">
+        <h2 class="text-lg sm:text-xl font-bold text-slate-900 tracking-tight">Related Acoustic Placement Guides</h2>
+        <a href="/guides/" class="text-xs font-bold text-amber-700 hover:text-amber-800">View all 40 guides →</a>
+      </div>
+      <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+          <a href="/guides/sonos-arc-vaulted-sloped-ceiling-fix.html" class="group block p-4 bg-white rounded-xl border border-slate-200 hover:border-amber-400 hover:shadow-md transition-all">
+            <span class="inline-block text-[10px] font-bold uppercase tracking-wider text-amber-800 bg-amber-50 border border-amber-200 px-2 py-0.5 rounded mb-2">Architectural Acoustics</span>
+            <h3 class="text-sm font-bold text-slate-900 group-hover:text-amber-700 leading-snug transition-colors">Sonos Arc on Vaulted or Sloped Ceilings: How to Fix Lost Atmos Height</h3>
+            <span class="inline-block mt-2 text-xs font-semibold text-slate-500 group-hover:text-slate-900">Read Guide →</span>
+          </a>
+          <a href="/guides/sonos-beam-gen-2-placement-guide.html" class="group block p-4 bg-white rounded-xl border border-slate-200 hover:border-amber-400 hover:shadow-md transition-all">
+            <span class="inline-block text-[10px] font-bold uppercase tracking-wider text-amber-800 bg-amber-50 border border-amber-200 px-2 py-0.5 rounded mb-2">Compact Cinema</span>
+            <h3 class="text-sm font-bold text-slate-900 group-hover:text-amber-700 leading-snug transition-colors">Sonos Beam Gen 2 Placement: Small Room Acoustic Setup Guide</h3>
+            <span class="inline-block mt-2 text-xs font-semibold text-slate-500 group-hover:text-slate-900">Read Guide →</span>
+          </a>
+          <a href="/guides/sonos-soundbar-fireplace-mantel-mounting.html" class="group block p-4 bg-white rounded-xl border border-slate-200 hover:border-amber-400 hover:shadow-md transition-all">
+            <span class="inline-block text-[10px] font-bold uppercase tracking-wider text-amber-800 bg-amber-50 border border-amber-200 px-2 py-0.5 rounded mb-2">Home Cinema Installation</span>
+            <h3 class="text-sm font-bold text-slate-900 group-hover:text-amber-700 leading-snug transition-colors">Mounting a Sonos Soundbar Above a Fireplace: Heat & Acoustic Rules</h3>
+            <span class="inline-block mt-2 text-xs font-semibold text-slate-500 group-hover:text-slate-900">Read Guide →</span>
+          </a>
+          <a href="/guides/era-300-surround-placement.html" class="group block p-4 bg-white rounded-xl border border-slate-200 hover:border-amber-400 hover:shadow-md transition-all">
+            <span class="inline-block text-[10px] font-bold uppercase tracking-wider text-amber-800 bg-amber-50 border border-amber-200 px-2 py-0.5 rounded mb-2">Surround Channel Architecture</span>
+            <h3 class="text-sm font-bold text-slate-900 group-hover:text-amber-700 leading-snug transition-colors">Why You Shouldn't Angle Era 300 Surrounds (Toe-In Explained)</h3>
+            <span class="inline-block mt-2 text-xs font-semibold text-slate-500 group-hover:text-slate-900">Read Guide →</span>
+          </a>
+      </div>
+    </section>
+
+
     <!-- Return to Hub Links -->
     <div class="mt-12 pt-8 border-t border-slate-200 flex flex-col sm:flex-row items-center justify-between gap-4">
-      <a href="https://soundstageguide.com/guides/" class="text-xs font-bold text-slate-900 hover:text-amber-600 flex items-center gap-1 transition-colors">
+      <a href="/guides/" class="text-xs font-bold text-slate-900 hover:text-amber-600 flex items-center gap-1 transition-colors">
         <span>←</span> Back to All Placement Guides
       </a>
-      <a href="https://soundstageguide.com/#calculator" class="text-xs font-bold text-amber-700 hover:text-amber-800 transition-colors">
+      <a href="/#calculator" class="text-xs font-bold text-amber-700 hover:text-amber-800 transition-colors">
         Calculate Your Exact Room Clearance →
       </a>
     </div>
@@ -328,11 +474,13 @@
       </div>
 
       <div class="flex flex-wrap justify-center gap-6 pt-2 text-xs font-semibold text-slate-600">
-        <a href="https://soundstageguide.com/" class="hover:text-slate-900 transition-colors">Home</a>
-        <a href="https://soundstageguide.com/#calculator" class="hover:text-slate-900 transition-colors">Acoustic Calculator</a>
-        <a href="https://soundstageguide.com/#matrix" class="hover:text-slate-900 transition-colors">Clearance Matrix</a>
-        <a href="https://soundstageguide.com/guides/" class="hover:text-slate-900 transition-colors">Acoustic Guides Directory</a>
-        <a href="https://soundstageguide.com/#privacy" class="hover:text-slate-900 transition-colors">Privacy Policy</a>
+        <a href="/" class="hover:text-slate-900 transition-colors">Home</a>
+        <a href="/#calculator" class="hover:text-slate-900 transition-colors">Acoustic Calculator</a>
+        <a href="/#matrix" class="hover:text-slate-900 transition-colors">Clearance Matrix</a>
+        <a href="/guides/" class="hover:text-slate-900 transition-colors">Acoustic Guides Directory</a>
+        <a href="/about.html" class="hover:text-slate-900 transition-colors">About &amp; Methodology</a>
+        <a href="/privacy.html" class="hover:text-slate-900 transition-colors">Privacy Policy</a>
+        <button type="button" onclick="window.SoundstageConsent && window.SoundstageConsent.open()" class="hover:text-slate-900 transition-colors cursor-pointer">Cookie Settings</button>
       </div>
 
       <div class="text-center space-y-2 pt-2">
